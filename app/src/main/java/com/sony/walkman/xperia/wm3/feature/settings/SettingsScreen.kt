@@ -36,6 +36,7 @@ fun SettingsScreen(
     onBack: () -> Unit,
     onCustomizeIcons: () -> Unit,
     onOpenPlayer: () -> Unit,
+    onOpenEffects: () -> Unit = {},
 ) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
@@ -122,7 +123,7 @@ fun SettingsScreen(
             item { SectionHeader("Other") }
             item { SettingValueRow("Display off mode", "") { prefs.displayOffMode = !prefs.displayOffMode; version++ } }
             item { SettingValueRow("Initialize settings", "") { showResetDialog = true } }
-            item { SettingValueRow("Sound adjustment", "Unavailable on this device") { } }
+            item { SettingValueRow("Sound adjustment", if (com.sony.walkman.xperia.wm3.feature.effects.EffectGating.soundEffectsAvailable) "" else "Unavailable on this device") { onOpenEffects() } }
             item { SettingValueRow("About W. Music", "W. Music 4 Xperia 4.0.0") { } }
         }
     }

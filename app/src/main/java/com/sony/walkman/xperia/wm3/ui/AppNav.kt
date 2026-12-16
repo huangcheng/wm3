@@ -157,6 +157,7 @@ fun AppNav(
                 onBack = { nav.popBackStack() },
                 onCustomizeIcons = { nav.navigate("icon_settings") },
                 onOpenPlayer = { nav.navigate("player") },
+                onOpenEffects = { nav.navigate("effects") },
             )
         }
         composable("icon_settings") {
@@ -173,6 +174,9 @@ fun AppNav(
         }
         composable("help") {
             HelpScreen(onBack = { nav.popBackStack() })
+        }
+        composable("effects") {
+            com.sony.walkman.xperia.wm3.feature.effects.EffectsScreen(onBack = { nav.popBackStack() })
         }
     }
 }
