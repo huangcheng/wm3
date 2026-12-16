@@ -49,7 +49,13 @@ fun SettingsScreen(
     val state by controller.state.collectAsState()
 
     Column(Modifier.fillMaxSize().background(Color.Black)) {
-        WmTopAppBar(title = stringResource(R.string.ID500019), showPlaybackTransition = true, onPlaybackTransition = onOpenPlayer)
+        WmTopAppBar(
+            title = stringResource(R.string.ID500019),
+            showPlaybackTransition = true,
+            onPlaybackTransition = onOpenPlayer,
+            showLibraryTransition = true,
+            onLibraryTransition = onBack,
+        )
         LazyColumn(Modifier.fillMaxSize()) {
             item { SectionHeader("Playback") }
             item {
@@ -185,7 +191,7 @@ private fun SectionHeader(title: String) {
     Box(
         Modifier
             .fillMaxWidth()
-            .heightIn(min = 48.dp)
+            .height(48.dp)
             .padding(horizontal = 16.dp),
         contentAlignment = Alignment.BottomStart,
     ) {
@@ -193,8 +199,9 @@ private fun SectionHeader(title: String) {
             text = title,
             color = Color(0xFF99FFFFFF),
             fontSize = 14.sp,
+            lineHeight = 19.sp,
             fontWeight = FontWeight.Medium,
-            modifier = Modifier.padding(bottom = 12.dp),
+            modifier = Modifier.padding(bottom = 3.dp),
         )
     }
 }
@@ -220,13 +227,15 @@ private fun SettingValueRow(title: String, subtitle: String, onClick: () -> Unit
             title,
             color = Color.White,
             fontSize = 16.sp,
-            modifier = Modifier.padding(top = if (subtitle.isBlank()) 0.dp else 12.dp, bottom = if (subtitle.isBlank()) 0.dp else 0.dp),
+            lineHeight = 21.sp,
+            modifier = Modifier.padding(top = if (subtitle.isBlank()) 0.dp else 12.dp, bottom = 0.dp),
         )
         if (subtitle.isNotBlank()) {
             Text(
                 subtitle,
                 color = Color(0xFF99FFFFFF),
                 fontSize = 14.sp,
+                lineHeight = 19.5.sp,
                 modifier = Modifier.padding(bottom = 12.dp),
             )
         }
@@ -248,13 +257,15 @@ private fun SettingSwitchRow(title: String, checked: Boolean, subtitle: String =
                 title,
                 color = Color.White,
                 fontSize = 16.sp,
-                modifier = Modifier.padding(top = if (subtitle.isBlank()) 0.dp else 12.dp, bottom = if (subtitle.isBlank()) 0.dp else 2.dp),
+                lineHeight = 21.sp,
+                modifier = Modifier.padding(top = if (subtitle.isBlank()) 0.dp else 12.dp, bottom = if (subtitle.isBlank()) 0.dp else 0.dp),
             )
             if (subtitle.isNotBlank()) {
                 Text(
                     subtitle,
                     color = Color(0xFF99FFFFFF),
                     fontSize = 14.sp,
+                    lineHeight = 19.5.sp,
                     modifier = Modifier.padding(bottom = 12.dp),
                 )
             }

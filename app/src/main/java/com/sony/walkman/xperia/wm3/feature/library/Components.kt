@@ -29,6 +29,8 @@ fun WmTopAppBar(
     onBack: (() -> Unit)? = null,
     showUpdateDatabase: Boolean = false,
     showPlaybackTransition: Boolean = false,
+    showLibraryTransition: Boolean = false,
+    onLibraryTransition: (() -> Unit)? = null,
     updating: Boolean = false,
     onUpdateDatabase: (() -> Unit)? = null,
     onPlaybackTransition: (() -> Unit)? = null,
@@ -96,6 +98,14 @@ fun WmTopAppBar(
                         .padding(vertical = 4.dp)
                         .size(48.dp)
                         .clickable { onPlaybackTransition() },
+                )
+            }
+            if (showLibraryTransition && onLibraryTransition != null) {
+                // original transition_library_top icon uses btn_audio_action_item_transition_to_library_normal
+                WmImage(
+                    resId = R.mipmap.btn_audio_action_item_transition_to_library_normal,
+                    contentDescription = stringResource(R.string.ID520000),
+                    modifier = Modifier.size(48.dp).clickable { onLibraryTransition() },
                 )
             }
             if (onOpenMenu != null) {
