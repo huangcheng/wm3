@@ -54,6 +54,7 @@ class MainActivity : ComponentActivity() {
                 AppRoot(
                     permissionGranted = permissionState.value,
                     onRequestPermission = { requestAudioPermission() },
+                    onRequestAllFiles = { requestAllFilesAccess() },
                 )
             }
         }
@@ -62,6 +63,24 @@ class MainActivity : ComponentActivity() {
     private fun requestAudioPermission() {
         val perms = if (Build.VERSION.SDK_INT >= 33) arrayOf(Manifest.permission.READ_MEDIA_AUDIO) else arrayOf(Manifest.permission.READ_EXTERNAL_STORAGE)
         requestPermissions(perms, 11)
+    }
+
+    private fun requestAllFilesAccess() {
+        try {
+            val intent = android.content.Intent(android.provider.Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION)
+            intent.data = android.net.Uri.fromParts("package", packageName, null)
+            startActivity(intent)
+        } catch (t: Throwable) {
+            try {
+                startActivity(android.content.Intent(android.provider.Settings.ACTION_MANAGE_ALL_FILES_ACCESS_PERMISSION))
+            } catch (_: Throwable) {
+            }
+        }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        permissionState.value = hasAudioPermission(this)
     }
 
     override fun onRequestPermissionsResult(requestCode: Int, permissions: Array<String>, grantResults: IntArray) {
@@ -83,6 +102,7 @@ private enum class Stage { PERMISSION, STARTUP, MAIN }
 private fun AppRoot(
     permissionGranted: Boolean?,
     onRequestPermission: () -> Unit,
+    onRequestAllFiles: () -> Unit,
 ) {
     val context = LocalContext.current
     val db = remember { MediaDatabase.get(context.applicationContext) }
@@ -108,6 +128,7 @@ private fun AppRoot(
     when (stage) {
         Stage.PERMISSION -> PermissionScreen(
             onRequest = onRequestPermission,
+            onRequestAllFiles = onRequestAllFiles,
             onSkip = { skipped = true; stage = Stage.MAIN },
         )
         Stage.STARTUP -> StartupAnimationScreen()
@@ -116,7 +137,7 @@ private fun AppRoot(
 }
 
 @Composable
-private fun PermissionScreen(onRequest: () -> Unit, onSkip: () -> Unit) {
+private fun PermissionScreen(onRequest: () -> Unit, onRequestAllFiles: () -> Unit, onSkip: () -> Unit) {
     Column(
         Modifier.fillMaxSize().background(Color.Black).padding(24.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
@@ -137,6 +158,8 @@ private fun PermissionScreen(onRequest: () -> Unit, onSkip: () -> Unit) {
         )
         Spacer(Modifier.height(16.dp))
         Button(onClick = onRequest) { Text("Allow access") }
+        Spacer(Modifier.height(8.dp))
+        Button(onClick = onRequestAllFiles) { Text("Allow all files access") }
         Spacer(Modifier.height(8.dp))
         Text(
             text = "Continue without scanning",

@@ -32,6 +32,7 @@ fun TrackRow(
     formatLabel: String = "",
     hiRes: Boolean = false,
 ) {
+    val subtitleText = if (subtitle.isEmpty()) stringResource(R.string.ID500008) else subtitle
     Row(
         Modifier
             .fillMaxWidth()
@@ -50,7 +51,7 @@ fun TrackRow(
                 overflow = TextOverflow.Ellipsis,
             )
             Text(
-                text = subtitle,
+                text = subtitleText,
                 color = Color(0xFF99FFFFFF),
                 fontSize = 14.sp,
                 maxLines = 1,
@@ -91,6 +92,7 @@ fun ArtworkRow(
     artworkRes: Int?,
     onClick: () -> Unit,
 ) {
+    val subtitleText = if (subtitle.isEmpty()) stringResource(R.string.ID500008) else subtitle
     Row(
         Modifier
             .fillMaxWidth()
@@ -134,7 +136,7 @@ fun ArtworkRow(
             )
             if (subtitle.isNotEmpty()) {
                 Text(
-                    text = subtitle,
+                    text = subtitleText,
                     color = Color(0xFF99FFFFFF),
                     fontSize = 14.sp,
                     maxLines = 1,
