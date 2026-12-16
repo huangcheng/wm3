@@ -15,6 +15,11 @@ import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
 import com.sony.walkman.xperia.wm3.core.data.ContentsRepository
 import com.sony.walkman.xperia.wm3.core.playback.PlayerController
+import com.sony.walkman.xperia.wm3.core.playback.InputFormatInfo
+import com.sony.walkman.xperia.wm3.core.playback.lyrics.LyricContent
+import com.sony.walkman.xperia.wm3.core.playback.lyrics.LyricsProvider
+import com.sony.walkman.xperia.wm3.core.ui.art.CoverArtLoader
+import com.sony.walkman.xperia.wm3.core.ui.art.PaletteColorPicker
 import androidx.media3.common.Player
 import com.sony.walkman.xperia.wm3.core.data.db.MediaDatabase
 import com.sony.walkman.xperia.wm3.core.data.prefs.AppPreferences
@@ -37,11 +42,143 @@ class MainActivity : ComponentActivity() {
                     val pc = remember { PlayerController.get(applicationContext) }
                     val st by pc.state.collectAsState()
                     Text("now=" + (st.track?.title ?: "-") + " playing=" + st.isPlaying + " pos=" + st.positionMs + " dur=" + st.durationMs + " rep=" + st.repeatMode + " shuf=" + st.shuffleMode)
+                    Button(onClick = {
+                        scope.launch {
+                            status = withContext(Dispatchers.IO) {
+                                val scanner = MediaScanner(applicationContext, db)
+                                scanner.scan()
+                                val lyricTrack = db.trackDao().getAllTracks().firstOrNull { it.displayName.startsWith("lyric") }
+                                val lp = LyricsProvider(applicationContext)
+                                val lc = lyricTrack?.let { lp.load(it) }
+                                val lyricInfo = when (lc) {
+                                    is LyricContent.Sync -> "sync=" + lc.lines.size + " first=" + lc.lines.firstOrNull()?.text + " idx@2500=" + com.sony.walkman.xperia.wm3.core.playback.lyrics.LyricParser.indexAt(lc.lines, 2500)
+                                    is LyricContent.Async -> "async=" + lc.lines.size
+                                    is LyricContent.NoLyric -> "nolyric"
+                                    is LyricContent.Invalid -> "invalid"
+                                    null -> "null"
+                                }
+                                val art = lyricTrack?.let { CoverArtLoader.load(it) }
+                                val pal = PaletteColorPicker.pick(art, 0)
+                                val fmt = lyricTrack?.let { InputFormatInfo.from(it) }
+                                status + "| $lyricInfo art=${art?.width}x${art?.height} pal=0x${pal.toUInt().toString(16)} fmt=${fmt?.codecName}/${fmt?.isHiRes}"
+                            }
+                        }
+                    }) { Text("testlyric") }
                     Button(onClick = { pc.playAll() }) { Text("play all") }
+                    Button(onClick = {
+                        scope.launch {
+                            status = withContext(Dispatchers.IO) {
+                                val scanner = MediaScanner(applicationContext, db)
+                                scanner.scan()
+                                val lyricTrack = db.trackDao().getAllTracks().firstOrNull { it.displayName.startsWith("lyric") }
+                                val lp = LyricsProvider(applicationContext)
+                                val lc = lyricTrack?.let { lp.load(it) }
+                                val lyricInfo = when (lc) {
+                                    is LyricContent.Sync -> "sync=" + lc.lines.size + " first=" + lc.lines.firstOrNull()?.text + " idx@2500=" + com.sony.walkman.xperia.wm3.core.playback.lyrics.LyricParser.indexAt(lc.lines, 2500)
+                                    is LyricContent.Async -> "async=" + lc.lines.size
+                                    is LyricContent.NoLyric -> "nolyric"
+                                    is LyricContent.Invalid -> "invalid"
+                                    null -> "null"
+                                }
+                                val art = lyricTrack?.let { CoverArtLoader.load(it) }
+                                val pal = PaletteColorPicker.pick(art, 0)
+                                val fmt = lyricTrack?.let { InputFormatInfo.from(it) }
+                                status + "| $lyricInfo art=${art?.width}x${art?.height} pal=0x${pal.toUInt().toString(16)} fmt=${fmt?.codecName}/${fmt?.isHiRes}"
+                            }
+                        }
+                    }) { Text("testlyric") }
                     Button(onClick = { pc.togglePlayPause() }) { Text("toggleplay") }
+                    Button(onClick = {
+                        scope.launch {
+                            status = withContext(Dispatchers.IO) {
+                                val scanner = MediaScanner(applicationContext, db)
+                                scanner.scan()
+                                val lyricTrack = db.trackDao().getAllTracks().firstOrNull { it.displayName.startsWith("lyric") }
+                                val lp = LyricsProvider(applicationContext)
+                                val lc = lyricTrack?.let { lp.load(it) }
+                                val lyricInfo = when (lc) {
+                                    is LyricContent.Sync -> "sync=" + lc.lines.size + " first=" + lc.lines.firstOrNull()?.text + " idx@2500=" + com.sony.walkman.xperia.wm3.core.playback.lyrics.LyricParser.indexAt(lc.lines, 2500)
+                                    is LyricContent.Async -> "async=" + lc.lines.size
+                                    is LyricContent.NoLyric -> "nolyric"
+                                    is LyricContent.Invalid -> "invalid"
+                                    null -> "null"
+                                }
+                                val art = lyricTrack?.let { CoverArtLoader.load(it) }
+                                val pal = PaletteColorPicker.pick(art, 0)
+                                val fmt = lyricTrack?.let { InputFormatInfo.from(it) }
+                                status + "| $lyricInfo art=${art?.width}x${art?.height} pal=0x${pal.toUInt().toString(16)} fmt=${fmt?.codecName}/${fmt?.isHiRes}"
+                            }
+                        }
+                    }) { Text("testlyric") }
                     Button(onClick = { pc.next() }) { Text("next") }
+                    Button(onClick = {
+                        scope.launch {
+                            status = withContext(Dispatchers.IO) {
+                                val scanner = MediaScanner(applicationContext, db)
+                                scanner.scan()
+                                val lyricTrack = db.trackDao().getAllTracks().firstOrNull { it.displayName.startsWith("lyric") }
+                                val lp = LyricsProvider(applicationContext)
+                                val lc = lyricTrack?.let { lp.load(it) }
+                                val lyricInfo = when (lc) {
+                                    is LyricContent.Sync -> "sync=" + lc.lines.size + " first=" + lc.lines.firstOrNull()?.text + " idx@2500=" + com.sony.walkman.xperia.wm3.core.playback.lyrics.LyricParser.indexAt(lc.lines, 2500)
+                                    is LyricContent.Async -> "async=" + lc.lines.size
+                                    is LyricContent.NoLyric -> "nolyric"
+                                    is LyricContent.Invalid -> "invalid"
+                                    null -> "null"
+                                }
+                                val art = lyricTrack?.let { CoverArtLoader.load(it) }
+                                val pal = PaletteColorPicker.pick(art, 0)
+                                val fmt = lyricTrack?.let { InputFormatInfo.from(it) }
+                                status + "| $lyricInfo art=${art?.width}x${art?.height} pal=0x${pal.toUInt().toString(16)} fmt=${fmt?.codecName}/${fmt?.isHiRes}"
+                            }
+                        }
+                    }) { Text("testlyric") }
                     Button(onClick = { pc.cycleRepeat() }) { Text("repeat") }
+                    Button(onClick = {
+                        scope.launch {
+                            status = withContext(Dispatchers.IO) {
+                                val scanner = MediaScanner(applicationContext, db)
+                                scanner.scan()
+                                val lyricTrack = db.trackDao().getAllTracks().firstOrNull { it.displayName.startsWith("lyric") }
+                                val lp = LyricsProvider(applicationContext)
+                                val lc = lyricTrack?.let { lp.load(it) }
+                                val lyricInfo = when (lc) {
+                                    is LyricContent.Sync -> "sync=" + lc.lines.size + " first=" + lc.lines.firstOrNull()?.text + " idx@2500=" + com.sony.walkman.xperia.wm3.core.playback.lyrics.LyricParser.indexAt(lc.lines, 2500)
+                                    is LyricContent.Async -> "async=" + lc.lines.size
+                                    is LyricContent.NoLyric -> "nolyric"
+                                    is LyricContent.Invalid -> "invalid"
+                                    null -> "null"
+                                }
+                                val art = lyricTrack?.let { CoverArtLoader.load(it) }
+                                val pal = PaletteColorPicker.pick(art, 0)
+                                val fmt = lyricTrack?.let { InputFormatInfo.from(it) }
+                                status + "| $lyricInfo art=${art?.width}x${art?.height} pal=0x${pal.toUInt().toString(16)} fmt=${fmt?.codecName}/${fmt?.isHiRes}"
+                            }
+                        }
+                    }) { Text("testlyric") }
                     Button(onClick = { pc.toggleShuffle() }) { Text("shuffle") }
+                    Button(onClick = {
+                        scope.launch {
+                            status = withContext(Dispatchers.IO) {
+                                val scanner = MediaScanner(applicationContext, db)
+                                scanner.scan()
+                                val lyricTrack = db.trackDao().getAllTracks().firstOrNull { it.displayName.startsWith("lyric") }
+                                val lp = LyricsProvider(applicationContext)
+                                val lc = lyricTrack?.let { lp.load(it) }
+                                val lyricInfo = when (lc) {
+                                    is LyricContent.Sync -> "sync=" + lc.lines.size + " first=" + lc.lines.firstOrNull()?.text + " idx@2500=" + com.sony.walkman.xperia.wm3.core.playback.lyrics.LyricParser.indexAt(lc.lines, 2500)
+                                    is LyricContent.Async -> "async=" + lc.lines.size
+                                    is LyricContent.NoLyric -> "nolyric"
+                                    is LyricContent.Invalid -> "invalid"
+                                    null -> "null"
+                                }
+                                val art = lyricTrack?.let { CoverArtLoader.load(it) }
+                                val pal = PaletteColorPicker.pick(art, 0)
+                                val fmt = lyricTrack?.let { InputFormatInfo.from(it) }
+                                status + "| $lyricInfo art=${art?.width}x${art?.height} pal=0x${pal.toUInt().toString(16)} fmt=${fmt?.codecName}/${fmt?.isHiRes}"
+                            }
+                        }
+                    }) { Text("testlyric") }
                     Button(onClick = {
                         val perm = if (android.os.Build.VERSION.SDK_INT >= 33) Manifest.permission.READ_MEDIA_AUDIO else Manifest.permission.READ_EXTERNAL_STORAGE
                         if (ContextCompat.checkSelfPermission(this@MainActivity, perm) != PackageManager.PERMISSION_GRANTED) {

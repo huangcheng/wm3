@@ -67,7 +67,8 @@ class MediaScanner(context: Context, private val db: MediaDatabase) {
                 fun long(col: String): Long = idx[col]?.takeIf { it >= 0 }?.let { c.getLong(it) } ?: 0L
                 val path = str(MediaStore.Audio.Media.DATA) ?: continue
                 if (seenPaths.contains(path)) continue
-                val isMusic = idx[MediaStore.Audio.Media.IS_MUSIC]?.let { c.getInt(it) } ?: 1
+                val isMusicIdx = idx[MediaStore.Audio.Media.IS_MUSIC] ?: -1
+                val isMusic = if (isMusicIdx >= 0 && !c.isNull(isMusicIdx)) c.getInt(isMusicIdx) else 1
                 if (isMusic == 0) continue
 
                 val displayName = str(MediaStore.Audio.Media.DISPLAY_NAME) ?: File(path).name
