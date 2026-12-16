@@ -12,7 +12,10 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
+import com.sony.walkman.xperia.wm3.core.data.ContentsRepository
 import com.sony.walkman.xperia.wm3.core.data.db.MediaDatabase
+import com.sony.walkman.xperia.wm3.core.data.prefs.AppPreferences
+import kotlinx.coroutines.flow.first
 import com.sony.walkman.xperia.wm3.core.data.scanner.MediaScanner
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -37,7 +40,15 @@ class MainActivity : ComponentActivity() {
                             scope.launch {
                                 status = withContext(Dispatchers.IO) {
                                     val res = MediaScanner(applicationContext, db).scan()
-                                    "tracks=${res.tracks} albums=${res.albums} artists=${res.artists}"
+                                    val repo = ContentsRepository(db, AppPreferences(applicationContext))
+                                    val tracks = repo.observeTracks().first().size
+                                    val albums = repo.observeAlbums().first().size
+                                    val artists = repo.observeArtists().first().size
+                                    val genres = repo.observeGenres().first().size
+                                    val search = repo.search("song").first().size
+                                    val cjk = repo.search("夜").first().size
+                                    val hires = repo.observeHiRes().first().size
+                                    "t=${res.tracks} a=$albums ar=$artists g=$genres s=$search cjk=$cjk hr=$hires"
                                 }
                             }
                         }
