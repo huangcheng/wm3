@@ -77,14 +77,16 @@ fun WmDialogPanel(
 ) {
     androidx.compose.ui.window.Dialog(
         onDismissRequest = onDismiss,
-        properties = androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = true),
+        properties = androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = false),
     ) {
+        // Original ContextMenuDialogFragment (Material dark dialog): 16dp side margins, 4dp radius,
+        // title 20sp Medium at 24dp inset, 48dp list rows at 24dp inset.
         Surface(
             shape = RoundedCornerShape(4.dp),
             color = Color(0xFF2B2B2B),
-            modifier = Modifier.fillMaxWidth(),
+            modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp),
         ) {
-            Column(Modifier.padding(top = 8.dp, bottom = 8.dp)) {
+            Column(Modifier.padding(top = 16.dp, bottom = 8.dp)) {
                 if (title != null) {
                     Text(
                         text = title,
@@ -92,7 +94,8 @@ fun WmDialogPanel(
                         fontSize = 20.sp,
                         fontWeight = FontWeight.Medium,
                         maxLines = 1,
-                        modifier = Modifier.padding(start = 24.dp, end = 24.dp, top = 16.dp, bottom = 8.dp),
+                        overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
+                        modifier = Modifier.padding(start = 24.dp, end = 24.dp, bottom = 12.dp),
                     )
                 }
                 content()
@@ -109,7 +112,7 @@ fun WmMenuRow(text: String, onClick: () -> Unit) {
         fontSize = 16.sp,
         modifier = Modifier
             .fillMaxWidth()
-            .height(56.dp)
+            .height(48.dp)
             .clickable { onClick() }
             .padding(horizontal = 24.dp)
             .wrapContentHeight(),
@@ -121,13 +124,13 @@ fun WmMenuRowWithIcon(text: String, iconRes: Int?, onClick: () -> Unit) {
     Row(
         Modifier
             .fillMaxWidth()
-            .height(56.dp)
+            .height(48.dp)
             .clickable { onClick() }
             .padding(horizontal = 24.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         if (iconRes != null) {
-            com.sony.walkman.xperia.wm3.ui.WmImage(resId = iconRes, contentDescription = null, modifier = Modifier.size(32.dp))
+            com.sony.walkman.xperia.wm3.ui.WmImage(resId = iconRes, contentDescription = null, modifier = Modifier.size(24.dp))
             Spacer(Modifier.width(16.dp))
         }
         Text(text = text, color = Color.White, fontSize = 16.sp)
