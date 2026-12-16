@@ -1,34 +1,29 @@
 package com.sony.walkman.xperia.wm3.feature.player
 
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
-import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.gestures.detectHorizontalDragGestures
-import androidx.compose.ui.input.pointer.pointerInput
-import kotlin.math.abs
-import androidx.compose.ui.geometry.CornerRadius
-import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.geometry.Size
-import androidx.compose.ui.input.pointer.pointerInput
-import androidx.compose.ui.layout.onSizeChanged
-import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
-
 import androidx.compose.material3.Text
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -45,13 +40,25 @@ import com.sony.walkman.xperia.wm3.core.playback.lyrics.LyricParser
 import com.sony.walkman.xperia.wm3.core.playback.lyrics.LyricsProvider
 import com.sony.walkman.xperia.wm3.core.ui.art.CoverArtLoader
 import com.sony.walkman.xperia.wm3.core.ui.art.PaletteColorPicker
-import com.sony.walkman.xperia.wm3.ui.WmImage
+import com.sony.walkman.xperia.wm3.feature.library.MusicPlayerHelpGuideOverlay
 import com.sony.walkman.xperia.wm3.feature.library.WmDialogPanel
 import com.sony.walkman.xperia.wm3.feature.library.WmMenuRow
+import com.sony.walkman.xperia.wm3.ui.WmImage
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
+import kotlin.math.abs
 
+/**
+ * Player screen. Geometry matches the original sw360dp music_player_view.xml + player_meta_data.xml:
+ * - content inset below status bar; app bar area 56dp with format text at 14dp start (12sp, #EDD18E),
+ *   then action area: volume HUD 48dp, transition-to-library 48dp, options 48dp (48dp buttons, 4dp v-margin)
+ * - cover art fills width x full width (aspect 1:1) between app bar and metadata block
+ * - metadata block 96dp: title 18sp Light centered 280dp wide, artist 14sp #B3FFFFFF, album 14sp #B3FFFFFF,
+ *   favorite star 48dp at end (top of block)
+ * - seek block: times 12sp, center track index, 40dp seek bar
+ * - controls 64dp: shuffle/prev/play/next/repeat at original spacing (48dp, play 64dp)
+ */
 @Composable
 fun PlayerScreen(
     controller: PlayerController,
@@ -72,7 +79,6 @@ fun PlayerScreen(
     var showInfo by remember { mutableStateOf(false) }
     var showCassette by remember { mutableStateOf(false) }
     var showHelp by remember { mutableStateOf(!prefs.musicPlayerHelpShown) }
-    // Original: "Play on cassette tape screen" shows the tape after a period of no interaction.
     var lastInteraction by remember { mutableStateOf(System.currentTimeMillis()) }
     var menuOpen by remember { mutableStateOf(false) }
     var seeking by remember { mutableStateOf(false) }
@@ -98,7 +104,6 @@ fun PlayerScreen(
 
     val fmt = track?.let { InputFormatInfo.from(it) }
 
-
     LaunchedEffect(prefs.cassetteMode, state.isPlaying, track?.id, showLyrics, showInfo) {
         if (!prefs.cassetteMode || !state.isPlaying || showLyrics || showInfo) return@LaunchedEffect
         while (true) {
@@ -110,9 +115,6 @@ fun PlayerScreen(
         }
     }
 
-    val density = androidx.compose.ui.platform.LocalDensity.current
-    val controlsZonePx = with(density) { 160.dp.toPx() }
-    val rootHeightPx = with(density) { 2400.dp.toPx() }
     Box(
         Modifier
             .fillMaxSize()
@@ -133,48 +135,60 @@ fun PlayerScreen(
                     val dy = up.position.y - startY
                     val threshold = 120f
                     if (abs(dx) > abs(dy) && abs(dx) > threshold) {
-                        if (dy < 0) {
-                            if (dx > 0) controller.previous() else controller.next()
-                        }
+                        if (dx > 0) controller.previous() else controller.next()
                     } else if (abs(dy) > threshold) {
                         if (dy < 0) onOpenSettings() else onBack()
                     }
                 }
             },
     ) {
-        Box(
-            Modifier
-                .fillMaxSize()
-                .background(Color(pickedColor).copy(alpha = 0.25f)),
-        )
-        Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.statusBars)) {
-            // App bar area 56dp: format text left, action items right
-            Row(
-                Modifier.fillMaxWidth().height(56.dp).padding(horizontal = 8.dp),
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                Text(
-                    text = formatFormatLine(fmt),
-                    color = Color(0xFFEDD18E),
-                    fontSize = 12.sp,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis,
-                    modifier = Modifier.weight(1f).padding(start = 6.dp),
-                )
-                if (fmt?.isHiRes == true) {
+        // Palette-tinted background
+        Box(Modifier.fillMaxSize().background(Color(pickedColor).copy(alpha = 0.25f)))
+
+        Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.statusBars).windowInsetsPadding(WindowInsets.navigationBars).padding(top = 24.dp)) {
+            // App bar area 56dp: format text 14dp start, action buttons end
+            Box(Modifier.fillMaxWidth().height(56.dp)) {
+                Row(
+                    Modifier.align(Alignment.CenterStart).padding(start = 14.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Text(
+                        text = formatFormatLine(fmt),
+                        color = Color(0xFFEDD18E),
+                        fontSize = 12.sp,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                    )
+                    if (fmt?.isHiRes == true) {
+                        WmImage(
+                            resId = R.drawable.ic_audio_play_hr_mark,
+                            contentDescription = stringResource(R.string.ID500077),
+                            modifier = Modifier.padding(start = 2.dp).size(28.dp, 24.dp),
+                        )
+                    }
+                }
+                Row(Modifier.align(Alignment.CenterEnd), verticalAlignment = Alignment.CenterVertically) {
+                    Box(Modifier.size(48.dp), contentAlignment = Alignment.Center) {
+                        Box(
+                            Modifier.size(24.dp).background(Color(0xFFDDDDDD), CircleShape),
+                            contentAlignment = Alignment.Center,
+                        ) {
+                            Text("0", color = Color(0xFF333333), fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                        }
+                    }
                     WmImage(
-                        resId = R.drawable.ic_audio_play_hr_mark,
-                        contentDescription = stringResource(R.string.ID500077),
-                        modifier = Modifier.size(28.dp, 24.dp),
+                        resId = R.mipmap.btn_audio_action_item_transition_to_library_normal,
+                        contentDescription = stringResource(R.string.ID520000),
+                        modifier = Modifier.size(48.dp).clickable { onBack() },
+                    )
+                    WmImage(
+                        resId = R.mipmap.btn_option_normal,
+                        contentDescription = stringResource(R.string.ID500020),
+                        modifier = Modifier.size(48.dp).clickable { menuOpen = true },
                     )
                 }
-                Text("0", color = Color.White, fontSize = 14.sp, modifier = Modifier.padding(horizontal = 12.dp))
-                WmImage(
-                    resId = R.mipmap.btn_option_normal,
-                    contentDescription = stringResource(R.string.ID500019),
-                    modifier = Modifier.size(48.dp).clickable { menuOpen = true }.padding(12.dp),
-                )
             }
+
             if (menuOpen) {
                 WmDialogPanel(title = null, onDismiss = { menuOpen = false }) {
                     WmMenuRow(stringResource(R.string.ID500019)) { menuOpen = false; onOpenSettings() }
@@ -189,12 +203,8 @@ fun PlayerScreen(
                 }
             }
 
-            Box(
-                Modifier
-                    .fillMaxWidth()
-                    .weight(1f),
-                contentAlignment = Alignment.Center,
-            ) {
+            // Cover art: full width square
+            Box(Modifier.fillMaxWidth().weight(1f), contentAlignment = Alignment.Center) {
                 when {
                     showLyrics -> LyricDisplay(
                         lyrics = lyrics,
@@ -232,51 +242,60 @@ fun PlayerScreen(
                 }
             }
 
-            // Metadata 96dp: title centered + favorite star right
+            // Metadata block 96dp (title 18sp light, artist/album 14sp #B3FFFFFF, favorite 48dp end)
             Box(Modifier.fillMaxWidth().height(96.dp)) {
                 Column(
-                    Modifier.fillMaxWidth().padding(horizontal = 48.dp),
+                    Modifier.fillMaxWidth().padding(horizontal = 40.dp),
                     horizontalAlignment = Alignment.CenterHorizontally,
                 ) {
                     Text(
                         text = track?.title ?: track?.displayName.orEmpty(),
                         color = Color.White,
-                        fontSize = 21.sp,
+                        fontSize = 18.sp,
                         fontWeight = FontWeight.Light,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis,
                         textAlign = TextAlign.Center,
-                        modifier = Modifier.padding(top = 4.dp),
+                        modifier = Modifier.padding(top = 9.dp).width(280.dp),
                     )
                     Text(
                         text = track?.artist.orEmpty(),
                         color = Color(0xB3FFFFFF),
                         fontSize = 14.sp,
+                        fontWeight = FontWeight.Light,
+                        textAlign = TextAlign.Center,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.fillMaxWidth().padding(top = 4.dp, start = 16.dp, end = 16.dp),
                     )
                     Text(
                         text = track?.album.orEmpty(),
                         color = Color(0xB3FFFFFF),
                         fontSize = 14.sp,
+                        fontWeight = FontWeight.Light,
+                        textAlign = TextAlign.Center,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.fillMaxWidth().padding(top = 4.dp, start = 16.dp, end = 16.dp),
                     )
                 }
                 WmImage(
                     resId = if (track?.isFavorite == 1) R.drawable.btn_audio_play_favorite_on_normal else R.drawable.btn_audio_play_favorite_off_normal,
                     contentDescription = stringResource(R.string.ID520046),
-                    modifier = Modifier.align(Alignment.TopEnd).padding(end = 4.dp).size(48.dp).clickable { controller.toggleFavorite() }.padding(12.dp),
+                    modifier = Modifier
+                        .align(Alignment.TopEnd)
+                        .size(48.dp)
+                        .clickable { controller.toggleFavorite() },
                 )
             }
 
-            // Seek bar block
+            // Seek block: 40dp height, times 12sp
             Column(Modifier.fillMaxWidth()) {
                 Row(
                     Modifier.fillMaxWidth().padding(horizontal = 16.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
-                    Text(formatDuration(state.positionMs), color = Color.White, fontSize = 12.sp)
+                    Text(formatDuration(state.positionMs), color = Color.White, fontSize = 12.sp, modifier = Modifier.width(45.dp))
                     Spacer(Modifier.weight(1f))
                     Text(
                         text = if (state.queue.isNotEmpty()) "${state.queueIndex + 1}/${state.queue.size}" else "",
@@ -284,7 +303,13 @@ fun PlayerScreen(
                         fontSize = 12.sp,
                     )
                     Spacer(Modifier.weight(1f))
-                    Text(formatDuration(state.durationMs), color = Color.White, fontSize = 12.sp)
+                    Text(
+                        formatDuration(state.durationMs),
+                        color = Color.White,
+                        fontSize = 12.sp,
+                        textAlign = TextAlign.End,
+                        modifier = Modifier.width(45.dp),
+                    )
                 }
                 WmSeekBar(
                     progress = if (seeking) seekValue else {
@@ -301,48 +326,55 @@ fun PlayerScreen(
                 )
             }
 
-            // Basic player controls 64dp
-            Row(
-                Modifier.fillMaxWidth().height(64.dp).padding(bottom = 8.dp),
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                Box(Modifier.weight(1f), contentAlignment = Alignment.Center) {
-                    WmImage(
-                        resId = if (state.shuffleMode) R.drawable.basic_player_shuffle_on_button else R.drawable.basic_player_shuffle_off_button,
-                        contentDescription = null,
-                        modifier = Modifier.size(42.dp).clickable { controller.toggleShuffle() }.padding(6.dp),
-                    )
-                }
-                WmImage(
-                    resId = R.drawable.prev_button,
-                    contentDescription = stringResource(R.string.ID510006),
-                    modifier = Modifier.size(48.dp).clickable { controller.previous() }.padding(4.dp),
-                )
+            // Controls 64dp (basic_player_controls sw360dp): play 64dp centered; prev/next 48dp at 26dp from play;
+            // shuffle/repeat 48dp at 18dp from prev/next; side buttons marginBottom 8dp; whole block marginBottom 8dp
+            Box(Modifier.fillMaxWidth().height(64.dp).padding(bottom = 8.dp)) {
                 WmImage(
                     resId = R.drawable.play_button,
                     contentDescription = stringResource(if (state.isPlaying) R.string.ID510001 else R.string.ID510000),
-                    modifier = Modifier.size(64.dp).clickable { controller.togglePlayPause() }.padding(4.dp),
+                    modifier = Modifier.align(Alignment.Center).size(64.dp).clickable { controller.togglePlayPause() },
                 )
-                WmImage(
-                    resId = R.drawable.next_button,
-                    contentDescription = stringResource(R.string.ID510007),
-                    modifier = Modifier.size(48.dp).clickable { controller.next() }.padding(4.dp),
-                )
-                Box(Modifier.weight(1f), contentAlignment = Alignment.Center) {
+                Row(
+                    Modifier.align(Alignment.Center).padding(bottom = 8.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    WmImage(
+                        resId = if (state.shuffleMode) R.drawable.basic_player_shuffle_on_button else R.drawable.basic_player_shuffle_off_button,
+                        contentDescription = if (state.shuffleMode) "On\nShuffle" else "Off\nShuffle",
+                        modifier = Modifier.size(48.dp).clickable { controller.toggleShuffle() },
+                    )
+                    Spacer(Modifier.width(18.dp))
+                    WmImage(
+                        resId = R.drawable.prev_button,
+                        contentDescription = stringResource(R.string.ID510006),
+                        modifier = Modifier.size(48.dp).clickable { controller.previous() },
+                    )
+                    Spacer(Modifier.width(26.dp + 64.dp + 26.dp))
+                    WmImage(
+                        resId = R.drawable.next_button,
+                        contentDescription = stringResource(R.string.ID510007),
+                        modifier = Modifier.size(48.dp).clickable { controller.next() },
+                    )
+                    Spacer(Modifier.width(18.dp))
                     WmImage(
                         resId = when (state.repeatMode) {
                             RepeatMode.OFF -> R.drawable.basic_player_repeat_off_button
                             RepeatMode.ALL -> R.drawable.basic_player_repeat_all_button
                             RepeatMode.ONE -> R.drawable.basic_player_repeat_one_button
                         },
-                        contentDescription = null,
-                        modifier = Modifier.size(42.dp).clickable { controller.cycleRepeat() }.padding(6.dp),
+                        contentDescription = when (state.repeatMode) {
+                            RepeatMode.OFF -> "Off\nRepeat"
+                            RepeatMode.ALL -> "All\nRepeat"
+                            RepeatMode.ONE -> "One\nRepeat"
+                        },
+                        modifier = Modifier.size(48.dp).clickable { controller.cycleRepeat() },
                     )
                 }
             }
         }
+
         if (showHelp) {
-            com.sony.walkman.xperia.wm3.feature.library.MusicPlayerHelpGuideOverlay(
+            MusicPlayerHelpGuideOverlay(
                 onClose = {
                     showHelp = false
                     prefs.musicPlayerHelpShown = true
@@ -372,10 +404,6 @@ private fun InfoLine(label: String, value: String) {
     }
 }
 
-/**
- * Original seek bar: system SeekBar with SeekBarStyle (progressTint White0, thumbTint LightGray)
- * -> 2dp track (white active / #555555 inactive) and a 12dp round thumb, full-width with 16dp sides.
- */
 @Composable
 private fun WmSeekBar(
     progress: Float,
@@ -419,21 +447,18 @@ private fun WmSeekBar(
             val right = size.width - thumbR
             val usable = right - left
             val x = left + usable * progress.coerceIn(0f, 1f)
-            // inactive track
             drawRoundRect(
                 color = Color(0xFF555555),
                 topLeft = Offset(left, cy - trackH / 2f),
                 size = Size(usable, trackH),
                 cornerRadius = CornerRadius(trackH / 2f),
             )
-            // active track
             drawRoundRect(
                 color = Color.White,
                 topLeft = Offset(left, cy - trackH / 2f),
                 size = Size((x - left).coerceAtLeast(0f), trackH),
                 cornerRadius = CornerRadius(trackH / 2f),
             )
-            // thumb
             drawCircle(color = Color(0xFFD3D3D3), radius = thumbR, center = Offset(x, cy))
         }
     }
@@ -499,4 +524,3 @@ internal fun formatDuration(ms: Long): String {
     val totalSec = ms / 1000
     return "%02d:%02d".format(totalSec / 60, totalSec % 60)
 }
-
