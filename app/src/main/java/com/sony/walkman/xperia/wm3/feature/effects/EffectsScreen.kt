@@ -16,7 +16,7 @@ import com.sony.walkman.xperia.wm3.feature.library.WmTopAppBar
 @Composable
 fun EffectsScreen(onBack: () -> Unit) {
     Column(Modifier.fillMaxSize().background(Color.Black)) {
-        WmTopAppBar(title = "Sound adjustment", onBack = onBack)
+        WmTopAppBar(title = "Sound adjustment")
         if (!EffectGating.soundEffectsAvailable) {
             LazyColumn(Modifier.fillMaxSize().padding(16.dp)) {
                 item {

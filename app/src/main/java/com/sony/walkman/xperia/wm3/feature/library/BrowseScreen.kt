@@ -53,21 +53,20 @@ fun BrowseScreen(
     Column(Modifier.fillMaxSize().background(Color.Black)) {
         WmTopAppBar(
             title = stringResource(actionTitleRes(action)),
-            onBack = onBack,
-            showUpdateDatabase = false,
+            showPlaybackTransition = true,
+            onPlaybackTransition = onOpenPlayer,
             onOpenMenu = { menuExpanded = true },
             menuExpanded = menuExpanded,
+            menuTitle = stringResource(R.string.ID500019),
             onMenuDismiss = { menuExpanded = false },
             menuContent = {
-                WmDialogPanel(title = null, onDismiss = { menuExpanded = false }) {
-                    WmMenuRow(stringResource(R.string.ID560008)) {
-                        menuExpanded = false
-                        onOpenSearch()
-                    }
-                    WmMenuRow(stringResource(R.string.ID500019)) {
-                        menuExpanded = false
-                        onOpenSearch()
-                    }
+                WmMenuRow(stringResource(R.string.ID560008)) {
+                    menuExpanded = false
+                    onOpenSearch()
+                }
+                WmMenuRow(stringResource(R.string.ID500019)) {
+                    menuExpanded = false
+                    onOpenSearch()
                 }
             },
         )

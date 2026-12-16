@@ -22,7 +22,7 @@ fun AlbumTracksScreen(albumId: Long, repo: ContentsRepository, controller: Playe
     val album by repo.observeAlbum(albumId).collectAsState(initial = null)
     val tracks by repo.observeAlbumTracks(albumId).collectAsState(initial = emptyList())
     Column(Modifier.fillMaxSize().background(Color.Black)) {
-        WmTopAppBar(title = album?.album.orEmpty(), onBack = onBack)
+        WmTopAppBar(title = album?.album.orEmpty(), showPlaybackTransition = true, onPlaybackTransition = onOpenPlayer)
         Box(Modifier.weight(1f)) { TrackListContent(tracks, repo, controller, onTrackClick) }
         MiniPlayer(controller, onOpenPlayer)
     }
@@ -33,7 +33,7 @@ fun ArtistTracksScreen(artistId: Long, repo: ContentsRepository, controller: Pla
     val artist by repo.observeArtist(artistId).collectAsState(initial = null)
     val tracks by repo.observeArtistTracks(artistId).collectAsState(initial = emptyList())
     Column(Modifier.fillMaxSize().background(Color.Black)) {
-        WmTopAppBar(title = artist?.artist.orEmpty(), onBack = onBack)
+        WmTopAppBar(title = artist?.artist.orEmpty(), showPlaybackTransition = true, onPlaybackTransition = onOpenPlayer)
         Box(Modifier.weight(1f)) { TrackListContent(tracks, repo, controller, onTrackClick) }
         MiniPlayer(controller, onOpenPlayer)
     }
@@ -43,7 +43,7 @@ fun ArtistTracksScreen(artistId: Long, repo: ContentsRepository, controller: Pla
 fun GenreTracksScreen(genreId: Long, title: String, repo: ContentsRepository, controller: PlayerController, onBack: () -> Unit, onOpenPlayer: () -> Unit, onTrackClick: (List<TrackEntity>, Int) -> Unit) {
     val tracks by repo.observeGenreTracks(genreId).collectAsState(initial = emptyList())
     Column(Modifier.fillMaxSize().background(Color.Black)) {
-        WmTopAppBar(title = title, onBack = onBack)
+        WmTopAppBar(title = title, showPlaybackTransition = true, onPlaybackTransition = onOpenPlayer)
         Box(Modifier.weight(1f)) { TrackListContent(tracks, repo, controller, onTrackClick) }
         MiniPlayer(controller, onOpenPlayer)
     }
@@ -53,7 +53,7 @@ fun GenreTracksScreen(genreId: Long, title: String, repo: ContentsRepository, co
 fun ComposerTracksScreen(composerId: Long, title: String, repo: ContentsRepository, controller: PlayerController, onBack: () -> Unit, onOpenPlayer: () -> Unit, onTrackClick: (List<TrackEntity>, Int) -> Unit) {
     val tracks by repo.observeComposerTracks(composerId).collectAsState(initial = emptyList())
     Column(Modifier.fillMaxSize().background(Color.Black)) {
-        WmTopAppBar(title = title, onBack = onBack)
+        WmTopAppBar(title = title, showPlaybackTransition = true, onPlaybackTransition = onOpenPlayer)
         Box(Modifier.weight(1f)) { TrackListContent(tracks, repo, controller, onTrackClick) }
         MiniPlayer(controller, onOpenPlayer)
     }
@@ -63,7 +63,7 @@ fun ComposerTracksScreen(composerId: Long, title: String, repo: ContentsReposito
 fun YearTracksScreen(year: Int, repo: ContentsRepository, controller: PlayerController, onBack: () -> Unit, onOpenPlayer: () -> Unit, onTrackClick: (List<TrackEntity>, Int) -> Unit) {
     val tracks by repo.observeYearTracks(year).collectAsState(initial = emptyList())
     Column(Modifier.fillMaxSize().background(Color.Black)) {
-        WmTopAppBar(title = year.toString(), onBack = onBack)
+        WmTopAppBar(title = year.toString(), showPlaybackTransition = true, onPlaybackTransition = onOpenPlayer)
         Box(Modifier.weight(1f)) { TrackListContent(tracks, repo, controller, onTrackClick) }
         MiniPlayer(controller, onOpenPlayer)
     }
@@ -74,7 +74,7 @@ fun PlaylistTracksScreen(playlistId: Long, repo: ContentsRepository, controller:
     val playlist by repo.observePlaylist(playlistId).collectAsState(initial = null)
     val tracks by repo.observePlaylistTracks(playlistId).collectAsState(initial = emptyList())
     Column(Modifier.fillMaxSize().background(Color.Black)) {
-        WmTopAppBar(title = playlist?.name.orEmpty(), onBack = onBack)
+        WmTopAppBar(title = playlist?.name.orEmpty(), showPlaybackTransition = true, onPlaybackTransition = onOpenPlayer)
         Box(Modifier.weight(1f)) { TrackListContent(tracks, repo, controller, onTrackClick) }
         MiniPlayer(controller, onOpenPlayer)
     }

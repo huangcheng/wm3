@@ -8,8 +8,7 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.DropdownMenu
-import androidx.compose.material3.DropdownMenuItem
+
 import androidx.compose.material3.Slider
 import androidx.compose.material3.SliderDefaults
 import androidx.compose.material3.Text
@@ -38,6 +37,8 @@ import com.sony.walkman.xperia.wm3.core.playback.lyrics.LyricsProvider
 import com.sony.walkman.xperia.wm3.core.ui.art.CoverArtLoader
 import com.sony.walkman.xperia.wm3.core.ui.art.PaletteColorPicker
 import com.sony.walkman.xperia.wm3.ui.WmImage
+import com.sony.walkman.xperia.wm3.feature.library.WmDialogPanel
+import com.sony.walkman.xperia.wm3.feature.library.WmMenuRow
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
@@ -124,23 +125,17 @@ fun PlayerScreen(
                     contentDescription = stringResource(R.string.ID500019),
                     modifier = Modifier.size(48.dp).clickable { menuOpen = true }.padding(12.dp),
                 )
-                DropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }) {
-                    DropdownMenuItem(
-                        text = { Text(stringResource(R.string.ID500019)) },
-                        onClick = { menuOpen = false; onOpenSettings() },
-                    )
-                    DropdownMenuItem(
-                        text = { Text(stringResource(R.string.ID510005)) },
-                        onClick = { menuOpen = false; showCassette = true; showLyrics = false; showInfo = false },
-                    )
-                    DropdownMenuItem(
-                        text = { Text(stringResource(R.string.ID500021)) },
-                        onClick = { menuOpen = false; showInfo = true; showLyrics = false; showCassette = false },
-                    )
-                    DropdownMenuItem(
-                        text = { Text(stringResource(R.string.ID500062)) },
-                        onClick = { menuOpen = false; showLyrics = true; showInfo = false; showCassette = false },
-                    )
+            }
+            if (menuOpen) {
+                WmDialogPanel(title = stringResource(R.string.ID500019), onDismiss = { menuOpen = false }) {
+                    WmMenuRow(stringResource(R.string.ID500019)) { menuOpen = false; onOpenSettings() }
+                    WmMenuRow(stringResource(R.string.ID520024)) { menuOpen = false }
+                    WmMenuRow(stringResource(R.string.ID560008)) { menuOpen = false }
+                    WmMenuRow(stringResource(R.string.ID510005)) { menuOpen = false; showCassette = true; showLyrics = false; showInfo = false }
+                    WmMenuRow(stringResource(R.string.ID500021)) { menuOpen = false; showInfo = true; showLyrics = false; showCassette = false }
+                    WmMenuRow(stringResource(R.string.ID500062)) { menuOpen = false; showLyrics = true; showInfo = false; showCassette = false }
+                    WmMenuRow(stringResource(R.string.ID500016)) { menuOpen = false }
+                    WmMenuRow(stringResource(R.string.ID500060)) { menuOpen = false }
                 }
             }
 

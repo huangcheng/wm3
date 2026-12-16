@@ -61,7 +61,7 @@ fun KeywordSearchScreen(
     }
 
     Column(Modifier.fillMaxSize().background(Color.Black)) {
-        WmTopAppBar(title = "Library search", onBack = onBack)
+        WmTopAppBar(title = "Library search", showPlaybackTransition = true, onPlaybackTransition = onOpenPlayer)
         // Search field area matching fragment_keyword_search_frame: 40dp pill, 16dp horizontal margin
         Row(
             Modifier

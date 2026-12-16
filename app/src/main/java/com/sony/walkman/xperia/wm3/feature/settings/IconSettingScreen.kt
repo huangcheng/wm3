@@ -32,7 +32,7 @@ fun IconSettingScreen(
     val enabled = order.filter { prefs.isIconEnabled(it) }
 
     Column(Modifier.fillMaxSize().background(Color.Black)) {
-        WmTopAppBar(title = stringResource(R.string.ID520034), onBack = onBack)
+        WmTopAppBar(title = stringResource(R.string.ID520034))
         Box(Modifier.fillMaxWidth().height(1.dp).background(Color(0x99FFFFFF)))
         LazyColumn(Modifier.fillMaxSize()) {
             items(order.size) { index ->

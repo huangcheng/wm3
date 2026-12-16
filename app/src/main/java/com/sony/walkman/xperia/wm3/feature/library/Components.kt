@@ -3,6 +3,7 @@ package com.sony.walkman.xperia.wm3.feature.library
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
@@ -18,19 +19,22 @@ import com.sony.walkman.xperia.wm3.ui.WmImage
 
 /**
  * Screen header matching original action_item_area.xml:
- * title 56dp height, text_size_L (20sp) weight Medium, margins start 16dp / end 148dp;
- * action buttons 48x48 with 4dp vertical margin pinned to end.
- * Action order (from original): volume, update_database, transition_music_player|library_top, open_menu.
+ * height 56dp, title text_size_L (20sp), weight 500, 16dp start margin, 148dp end margin.
+ * Action order: volume count "0" (48dp), update_db or playback transition (48dp), options menu (48dp).
+ * No back arrow in originals: navigation uses the system back gesture/button.
  */
 @Composable
 fun WmTopAppBar(
     title: String,
     onBack: (() -> Unit)? = null,
     showUpdateDatabase: Boolean = false,
+    showPlaybackTransition: Boolean = false,
     updating: Boolean = false,
     onUpdateDatabase: (() -> Unit)? = null,
+    onPlaybackTransition: (() -> Unit)? = null,
     onOpenMenu: (() -> Unit)? = null,
     menuExpanded: Boolean = false,
+    menuTitle: String? = null,
     onMenuDismiss: () -> Unit = {},
     menuContent: @Composable () -> Unit = {},
 ) {
@@ -41,45 +45,35 @@ fun WmTopAppBar(
             .windowInsetsPadding(WindowInsets.statusBars)
             .height(56.dp),
     ) {
-        if (onBack != null) {
-            WmImage(
-                resId = R.mipmap.btn_audio_action_item_transition_to_library_normal,
-                contentDescription = stringResource(R.string.ID520000),
-                modifier = Modifier
-                    .align(Alignment.CenterStart)
-                    .padding(start = 4.dp, top = 4.dp, bottom = 4.dp)
-                    .size(48.dp)
-                    .clickable { onBack() },
-            )
-        }
         Text(
             text = title,
-            color = Color(0xFFFFFFFF),
+            color = Color.White,
             fontSize = 20.sp,
             fontWeight = FontWeight.Medium,
             maxLines = 2,
             overflow = TextOverflow.Ellipsis,
             modifier = Modifier
                 .align(Alignment.CenterStart)
-                .padding(start = if (onBack != null) 56.dp else 16.dp, end = 148.dp),
+                .padding(start = 16.dp, end = 148.dp),
         )
         Row(Modifier.align(Alignment.CenterEnd), verticalAlignment = Alignment.CenterVertically) {
-            if (showUpdateDatabase) {
-                Box(
-                    Modifier.size(48.dp).clickable(enabled = !updating) { onUpdateDatabase?.invoke() },
-                    contentAlignment = Alignment.Center,
-                ) {
-                    if (updating) {
-                        Text("…", color = Color.White, fontSize = 14.sp)
-                    } else {
-                        Box(
-                            Modifier.size(24.dp).background(Color(0xFFDDDDDD), androidx.compose.foundation.shape.CircleShape),
-                            contentAlignment = Alignment.Center,
-                        ) {
-                            Text("0", color = Color(0xFF333333), fontSize = 12.sp, fontWeight = FontWeight.Bold)
-                        }
+            // Volume count HUD (original transition_volume_dialog: 48dp button showing count)
+            Box(
+                Modifier.size(48.dp).clickable(enabled = false) {},
+                contentAlignment = Alignment.Center,
+            ) {
+                if (updating) {
+                    Text("…", color = Color.White, fontSize = 14.sp)
+                } else {
+                    Box(
+                        Modifier.size(24.dp).background(Color(0xFFDDDDDD), CircleShape),
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        Text("0", color = Color(0xFF333333), fontSize = 12.sp, fontWeight = FontWeight.Bold)
                     }
                 }
+            }
+            if (showUpdateDatabase) {
                 WmImage(
                     resId = R.mipmap.btn_music_library_db_update_normal,
                     contentDescription = stringResource(R.string.ID520036),
@@ -87,6 +81,16 @@ fun WmTopAppBar(
                         .padding(vertical = 4.dp)
                         .size(48.dp)
                         .clickable(enabled = !updating) { onUpdateDatabase?.invoke() },
+                )
+            }
+            if (showPlaybackTransition && onPlaybackTransition != null) {
+                WmImage(
+                    resId = R.mipmap.btn_audio_action_item_transition_to_audio_play_normal,
+                    contentDescription = stringResource(R.string.ID510002),
+                    modifier = Modifier
+                        .padding(vertical = 4.dp)
+                        .size(48.dp)
+                        .clickable { onPlaybackTransition() },
                 )
             }
             if (onOpenMenu != null) {
@@ -102,6 +106,8 @@ fun WmTopAppBar(
         }
     }
     if (menuExpanded) {
-        menuContent()
+        WmDialogPanel(title = menuTitle, onDismiss = onMenuDismiss) {
+            menuContent()
+        }
     }
 }

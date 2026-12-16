@@ -49,7 +49,7 @@ fun SettingsScreen(
     val state by controller.state.collectAsState()
 
     Column(Modifier.fillMaxSize().background(Color.Black)) {
-        WmTopAppBar(title = stringResource(R.string.ID500019), onBack = onBack)
+        WmTopAppBar(title = stringResource(R.string.ID500019), showPlaybackTransition = true, onPlaybackTransition = onOpenPlayer)
         LazyColumn(Modifier.fillMaxSize()) {
             item { SectionHeader("Playback") }
             item {
