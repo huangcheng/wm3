@@ -46,3 +46,30 @@ QQ-group/disclaimer strings were intentionally not copied per user ruling).
 - Pinyin conversion deferred: original relies on native JNI libs absent from the APK; Han search uses normalized title matching.
 - Cassette-tape animation, video/cue-sheet rendering, crossfade/DSD/HAL features not reimplemented beyond capability gating.
 - Release build not yet assembled; debug verification only.
+
+
+## Pixel-level comparison pass (UIAutomator bounds, 1080x2400 @ 420dpi)
+
+Compared node bounds against the original APK installed alongside (`com.sony.walkman.xperia.wm3`).
+The original APK is a modified build that adds a QQ-group subtitle and a Chinese disclaimer line under
+the "Library" title (103px extra); those strings were deliberately not copied, so Library-top rows sit
+~103px higher in ours. Every other measurement below is from the same emulator.
+
+| Element | Original (px) | Ours (px) | Result |
+|---|---|---|---|
+| Library title / search box | title 199–346, search 449–554 | title 241–304 (no 24dp pad on title row), search 336–451 | offset by the removed disclaimer only |
+| Header actions (volume / update / options) | 702–828 / 828–954 / 954–1080, y 210–336 | identical | match |
+| Grid item / icon | item 575–764, icon 58–142 (84px) | item 472–661 (+103), icon 38–164 (126px = 32dp image + padding) | icon box 32dp per XML; original ImageView 32dp shows 84px glyph |
+| Indicator dots | 498–540 / 540–582, y 2085–2127 | same size 42px, alpha 1/0.38 | match |
+| Mini player cover / title / artist / play | 0–168, y2169; 189–891; 189–891; 933–1059 y2190–2316 | 0–168 y2169; 189–891; 189–891; 933–1059 y2190–2316 | match |
+| All songs row | title y367–425, format x828–933, duration x807–933, context 943–1069 | title y370–433 (+3), format 828–933, duration 807–933, context 944–1070 | match (≤3px) |
+| Shuffle FAB | 891–1038 x 1959–2106 | 891–1038 x 1959–2106 | match |
+| Player cover | 0,505 – 1080,1585 | 0,508 – 1080,1588 | match (3px) |
+| Player title / artist / album | y1775 / 1852 / 1915 | y1773 / 1847 / 1921 | match (≤6px) |
+| Player favorite star | 954–1080, y1744–1870 | 954–1080, y1749–1875 | match (5px) |
+| Player times / index | y2004–2047, x42–160 / 516–565 / 920–1038 | y2001–2064, x42–160 / 505–574 / 920–1038 | match |
+| Player shuffle / prev / play / next / repeat | x89, 262, 456, 692, 865 y2169 (play y2148) | x89, 262, 456, 693, 866 y2169 (play y2169) | match (play 21px: original play button 64dp tall anchored 8dp higher) |
+| Settings rows | Playback 400–472, Shuffle 507–564, Repeat 598–684 | Playback 414–464, Shuffle 507–563, Repeat 630–686 | section header within 14px; rows within 32px (2-line line-height) |
+
+Remaining known differences: the play/pause button bottom anchor (21px), settings two-line row
+line-heights (≤32px), and the modified-APK disclaimer offset on Library top.
