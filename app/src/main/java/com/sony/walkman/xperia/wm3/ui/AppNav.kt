@@ -8,6 +8,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.navigation.NavType
+import kotlinx.coroutines.launch
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
@@ -32,6 +33,9 @@ fun AppNav(
     val nav = rememberNavController()
     NavHost(navController = nav, startDestination = "library") {
         composable("library") {
+            var updating by remember { mutableStateOf(false) }
+            val topScope = rememberCoroutineScope()
+            val ctx = androidx.compose.ui.platform.LocalContext.current
             LibraryTopScreen(
                 prefs = prefs,
                 controller = controller,
@@ -41,6 +45,18 @@ fun AppNav(
                 onCustomizeIcons = { nav.navigate("icon_settings") },
                 onHelp = { nav.navigate("help") },
                 onOpenPlayer = { nav.navigate("player") },
+                onUpdateDatabase = {
+                    if (!updating) {
+                        updating = true
+                        topScope.launch {
+                            kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
+                                com.sony.walkman.xperia.wm3.core.data.scanner.MediaScanner(ctx.applicationContext, com.sony.walkman.xperia.wm3.core.data.db.MediaDatabase.get(ctx.applicationContext)).scan()
+                            }
+                            updating = false
+                        }
+                    }
+                },
+                updating = updating,
             )
         }
         composable(

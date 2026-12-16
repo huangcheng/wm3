@@ -12,16 +12,16 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.sony.walkman.xperia.wm3.R
-import com.sony.walkman.xperia.wm3.ui.WmImage
 import com.sony.walkman.xperia.wm3.core.data.db.TrackEntity
 import com.sony.walkman.xperia.wm3.core.playback.PlayerController
 import com.sony.walkman.xperia.wm3.core.ui.art.CoverArtLoader
+import com.sony.walkman.xperia.wm3.ui.WmImage
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
@@ -37,35 +37,28 @@ fun MiniPlayer(
     Column(
         Modifier
             .fillMaxWidth()
-            .height(64.dp)
+            .height(72.dp)
             .background(Color.Black)
             .clickable { onOpenPlayer() },
     ) {
-        Box(
-            Modifier
-                .fillMaxWidth()
-                .height(2.dp)
-                .background(Color(0xFF333333)),
-        ) {
-            Box(
-                Modifier
-                    .fillMaxWidth(progress)
-                    .height(2.dp)
-                    .background(Color.White),
-            )
+        Box(Modifier.fillMaxWidth().height(2.dp).background(Color(0xFF333333))) {
+            Box(Modifier.fillMaxWidth(progress).height(2.dp).background(Color.White))
         }
         Row(
-            Modifier.fillMaxWidth().height(62.dp),
+            Modifier.fillMaxWidth().height(70.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
             MiniPlayerArt(track)
-            Column(Modifier.weight(1f).padding(horizontal = 6.dp)) {
+            Column(
+                Modifier.weight(1f).padding(horizontal = 8.dp),
+                horizontalAlignment = Alignment.CenterHorizontally,
+            ) {
                 if (track == null) {
                     Text(
                         text = stringResource(R.string.ID500008),
                         color = Color(0xFF99FFFFFF),
                         fontSize = 16.sp,
-                        modifier = Modifier.fillMaxWidth(),
+                        fontWeight = FontWeight.Light,
                     )
                 } else {
                     Text(
@@ -73,6 +66,7 @@ fun MiniPlayer(
                         color = Color.White,
                         fontSize = 18.sp,
                         fontWeight = FontWeight.Light,
+                        textAlign = TextAlign.Center,
                         maxLines = 1,
                         modifier = Modifier.fillMaxWidth().basicMarquee(iterations = 2),
                     )
@@ -81,21 +75,19 @@ fun MiniPlayer(
                         color = Color(0xB3FFFFFF),
                         fontSize = 14.sp,
                         fontWeight = FontWeight.Light,
+                        textAlign = TextAlign.Center,
                         maxLines = 1,
                         modifier = Modifier.fillMaxWidth(),
                     )
                 }
             }
             WmImage(
- resId = R.drawable.btn_audio_miniplayer_play_pause_normal_01,
- contentDescription = stringResource(if (state.isPlaying) R.string.ID510001 else R.string.ID510000),
- modifier = Modifier
-                    .padding(end = 11.dp)
-                    .size(42.dp)
-                    .clickable {
-                        controller.togglePlayPause()
-                    },
- )
+                resId = if (state.isPlaying) R.drawable.btn_audio_miniplayer_play_pause_normal_02 else R.drawable.btn_audio_miniplayer_play_pause_normal_01,
+                contentDescription = stringResource(if (state.isPlaying) R.string.ID510001 else R.string.ID510000),
+                modifier = Modifier.padding(end = 8.dp).size(48.dp).clickable {
+                    controller.togglePlayPause()
+                }.padding(8.dp),
+            )
         }
     }
 }
@@ -106,7 +98,7 @@ fun MiniPlayerArt(track: TrackEntity?) {
     LaunchedEffect(track?.id) {
         bitmap = if (track == null) null else withContext(Dispatchers.IO) { CoverArtLoader.load(track) }
     }
-    Box(Modifier.size(62.dp).background(Color(0xFF262626))) {
+    Box(Modifier.size(64.dp).padding(top = 8.dp).background(Color(0xFF262626))) {
         val bmp = bitmap
         if (bmp != null) {
             Image(
@@ -116,12 +108,12 @@ fun MiniPlayerArt(track: TrackEntity?) {
                 modifier = Modifier.fillMaxSize(),
             )
         } else {
-            WmImage(
- resId = R.drawable.ic_audio_play_substitute_jacket_no_track_picture,
- contentDescription = null,
- contentScale = ContentScale.Crop,
- modifier = Modifier.fillMaxSize()
- )
+            Image(
+                painter = androidx.compose.ui.res.painterResource(R.drawable.ic_audio_play_substitute_jacket_no_track_picture),
+                contentDescription = null,
+                contentScale = ContentScale.Crop,
+                modifier = Modifier.fillMaxSize(),
+            )
         }
     }
 }

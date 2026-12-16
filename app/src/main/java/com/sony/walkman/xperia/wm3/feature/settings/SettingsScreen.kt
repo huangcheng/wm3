@@ -4,7 +4,6 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
@@ -45,13 +44,22 @@ fun SettingsScreen(
     var showResetDialog by remember { mutableStateOf(false) }
     var showRebuildDialog by remember { mutableStateOf(false) }
     var statusText by remember { mutableStateOf("") }
+    var showSubDialog by remember { mutableStateOf<String?>(null) }
+    val state by controller.state.collectAsState()
 
     Column(Modifier.fillMaxSize().background(Color.Black)) {
         WmTopAppBar(title = stringResource(R.string.ID500019), onBack = onBack)
         LazyColumn(Modifier.fillMaxSize()) {
+            item { SectionHeader("Playback") }
             item {
-                SettingRow(stringResource(R.string.ID500067)) {
-                    val next = when (controller.state.value.repeatMode) {
+                SettingSwitchRow("Shuffle", state.shuffleMode) {
+                    controller.toggleShuffle()
+                    version++
+                }
+            }
+            item {
+                SettingValueRow("Repeat", repeatLabel(state.repeatMode)) {
+                    val next = when (state.repeatMode) {
                         RepeatMode.OFF -> RepeatMode.ALL
                         RepeatMode.ALL -> RepeatMode.ONE
                         RepeatMode.ONE -> RepeatMode.OFF
@@ -61,35 +69,42 @@ fun SettingsScreen(
                 }
             }
             item {
-                SettingSwitchRow("Shuffle", controller.state.value.shuffleMode) {
-                    controller.toggleShuffle()
-                    version++
+                SettingValueRow("Playback range", "All range:Continue with the next list after finishing the list that includes the selected song.") {
+                    showSubDialog = "Playback range"
                 }
             }
             item {
-                SettingSwitchRow(stringResource(R.string.ID500062), false) { }
-            }
-            item {
-                SettingSwitchRow("Cassette", prefs.cassetteMode) {
+                SettingSwitchRow(
+                    "Play on cassette tape screen",
+                    prefs.cassetteMode,
+                    "Display the cassette tape after a certain period of time when displaying the playback screen."
+                ) {
                     prefs.cassetteMode = !prefs.cassetteMode
                     version++
                 }
             }
             item {
-                SettingSwitchRow("Artist list display (album artist)", prefs.albumArtistMode) {
+                SettingValueRow(
+                    "Artist list display",
+                    if (prefs.albumArtistMode) "Album artist:Sort by album artist." else "Artist:Sort by song artist."
+                ) {
                     prefs.albumArtistMode = !prefs.albumArtistMode
                     version++
                 }
             }
+            item { SectionHeader("DSD") }
             item {
-                SettingSwitchRow("Display off mode", prefs.displayOffMode) {
-                    prefs.displayOffMode = !prefs.displayOffMode
-                    version++
-                }
+                SettingValueRow("USB output for DSD", "Auto:Automatically selects DSD-RAW or PCM based on output device.") { }
             }
-            item { SettingRow("Customize library icons") { onCustomizeIcons() } }
             item {
-                SettingRow("Database update (${if (scanning) "scanning…" else statusText})") {
+                SettingValueRow("Filtering during DSD playback", "Slow roll-off:Good for highly expressive music, such as breathy vocals or strings, to get the uniquely warm DSD sound.") { }
+            }
+            item {
+                SettingValueRow("Gain during DSD playback", "-3 dB:Recommended gain setting") { }
+            }
+            item { SectionHeader("Database") }
+            item {
+                SettingValueRow("Database update", if (scanning) "Scanning…" else statusText) {
                     if (!scanning) {
                         scanning = true
                         scope.launch {
@@ -102,10 +117,13 @@ fun SettingsScreen(
                     }
                 }
             }
-            item { SettingRow("Database rebuild") { showRebuildDialog = true } }
-            item { SettingRow("Initialize settings") { showResetDialog = true } }
-            item { SettingRow("Sound adjustment (unavailable on this device)") { } }
-            item { SettingRow("About W. Music") { statusText = "W. Music 4 Xperia 4.0.0" } }
+            item { SettingValueRow("Database rebuild", "") { showRebuildDialog = true } }
+            item { SettingValueRow("Customize library icons", "") { onCustomizeIcons() } }
+            item { SectionHeader("Other") }
+            item { SettingValueRow("Display off mode", "") { prefs.displayOffMode = !prefs.displayOffMode; version++ } }
+            item { SettingValueRow("Initialize settings", "") { showResetDialog = true } }
+            item { SettingValueRow("Sound adjustment", "Unavailable on this device") { } }
+            item { SettingValueRow("About W. Music", "W. Music 4 Xperia 4.0.0") { } }
         }
     }
 
@@ -145,35 +163,63 @@ fun SettingsScreen(
             dismissButton = { TextButton(onClick = { showRebuildDialog = false }) { Text(stringResource(R.string.ID500001)) } },
         )
     }
-}
-
-@Composable
-private fun SettingRow(title: String, onClick: () -> Unit) {
-    Row(
-        Modifier
-            .fillMaxWidth()
-            .height(56.dp)
-            .clickable { onClick() }
-            .padding(horizontal = 16.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Text(title, color = Color.White, fontSize = 16.sp, modifier = Modifier.weight(1f))
+    showSubDialog?.let { title ->
+        AlertDialog(
+            onDismissRequest = { showSubDialog = null },
+            title = { Text(title) },
+            text = { Text("This setting is not available on this device.") },
+            confirmButton = { TextButton(onClick = { showSubDialog = null }) { Text(stringResource(R.string.ID500000)) } },
+        )
     }
-    Box(Modifier.fillMaxWidth().height(1.dp).background(Color(0x33FFFFFF)))
+}
+
+private fun repeatLabel(mode: RepeatMode): String = when (mode) {
+    RepeatMode.OFF -> "Repeat off"
+    RepeatMode.ALL -> "Repeat all"
+    RepeatMode.ONE -> "Repeat one"
 }
 
 @Composable
-private fun SettingSwitchRow(title: String, checked: Boolean, onToggle: () -> Unit) {
+private fun SectionHeader(title: String) {
+    Text(
+        text = title,
+        color = Color(0xFF99FFFFFF),
+        fontSize = 16.sp,
+        fontWeight = FontWeight.Normal,
+        modifier = Modifier.fillMaxWidth().padding(start = 16.dp, end = 16.dp, top = 16.dp, bottom = 8.dp),
+    )
+}
+
+@Composable
+private fun SettingValueRow(title: String, subtitle: String, onClick: () -> Unit) {
+    Column(
+        Modifier
+            .fillMaxWidth()
+            .clickable { onClick() }
+            .padding(horizontal = 16.dp, vertical = 8.dp),
+    ) {
+        Text(title, color = Color.White, fontSize = 20.sp)
+        if (subtitle.isNotBlank()) {
+            Text(subtitle, color = Color(0xFF99FFFFFF), fontSize = 14.sp)
+        }
+    }
+}
+
+@Composable
+private fun SettingSwitchRow(title: String, checked: Boolean, subtitle: String = "", onToggle: () -> Unit) {
     Row(
         Modifier
             .fillMaxWidth()
-            .height(56.dp)
             .clickable { onToggle() }
-            .padding(horizontal = 16.dp),
+            .padding(horizontal = 16.dp, vertical = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Text(title, color = Color.White, fontSize = 16.sp, modifier = Modifier.weight(1f))
+        Column(Modifier.weight(1f)) {
+            Text(title, color = Color.White, fontSize = 20.sp)
+            if (subtitle.isNotBlank()) {
+                Text(subtitle, color = Color(0xFF99FFFFFF), fontSize = 14.sp)
+            }
+        }
         Switch(checked = checked, onCheckedChange = null)
     }
-    Box(Modifier.fillMaxWidth().height(1.dp).background(Color(0x33FFFFFF)))
 }

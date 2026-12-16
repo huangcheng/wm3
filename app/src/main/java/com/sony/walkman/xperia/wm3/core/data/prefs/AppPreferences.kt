@@ -38,7 +38,7 @@ class AppPreferences(context: Context) {
     }
 
     fun isIconEnabled(icon: LibraryIcon): Boolean =
-        prefs.getBoolean(icon.enabledKey, icon != LibraryIcon.HIGH_RES && icon != LibraryIcon.USB_DAC)
+        prefs.getBoolean(icon.enabledKey, true)
 
     fun setIconEnabled(icon: LibraryIcon, enabled: Boolean) {
         prefs.edit().putBoolean(icon.enabledKey, enabled).apply()
