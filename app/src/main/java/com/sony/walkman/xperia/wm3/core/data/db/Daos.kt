@@ -75,7 +75,7 @@ interface TrackDao {
     suspend fun getFirstByArtist(artistId: Long): TrackEntity?
 
     @Upsert
-    suspend fun upsert(track: TrackEntity)
+    suspend fun upsert(track: TrackEntity): Long
 
     @Upsert
     suspend fun upsertAll(tracks: List<TrackEntity>)
@@ -259,6 +259,12 @@ interface CueSheetDao {
 
     @Query("SELECT * FROM cue_sheets WHERE data = :path LIMIT 1")
     suspend fun findByPath(path: String): CueSheetEntity?
+
+    @Query("DELETE FROM cue_sheet_tracks WHERE cueSheetId = :sheetId")
+    suspend fun clearTracks(sheetId: Long)
+
+    @Query("SELECT * FROM cue_sheet_tracks WHERE cueSheetId = :sheetId")
+    suspend fun getTracks(sheetId: Long): List<CueSheetTrackEntity>
 
     @Upsert
     suspend fun upsert(sheet: CueSheetEntity): Long

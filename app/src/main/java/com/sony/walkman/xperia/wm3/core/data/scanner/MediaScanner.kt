@@ -258,6 +258,45 @@ class MediaScanner(context: Context, private val db: MediaDatabase) {
                     dateModified = cue.lastModified(),
                 )
             )
+            val audio = parsed.apeFileName?.let { File(cue.parentFile, it) }
+            if (audio != null && audio.isFile) {
+                val audioPath = audio.absolutePath
+                val audioDuration = readMetadata(audioPath).durationMs
+                val realSheetId = if (sheetId > 0) sheetId else db.cueSheetDao().findByPath(cue.absolutePath)?.id ?: sheetId
+                db.cueSheetDao().clearTracks(realSheetId)
+                // Remove cue tracks from a previous scan and any old cue rows of this sheet
+                parsed.tracks.forEachIndexed { idx, cueTrack ->
+                    val startMs = cueTrack.startTimeMs
+                    val startSec = (startMs / 1000).toInt()
+                    val last = idx == parsed.tracks.lastIndex
+                    val duration = when {
+                        cueTrack.durationMs > 0 -> cueTrack.durationMs
+                        last && audioDuration > 0 -> (audioDuration - startMs).coerceAtLeast(0)
+                        else -> 0
+                    }
+                    val title = cueTrack.title ?: (parsed.title ?: audio.nameWithoutExtension) + " ${idx + 1}"
+                    val cuePath = "$audioPath#cue=$realSheetId:$idx"
+                    val existingCue = db.trackDao().findByPath(cuePath)
+                    val row = TrackEntity(
+                        id = existingCue?.id ?: 0,
+                        data = cuePath,
+                        title = title,
+                        titleKey = TextNormalizer.normalizeKey(title),
+                        displayName = title,
+                        displayNameKey = TextNormalizer.normalizeKey(title),
+                        artist = cueTrack.performer ?: parsed.performer.orEmpty(),
+                        album = parsed.title.orEmpty(),
+                        duration = duration,
+                        startTime = startSec,
+                        scanDate = System.currentTimeMillis(),
+                        mediaType = 2,
+                    )
+                    val trackId = existingCue?.id ?: db.trackDao().upsert(row)
+                    db.cueSheetDao().upsertTrack(
+                        CueSheetTrackEntity(mediaId = trackId, cueSheetId = realSheetId, trackOrder = idx)
+                    )
+                }
+            }
             count++
         }
         return count

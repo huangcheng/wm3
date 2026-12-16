@@ -123,15 +123,28 @@ class PlayerController private constructor(context: Context) {
         player = null
     }
 
-    private fun toMediaItem(track: TrackEntity): MediaItem =
-        MediaItem.Builder()
+    private fun toMediaItem(track: TrackEntity): MediaItem {
+        val uri = track.data.substringBefore("#cue=")
+        val builder = MediaItem.Builder()
             .setMediaId(track.id.toString())
-            .setUri(track.data)
+            .setUri(uri)
             .setMediaMetadata(
                 MediaMetadata.Builder()
                     .setTitle(track.title ?: track.displayName)
                     .build()
-            ).build()
+            )
+        // CUE sheet tracks carry a start time (seconds) and a clipped duration
+        if (track.startTime > 0) {
+            val endMs = (track.startTime * 1000L) + track.duration
+            builder.setClippingConfiguration(
+                MediaItem.ClippingConfiguration.Builder()
+                    .setStartPositionMs(track.startTime * 1000L)
+                    .setEndPositionMs(endMs)
+                    .build()
+            )
+        }
+        return builder.build()
+    }
 
     fun play(tracks: List<TrackEntity>, startIndex: Int) {
         val p = player

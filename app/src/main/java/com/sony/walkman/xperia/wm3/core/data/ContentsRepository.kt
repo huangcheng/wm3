@@ -145,9 +145,6 @@ class ContentsRepository(
 
     suspend fun removeAllFromPlaylist(playlistId: Long) = playlistDao.clearPlaylistTracks(playlistId)
 
-    fun observeCueSheet(id: Long) = cueSheetDao.observeCueSheets()
-    fun observeCueSheetById(id: Long) = cueSheetDao.observeTracks(id)
-
     fun visibleLibraryIcons(): List<com.sony.walkman.xperia.wm3.core.data.prefs.LibraryIcon> =
         prefs.loadIconOrder().filter { icon ->
             prefs.isIconEnabled(icon) &&

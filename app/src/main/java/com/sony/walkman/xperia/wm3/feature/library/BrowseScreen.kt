@@ -13,12 +13,14 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.*
+import androidx.compose.runtime.collectAsState
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.sony.walkman.xperia.wm3.R
@@ -49,6 +51,7 @@ fun BrowseScreen(
     onOpenPlaylist: (PlaylistEntity) -> Unit,
     onOpenSearch: () -> Unit,
     onOpenSettings: () -> Unit = {},
+    onOpenCueSheet: (CueSheetEntity) -> Unit = {},
 ) {
     var menuExpanded by remember { mutableStateOf(false) }
     Column(Modifier.fillMaxSize().background(Color.Black)) {
@@ -82,7 +85,7 @@ fun BrowseScreen(
                 LibraryAction.FAVORITE -> FavoritesContainer(repo, controller, onTrackClick, onOpenAlbum, onOpenPlaylist)
                 LibraryAction.RECENT_TRANSPORT -> TrackList(repo.observeRecentlyAdded(), repo, controller, onTrackClick)
                 LibraryAction.QUALITY -> TrackList(repo.observeHiRes(), repo, controller, onTrackClick)
-                LibraryAction.CUE_SHEET -> CueSheetList(repo)
+                LibraryAction.CUE_SHEET -> CueSheetList(repo, onOpenCueSheet)
                 LibraryAction.USB_DAC -> EmptyMessage(stringResource(R.string.ID510047))
             }
         }
@@ -285,31 +288,72 @@ fun YearList(repo: ContentsRepository, onOpenYear: (Int) -> Unit) {
 
 @Composable
 fun FolderList(repo: ContentsRepository, controller: PlayerController, onTrackClick: (List<TrackEntity>, Int) -> Unit) {
-    val folders by repo.observeFolders().collectAsState(initial = emptyList())
-    var expandedFolder by remember { mutableStateOf<String?>(null) }
-    val folderFlow = remember(expandedFolder) { expandedFolder?.let { repo.observeFolderTracks(it) } ?: repo.observeTracks() }
-    val folderTracks by folderFlow.collectAsState(initial = emptyList())
+    val allTracks by repo.observeTracks().collectAsState(initial = emptyList())
+    var currentPath by remember { mutableStateOf<String?>(null) }
+    val baseDir = allTracks.firstOrNull()?.data?.substringBeforeLast('/')?.substringBeforeLast('/') ?: "/storage/emulated/0"
+    // Build direct children folders and tracks for the current libroot path
+    val entries = remember(allTracks, currentPath) {
+        val root = currentPath
+        if (root == null) {
+            val storage = "/storage/emulated/0"
+            val dirs = allTracks.map { it.data }.filter { it.startsWith(storage) }
+                .mapNotNull { run {
+                    val rel = it.removePrefix(storage).trimStart('/')
+                    val seg = rel.substringBefore('/', "")
+                    seg.ifEmpty { null }
+                } }.distinct().sorted()
+            Pair(dirs, emptyList<TrackEntity>())
+        } else {
+            val prefix = currentPath!!.trimEnd('/') + "/"
+            val dirs = allTracks.filter { it.data.startsWith(prefix) }
+                .mapNotNull { t ->
+                    val rel = t.data.removePrefix(prefix)
+                    val seg = rel.substringBefore('/', "")
+                    if (seg.isNotEmpty() && rel.contains('/')) seg else null
+                }.distinct().sorted()
+            val tracks = allTracks.filter { t ->
+                val parent = t.data.substringBeforeLast('/')
+                parent == currentPath
+            }.sortedBy { it.displayName }
+            Pair(dirs, tracks)
+        }
+    }
+    val (dirs, tracks) = entries
     LazyColumn(Modifier.fillMaxSize()) {
-        if (expandedFolder == null) {
-            items(folders) { folder ->
+        if (currentPath == null) {
+            // Storage top row (original storage_top_row: 72dp, 64dp icon start 8dp)
+            item {
                 ArtworkRow(
-                    title = folder.substringAfterLast('/'),
+                    title = "Internal memory",
                     subtitle = "",
                     bitmap = null,
-                    artworkRes = R.drawable.ic_music_library_list_folder,
-                    onClick = { expandedFolder = folder },
+                    artworkRes = R.drawable.ic_music_library_list_storage_internal_memory,
+                    onClick = { currentPath = "/storage/emulated/0" },
                 )
             }
         } else {
             item {
                 Row(
-                    Modifier.fillMaxWidth().height(56.dp).clickable { expandedFolder = null },
+                    Modifier.fillMaxWidth().height(48.dp).clickable {
+                        val parent = currentPath!!.substringBeforeLast('/')
+                        currentPath = if (parent == "/storage" || parent.isEmpty()) null else parent
+                    }.padding(horizontal = 16.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
-                    Text("← " + expandedFolder.orEmpty(), color = Color(0xFF99FFFFFF), modifier = Modifier.padding(16.dp))
+                    Text("← " + currentPath.orEmpty(), color = Color(0xFF99FFFFFF), fontSize = 14.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
                 }
             }
-            items(folderTracks, key = { it.id }) { track ->
+            items(dirs) { dir ->
+                val childPath = currentPath!!.trimEnd('/') + "/" + dir
+                ArtworkRow(
+                    title = dir,
+                    subtitle = "",
+                    bitmap = null,
+                    artworkRes = R.drawable.ic_music_library_list_folder,
+                    onClick = { currentPath = childPath },
+                )
+            }
+            items(tracks, key = { it.id }) { track ->
                 val (fmtLabel, hiRes) = trackFormatLabel(track)
                 TrackRow(
                     title = track.title ?: track.displayName,
@@ -318,9 +362,9 @@ fun FolderList(repo: ContentsRepository, controller: PlayerController, onTrackCl
                     formatLabel = fmtLabel,
                     hiRes = hiRes,
                     onClick = {
-                        val idx = folderTracks.indexOf(track)
-                        controller.play(folderTracks, idx)
-                        onTrackClick(folderTracks, idx)
+                        val idx = tracks.indexOf(track)
+                        controller.play(tracks, idx)
+                        onTrackClick(tracks, idx)
                     },
                 )
             }
@@ -488,11 +532,30 @@ fun FavoritesContainer(
 }
 
 @Composable
-fun CueSheetList(repo: ContentsRepository) {
+fun CueSheetList(repo: ContentsRepository, onOpenCueSheet: (CueSheetEntity) -> Unit = {}) {
     val sheets by repo.observeCueSheets().collectAsState(initial = emptyList())
     LazyColumn(Modifier.fillMaxSize()) {
         items(sheets, key = { it.id }) { sheet ->
-            ArtworkRow(title = sheet.album.orEmpty(), subtitle = sheet.artist.orEmpty(), bitmap = null, artworkRes = null, onClick = {})
+            ArtworkRow(title = sheet.album.orEmpty(), subtitle = sheet.artist.orEmpty(), bitmap = null, artworkRes = null, onClick = { onOpenCueSheet(sheet) })
         }
+    }
+}
+
+@Composable
+fun CueSheetTracksScreen(
+    cueSheetId: Long,
+    repo: ContentsRepository,
+    controller: PlayerController,
+    onBack: () -> Unit,
+    onOpenPlayer: () -> Unit,
+) {
+    val sheet by repo.observeCueSheets().collectAsState(initial = emptyList())
+    val tracks by repo.observeCueSheetTracks(cueSheetId).collectAsState(initial = emptyList())
+    val title = sheet.firstOrNull { it.id == cueSheetId }?.album ?: stringResource(R.string.ID520007)
+    Column(Modifier.fillMaxSize().background(Color.Black)) {
+        WmTopAppBar(title = title, showPlaybackTransition = true, onPlaybackTransition = onOpenPlayer)
+        Box(Modifier.fillMaxWidth().height(1.dp).background(Color(0xFF99FFFFFF)))
+        Box(Modifier.weight(1f)) { TrackListContent(tracks, repo, controller) { _, _ -> } }
+        MiniPlayer(controller, onOpenPlayer)
     }
 }

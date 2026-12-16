@@ -92,6 +92,7 @@ fun AppNav(
                 onOpenPlaylist = { playlist -> nav.navigate("playlist/${playlist.id}") },
                 onOpenSearch = { nav.navigate("search") },
                 onOpenSettings = { nav.navigate("settings") },
+                onOpenCueSheet = { sheet -> nav.navigate("cuesheet/${sheet.id}") },
             )
         }
         composable("album/{id}", arguments = listOf(navArgument("id") { type = NavType.LongType })) { entry ->
@@ -191,6 +192,14 @@ fun AppNav(
         }
         composable("help") {
             HelpScreen(onBack = { nav.popBackStack() })
+        }
+        composable("cuesheet/{id}", arguments = listOf(navArgument("id") { type = NavType.LongType })) { entry ->
+            CueSheetTracksScreen(
+                cueSheetId = entry.arguments?.getLong("id") ?: 0L,
+                repo = repo, controller = controller,
+                onBack = { nav.popBackStack() },
+                onOpenPlayer = { nav.navigate("player") },
+            )
         }
         composable("queue") {
             com.sony.walkman.xperia.wm3.feature.queue.PlayQueueScreen(
