@@ -1,0 +1,604 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ID500000">OK</string>
+    <string name="ID500001">Отмена</string>
+    <string name="ID500002">Да</string>
+    <string name="ID500003">Нет</string>
+    <string name="ID500004">Вкл.</string>
+    <string name="ID500005">Выкл.</string>
+    <string name="ID500006">Доступно</string>
+    <string name="ID500007">Нет</string>
+    <string name="ID500008">Нет данных</string>
+    <string name="ID500009">-</string>
+    <string name="ID500010">--</string>
+    <string name="ID500011">----</string>
+    <string name="ID500013">---:--</string>
+    <string name="ID500014">/</string>
+    <string name="ID500015">:</string>
+    <string name="ID500016">Удалить</string>
+    <string name="ID500017">Готово</string>
+    <string name="ID500018">Закрыть</string>
+    <string name="ID500019">Настройка</string>
+    <string name="ID500020">Параметры</string>
+    <string name="ID500021">Подробная инф. о песне</string>
+    <string name="ID500022">Название</string>
+    <string name="ID500023">Исполнитель</string>
+    <string name="ID500024">Исполнитель альбома</string>
+    <string name="ID500025">Альбом</string>
+    <string name="ID500026">Жанр</string>
+    <string name="ID500027">Год выпуска</string>
+    <string name="ID500028">Композитор</string>
+    <string name="ID500029">Дорожка</string>
+    <string name="ID500030">Диск</string>
+    <string name="ID500031">Имя файла</string>
+    <string name="ID500032">Расположение файла</string>
+    <string name="ID500033">Продолжительность</string>
+    <string name="ID500034">Текст песни</string>
+    <string name="ID500035">Кодек</string>
+    <string name="ID500036">Скорость передачи бит</string>
+    <string name="ID500037">Частота дискретизации</string>
+    <string name="ID500038">Глубина звука</string>
+    <string name="ID500039">Кбит/сек</string>
+    <string name="ID500040">кГц</string>
+    <string name="ID500041">МГц</string>
+    <string name="ID500042">бит</string>
+    <string name="ID500043">VBR</string>
+    <string name="ID500044">MP3</string>
+    <string name="ID500045">AAC</string>
+    <string name="ID500046">WMA</string>
+    <string name="ID500047">LinearPCM</string>
+    <string name="ID500048">PCM</string>
+    <string name="ID500049">AIFF</string>
+    <string name="ID500050">FLAC</string>
+    <string name="ID500051">ALAC</string>
+    <string name="ID500052">Apple Lossless</string>
+    <string name="ID500053">DSD</string>
+    <string name="ID500054">APE</string>
+    <string name="ID500055">MQA</string>
+    <string name="ID500056">Hi-Res</string>
+    <string name="ID500057">Местоположение хранилища</string>
+    <string name="ID500058">Внутр. накопитель</string>
+    <string name="ID500059">Карта SD</string>
+    <string name="ID500060">Руководство по эксплуатации</string>
+    <string name="ID500061">%1$s кГц / %2$s бит</string>
+    <string name="ID500062">Отображение слов</string>
+    <string name="ID500064">Сброс настроек</string>
+    <string name="ID500065">О Музыкальном плеере</string>
+    <string name="ID500066">"Version %1$s
+©%2$s
+Sony Corporation"</string>
+    <string name="ID500067">Другие</string>
+    <string name="ID500068">Авто</string>
+    <string name="ID500069">Музыкальный плеер</string>
+    <string name="ID500072">Регулировка</string>
+    <string name="ID500073">Сохранить текущие настройки</string>
+    <string name="ID500074">Выберите место сохранения</string>
+    <string name="ID500077">Качество High-Resolution</string>
+    <string name="ID500082">TRACK %02d</string>
+    <string name="ID500098">%s</string>
+    <string name="ID500100">Очистить ввод</string>
+    <string name="ID500104">999+</string>
+    <string name="ID500105">Больше не показывать</string>
+    <string name="ID500106">Композиции на этом альбоме</string>
+    <string name="ID500107">Альбомы этого исполнителя</string>
+    <string name="ID500108">ON</string>
+    <string name="ID500109">OFF</string>
+    <string name="ID500110">Композиции</string>
+    <string name="ID500111">Альбомы</string>
+    <string name="ID500112">Исполнители</string>
+    <string name="ID500116">-----:--</string>
+    <string name="ID500117">Hi-Res</string>
+    <string name="ID500118">Качество CD</string>
+    <string name="ID500119">Сжатый формат</string>
+    <string name="ID500120">Загрузка…</string>
+    <string name="ID500121">31</string>
+    <string name="ID500122">62</string>
+    <string name="ID500123">125</string>
+    <string name="ID500124">250</string>
+    <string name="ID500125">500</string>
+    <string name="ID500126">1K</string>
+    <string name="ID500127">2K</string>
+    <string name="ID500128">4K</string>
+    <string name="ID500129">8K</string>
+    <string name="ID500130">16K</string>
+    <string name="ID500131">Вкл.</string>
+    <string name="ID500132">Выкл.</string>
+    <string name="ID500133">Гц</string>
+    <string name="ID500134">dB</string>
+    <string name="ID500135">Увеличить</string>
+    <string name="ID500136">Уменьшить</string>
+    <string name="ID500137">Выбор хранилища</string>
+    <string name="ID500138">Папки для импорта</string>
+    <string name="ID500139">Расположение папки</string>
+    <string name="ID500140">Подробная информация о папке</string>
+    <string name="ID500500">"Удалить?
+
+%s"</string>
+    <string name="ID500501">"Удалено.
+
+%s"</string>
+    <string name="ID500502">Удаление невозможно.</string>
+    <string name="ID500503">"Подтвердите удаление следующего элемента.
+Примечание.
+Не извлекайте карту SD во время удаления.
+
+%s"</string>
+    <string name="ID500504">Нет карты SD. Вставьте карту SD.</string>
+    <string name="ID500505">"Подождите.
+
+Примечание.
+Не выключайте питание во время процесса."</string>
+    <string name="ID500506">Текст песни недоступен.</string>
+    <string name="ID500507">Текст песни нечитаемый.</string>
+    <string name="ID500508">Не редактируется</string>
+    <string name="ID500511">"Добавлено.
+
+%s"</string>
+    <string name="ID500515">"Сохранено.
+
+%s"</string>
+    <string name="ID500516">"Изменения не будут сохранены.
+Продолжить?"</string>
+    <string name="ID500517">"Это приведет к восстановлению настроек музыкального плеера до исходных. Параметры библиотеки и регулировки звука останутся прежними.
+Продолжить?"</string>
+    <string name="ID500518">Выполнен сброс настроек музыкального плеера.</string>
+    <string name="ID500524">"Заменить?
+
+%s"</string>
+    <string name="ID500525">"%s
+
+Перезаписать сохраненные настройки текущими.
+Продолжить?"</string>
+    <string name="ID500527">"Это приведет к восстановлению настроек регулировки звука до исходных. Сохраненные настройки звука останутся прежними.
+Продолжить?"</string>
+    <string name="ID500528">Выполнен сброс настроек регулировки звука.</string>
+    <string name="ID500540">Подходящие элементы не найдены.</string>
+    <string name="ID500541">Добавьте избранные альбомы из контекстного меню.</string>
+    <string name="ID500542">Добавьте избранные списки воспроизведения из контекстного меню.</string>
+    <string name="ID500543">Дважды нажмите для перехода к приложению Музыкальный плеер.</string>
+    <string name="ID500544">"Загрузка завершена.
+
+%s"</string>
+    <string name="ID500547">"Это приведет к восстановлению настроек регулировки звука до исходных.
+Продолжить?"</string>
+    <string name="ID510000">Воспроизвести</string>
+    <string name="ID510001">Пауза</string>
+    <string name="ID510002">Экран воспроизведения</string>
+    <string name="ID510005">Отобр. экран воспр. маг. ленты</string>
+    <string name="ID510006">Предыдущая песня</string>
+    <string name="ID510007">Следующая песня</string>
+    <string name="ID510008">Воспроизведение</string>
+    <string name="ID510009">Произв. воспр-е</string>
+    <string name="ID510010">Повтор</string>
+    <string name="ID510011">Повтор выключен</string>
+    <string name="ID510012">Повтор 1 композиции</string>
+    <string name="ID510013">Повтор всех</string>
+    <string name="ID510014">Диапазон воспроизведения</string>
+    <string name="ID510015">Все диапазоны</string>
+    <string name="ID510016">Выбранный диапазон</string>
+    <string name="ID510017">Воспр. на экране маг. ленты</string>
+    <string name="ID510019">Вывод USB для DSD</string>
+    <string name="ID510020">DoP</string>
+    <string name="ID510021">Фильтр воспроизведения DSD</string>
+    <string name="ID510022">Плавный спад</string>
+    <string name="ID510023">Резкий спад</string>
+    <string name="ID510024">Усиление воспроизведения DSD</string>
+    <string name="ID510025">0 dB</string>
+    <string name="ID510026">-3 dB</string>
+    <string name="ID510029">Аудиовыход USB</string>
+    <string name="ID510030">Вывод Bluetooth аудио</string>
+    <string name="ID510031">"Вкл.
+Произв. воспр-е"</string>
+    <string name="ID510032">"Выкл.
+Произв. воспр-е"</string>
+    <string name="ID510033">"Руководство по эксплуатации
+Экран воспроизведения"</string>
+    <string name="ID510039">Стерео мини:</string>
+    <string name="ID510040">Балансное стандартное:</string>
+    <string name="ID510043">Воспроизвести данный список в произвольном порядке</string>
+    <string name="ID510044">Воспроизвести далее</string>
+    <string name="ID510045">Время воспроизведения аудио</string>
+    <string name="ID510047">USB DAC</string>
+    <string name="ID510050">INPUT</string>
+    <string name="ID510051">No signal</string>
+    <string name="ID510052">Нет входного сигнала</string>
+    <string name="ID510500">Дважды нажмите на мини-плеер для перехода к экрану воспроизведения.</string>
+    <string name="ID510502">Проведите по экрану для перемещения между экранами.</string>
+    <string name="ID510503">Перейти к след. списку после списка с выбр. композицией.</string>
+    <string name="ID510504">Воспроизведение только списка с выбранной композицией.</string>
+    <string name="ID510505">Отобр. маг. ленты через опр. время после отображения экрана воспроизведения.</string>
+    <string name="ID510507">Автовыбор DSD-RAW/PCM в зависимости от целевого устройства.</string>
+    <string name="ID510508">Невозможно вывести в формате DSD с частотой 11,2 МГц.</string>
+    <string name="ID510511">Для экспрессивной музыки (вокала, струнных), чтобы получить уник. звук DSD.</string>
+    <string name="ID510512">Для энергичной музыки: насыщенный звук с энергичным вступлением.</string>
+    <string name="ID510513">Уст. уровня как в PCM. Это может вызвать иск. в нек. композициях.</string>
+    <string name="ID510514">Рекомендованная настройка усиления</string>
+    <string name="ID510515">Воспроизведение невозможно.</string>
+    <string name="ID510516">Формат файла не поддерживается, воспроизведение невозможно.</string>
+    <string name="ID510517">Воспроизведение невозможно; файл не существует.</string>
+    <string name="ID510518">Отображается экран магнитофонной ленты. Нажмите дважды для возвращения к экрану воспроизведения.</string>
+    <string name="ID510519">Проведите по экрану влево/вправо для перемещ.</string>
+    <string name="ID510520">Удалить композицию, которая воспроизводится в настоящий момент?</string>
+    <string name="ID510522">"Проведите по экрану вверх для перехода к экрану Регулировка звука.
+Проведите по экрану вниз для перехода к экрану Верхний уровень библиотеки.
+Проведите по экрану влево для перехода к экрану Избранное/Закладки.
+Проведите по экрану вправо для перехода к экрану Очередь воспроизведения."</string>
+    <string name="ID510523">"Следующее в очереди на воспроизведение после текущей композиции.
+
+%s"</string>
+    <string name="ID510524">Невозможно выполнить данное действие во время воспроизведения файлов разметки.</string>
+    <string name="ID510527">"Невозможно подтвердить подкл. к устр. воспроизведения.
+Выберите USB DAC в настройках USB при подключении."</string>
+    <string name="ID510528">"Не удается вывести аудио USB DAC на разъем для наушников.
+Проверьте назначение аудиовыхода."</string>
+    <string name="ID510529">Включить USB DAC?</string>
+    <string name="ID510530">Выключить USB DAC?</string>
+    <string name="ID510531">Проведите по кнопке воспр. для перехода к пред./след. композиции.</string>
+    <string name="ID510532">"Проведите по экрану вверх для перехода к экрану Регулировка звука.
+Проведите по экрану вниз для перехода к экрану Верхний уровень библиотеки.
+Проведите по экрану влево, не касаясь кнопки воспроизведения, для перехода к экрану Избранное/Закладки.
+Проведите по экрану вправо, не касаясь кнопки воспроизведения, для перехода к экрану Очередь воспроизведения.
+Проведите по кнопке воспроизведения влево для воспроизведения следующей композиции.
+Проведите по кнопке воспроизведения вправо для воспроизведения предыдущей композиции."</string>
+    <string name="ID520000">Верхний уровень библиотеки</string>
+    <string name="ID520001">Все</string>
+    <string name="ID520002">Вс</string>
+    <string name="ID520003">etc.</string>
+    <string name="ID520004">Все композиции</string>
+    <string name="ID520005">От новых к старым</string>
+    <string name="ID520006">Папка</string>
+    <string name="ID520007">Файлов разметки</string>
+    <string name="ID520008">Библиотека</string>
+    <string name="ID520009">Списки воспр.</string>
+    <string name="ID520010">Очередь воспр.</string>
+    <string name="ID520022">★ Избранное</string>
+    <string name="ID520024">Добавить в список воспроизв.</string>
+    <string name="ID520028">Добавить в другой список воспроизведения</string>
+    <string name="ID520030">Исключить из данного списка</string>
+    <string name="ID520031">Исключить все</string>
+    <string name="ID520033">Изм. пос. комп.</string>
+    <string name="ID520034">Выб. эл-ты для отобр.</string>
+    <string name="ID520035">Сброс настр. отобр. эл-тов</string>
+    <string name="ID520036">Обновить базу данных</string>
+    <string name="ID520037">Восстановить базу данных</string>
+    <string name="ID520038">База данных</string>
+    <string name="ID520039">Создание базы данных</string>
+    <string name="ID520040">Контекстное меню</string>
+    <string name="ID520041">Отобр. списка исполнителей</string>
+    <string name="ID520043">Меню параметров</string>
+    <string name="ID520044">Список для добавления</string>
+    <string name="ID520045">"Добавлено
+Избранное"</string>
+    <string name="ID520046">"Не добавлено
+Избранное"</string>
+    <string name="ID520047">"Руководство по эксплуатации
+Верхний уровень библиотеки"</string>
+    <string name="ID520048">Избранное</string>
+    <string name="ID520050">Новый список воспр.</string>
+    <string name="ID520051">Создать новый список воспр.</string>
+    <string name="ID520052">Удалить все списки воспр.</string>
+    <string name="ID520053">Название списка воспроизведения</string>
+    <string name="ID520054">Переименовать список воспр.</string>
+    <string name="ID520055">Композиция</string>
+    <string name="ID520056">Изм. поряд. альбомов</string>
+    <string name="ID520057">Изм. поряд. сп. воспр.</string>
+    <string name="ID520058">Изменить порядок избранного</string>
+    <string name="ID520059">Добавить в избранное</string>
+    <string name="ID520060">Добавить в конец очереди воспроизведения</string>
+    <string name="ID520061">Очистить очередь воспроизведения и добавить</string>
+    <string name="ID520062">Очередь воспр. Изменена</string>
+    <string name="ID520063">"Избранных композиций:
+%s"</string>
+    <string name="ID520064">"Избранных альбомов:
+%s"</string>
+    <string name="ID520065">"Избранных списков воспроизведения:
+%s"</string>
+    <string name="ID520066">Добавить папку</string>
+    <string name="ID520067">Добавить эту папку</string>
+    <string name="ID520068">Исключить эту папку</string>
+    <string name="ID520500">Композиций нет.</string>
+    <string name="ID520501">Нет доступных композиций. Передача композиций с подключенного устройства или загрузка композиций.</string>
+    <string name="ID520504">Нет доступных файлов разметки.</string>
+    <string name="ID520505">Очередь воспр. пуста.</string>
+    <string name="ID520506">"Обновить базу данных, чтобы включить эту настройку?
+
+Совет. Вы можете обновить базу данных в любой момент, нажав кнопку Обновить на экране Верхний уровень библиотеки."</string>
+    <string name="ID520507">Ошибка базы данных. Восстановите базу данных в разделе Настройка меню параметров.</string>
+    <string name="ID520508">Не удается скрыть все элементы. Выберите один или несколько элементов.</string>
+    <string name="ID520509">Восстановить исходные настройки отображения элементов?</string>
+    <string name="ID520510">"Для изменения порядка нажмите и удерживайте элемент.
+Нажмите USB DAC, чтобы использовать функцию USB DAC."</string>
+    <string name="ID520511">Нажмите кнопку Обновить для обновления базы данных.</string>
+    <string name="ID520512">Обновить базу данных?</string>
+    <string name="ID520513">База данных обновлена.</string>
+    <string name="ID520514">База данных восстановлена.</string>
+    <string name="ID520515">Ошибка базы данных.</string>
+    <string name="ID520516">"Восстановление базы данных композиций. Это может занять некоторое время.
+Продолжить?"</string>
+    <string name="ID520517">Доб. композиции кнопкой Избранное на экране воспр. или в контекстн. меню отдельной композиции.</string>
+    <string name="ID520518">Добавляйте композиции из меню параметров или из контекстного меню.</string>
+    <string name="ID520519">Сортировать по исполнителю композиции.</string>
+    <string name="ID520520">Сортировать по исполнителю альбома.</string>
+    <string name="ID520526">"Не удалось обновить.
+
+%s"</string>
+    <string name="ID520528">Данная композиция уже добавлена в список. Добавить ее еще раз?</string>
+    <string name="ID520529">Некоторые композиции уже добавлены в список. Добавить только композиции, отсутствующие в списке?</string>
+    <string name="ID520530">Добавить все композиции, включая те, что уже были добавлены в список?</string>
+    <string name="ID520531">"Исключено.
+
+%s"</string>
+    <string name="ID520532">"Исключить все композиции из списка?
+
+%s"</string>
+    <string name="ID520533">"Все композиции были исключены из списка.
+
+%s"</string>
+    <string name="ID520534">Невозможно выполнить данное действие для композиций в файлах разметки.</string>
+    <string name="ID520535">Восстановить базу данных композиций.</string>
+    <string name="ID520536">Обновить базу данных.</string>
+    <string name="ID520537">"Все композиции, которые вы хотите добавить, уже есть в списке.
+Добавить их еще раз?"</string>
+    <string name="ID520538">Дважды нажмите кнопку Обновить для обновления базы данных.</string>
+    <string name="ID520539">"Доступ ко всем функциям возможен с помощью Верхнего уровня библиотеки.
+Для изменения порядка нажмите и удерживайте элемент.
+Дважды коснитесь USB DAC, чтобы включить функцию USB DAC."</string>
+    <string name="ID520540">"Список воспроизведения создан.
+
+%s"</string>
+    <string name="ID520541">Невозможно добавить дополнительные списки воспроизведения.</string>
+    <string name="ID520542">Удалить все списки воспроизведения?</string>
+    <string name="ID520543">Все списки воспроизведения удалены.</string>
+    <string name="ID520544">Список воспроизведения переименован.</string>
+    <string name="ID520545">Добавить списки воспроизведения из меню параметров.</string>
+    <string name="ID520546">"Уже в Избранном.
+
+%s"</string>
+    <string name="ID520547">"Невозможно изменять списки воспроизведения, переданные с ПК.
+
+Совет.
+Этот список воспроизведения можно изменить, добавив композиции в список воспроизведения, созданный в приложении Музыкальный плеер. Подробную информацию см. в Справочном руководстве."</string>
+    <string name="ID520548">"Добавлено в конец очереди воспроизведения.
+
+%s"</string>
+    <string name="ID520549">"Все элементы исключены из очереди воспроизведения и добавлен выбранный элемент.
+
+%s"</string>
+    <string name="ID520550">Исключить все из списка композиций в Избранном?</string>
+    <string name="ID520551">Исключить все из списка альбомов в избранном?</string>
+    <string name="ID520552">Исключить все из списка списков воспроизведения в избранном?</string>
+    <string name="ID520553">Все элементы списка избранных композиций исключены.</string>
+    <string name="ID520554">Все элементы списка избранных альбомов исключены.</string>
+    <string name="ID520555">Все элементы списка избранных списков воспроизведения исключены.</string>
+    <string name="ID520556">"Добавить к папкам для импорта?
+
+Внутр. накопитель
+
+%s"</string>
+    <string name="ID520557">Невозможно добавить дополнительные папки.</string>
+    <string name="ID520558">Невозможно импортировать папки с уровнем выше 8.</string>
+    <string name="ID520559">"Исключить из папок для импорта?
+
+%s"</string>
+    <string name="ID520560">Для изменения порядка нажмите и удерживайте элемент.</string>
+    <string name="ID520561">"Доступ ко всем функциям возможен с помощью Верхнего уровня библиотеки.
+Для изменения порядка нажмите и удерживайте элемент."</string>
+    <string name="ID520562">Выбрать папки для импорта в базу данных.</string>
+    <string name="ID520563">"Уже добавлено.
+
+%s"</string>
+    <string name="ID520564">"Добавить к папкам для импорта?
+
+Карта SD
+
+%s"</string>
+    <string name="ID540505">Чтобы исп. муз. плеер, разрешите ему доступ к файлам на устр-ве.</string>
+    <string name="ID550001">Регулировка звука</string>
+    <string name="ID550002">О регулировке звука</string>
+    <string name="ID550003">Сброс регулировок звука</string>
+    <string name="ID550004">"Руководство по эксплуатации
+Настройки звука"</string>
+    <string name="ID550005">Сохраненные настр. зв.</string>
+    <string name="ID550006">Сохр. настройки звука 1</string>
+    <string name="ID550007">Сохр. настройки звука 2</string>
+    <string name="ID550008">Сохр. настройки звука 3</string>
+    <string name="ID550009">Непосредственно с источника</string>
+    <string name="ID550011">Непоср. с источника: вкл.</string>
+    <string name="ID550013">ClearAudio+</string>
+    <string name="ID550015">Эквалайзер</string>
+    <string name="ID550016">Рег. эквалайзера</string>
+    <string name="ID550017">Предустановка</string>
+    <string name="ID550018">Выбор предустановки</string>
+    <string name="ID550019">Выкл.</string>
+    <string name="ID550020">Нейтральные</string>
+    <string name="ID550021">Вокал</string>
+    <string name="ID550022">Невозмутим</string>
+    <string name="ID550023">Взволнован</string>
+    <string name="ID550024">Яркий</string>
+    <string name="ID550025">Расслаблен</string>
+    <string name="ID550026">Польз. 1</string>
+    <string name="ID550027">Польз. 2</string>
+    <string name="ID550028">Лин-тор фаз. х-ки</string>
+    <string name="ID550029">Тип</string>
+    <string name="ID550030">Выбор типа</string>
+    <string name="ID550031">Тип A LOW</string>
+    <string name="ID550032">Тип A STANDARD</string>
+    <string name="ID550033">Тип A HIGH</string>
+    <string name="ID550034">Тип B LOW</string>
+    <string name="ID550035">Тип B STANDARD</string>
+    <string name="ID550036">Тип B HIGH</string>
+    <string name="ID550037">Динам. нормализ.</string>
+    <string name="ID550038">DSEE Ultimate™</string>
+    <string name="ID550039">Имитация пластинки</string>
+    <string name="ID550040">Стандартный</string>
+    <string name="ID550041">Резонанс проигр.</string>
+    <string name="ID550042">Рез. тонарма</string>
+    <string name="ID550043">Поверхн. шум</string>
+    <string name="ID550044">DIRECT</string>
+    <string name="ID550046">DSD Remastering</string>
+    <string name="ID550049">Загрузить сохраненные настройки звука</string>
+    <string name="ID550050">Сохранить сохраненные настройки звука</string>
+    <string name="ID550051">Сохранить новые сохраненные настройки звука</string>
+    <string name="ID550052">Новые сохр. настройки звука</string>
+    <string name="ID550053">Название сохраненных настроек звука</string>
+    <string name="ID550054">Переименовать сохраненные настройки звука</string>
+    <string name="ID550055">Параметры сохраненных настроек звука</string>
+    <string name="ID550500">Применение расширенной цифровой обработки звука в одно действие.</string>
+    <string name="ID550501">Приближает характеристики низких частот к традиционному аналоговому усилителю.</string>
+    <string name="ID550502">Сближает воспроизведение низких частот с аналоговым усилителем.</string>
+    <string name="ID550503">Уменьшение различия уровня громкости разных песен.</string>
+    <string name="ID550504">Точное воспроизв. АЧХ и динамического диапазона источника с помощью технологии AI.</string>
+    <string name="ID550505">Воссоздание теплого, богатого звучания виниловой пластинки.</string>
+    <string name="ID550506">Рег. звука откл. Для вкл. выключите воспр. на ист.</string>
+    <string name="ID550507">Др. настр. звука неприменимы при вкл. ClearAudio+.</string>
+    <string name="ID550508">Рег. звука не прим. к аудиовых. USB.</string>
+    <string name="ID550510">Нажмите для вкл./выкл. всех настроек регулировки звука.</string>
+    <string name="ID550513">Параметры настройки для всех диапазонов частоты будут соответствовать 0. Продолжить?</string>
+    <string name="ID550514">Дважды нажмите переключатель Непосредственно с источника для включения или выключения всех настроек регулировки звука.</string>
+    <string name="ID550516">Эта настройка не применима к выводу Bluetooth аудио.</string>
+    <string name="ID550517">"Вывод Bluetooth аудио.
+Изменение настройки \"Непосредственно с источника\" изменит громкость."</string>
+    <string name="ID550518">Все сигналы PCM преобразуются в сигналы DSD.</string>
+    <string name="ID550519">Другие настройки регулировки звука неприменимы при включенной функции DSD Remastering.</string>
+    <string name="ID550520">Сохраните текущие регулировки звука.</string>
+    <string name="ID550521">Сохраните текущие регулировки звука с помощью кнопки Сохраненные настройки звука.</string>
+    <string name="ID550522">Сохраните текущие регулировки звука как сохраненные настройки звука.</string>
+    <string name="ID550523">"Название сохраненных настроек звука изменено.
+
+%s"</string>
+    <string name="ID550524">Невозможно сохранить дополнительные сохраненные настройки звука.</string>
+    <string name="ID550525">Другие настройки регулировки звука неприменимы при включенной функции DSD Remastering. Эта настройка не применима к выводу Bluetooth аудио.</string>
+    <string name="ID560000">Поиск</string>
+    <string name="ID560001">Поиск в библиотеке</string>
+    <string name="ID560002">"История поиска
+%s"</string>
+    <string name="ID560003">Удалить данную историю поиска</string>
+    <string name="ID560004">Удалить все истории поиска</string>
+    <string name="ID560005">"Результаты поиска по названиям композиций
+%s"</string>
+    <string name="ID560006">"Результаты поиска по названиям альбомов
+%s"</string>
+    <string name="ID560007">"Результаты поиска по именам исполнителей
+%s"</string>
+    <string name="ID560008">Поиск похожих</string>
+    <string name="ID560501">Поиск по названиям композиций, названиям альбомов или именам исполнителей.</string>
+    <string name="ID560502">Удалить все истории поиска?</string>
+    <string name="ID560503">Все истории поиска удалены.</string>
+    <string name="abc_action_bar_home_description">Перейти на главный экран</string>
+    <string name="abc_action_bar_up_description">Перейти вверх</string>
+    <string name="abc_action_menu_overflow_description">Ещё</string>
+    <string name="abc_action_mode_done">Готово</string>
+    <string name="abc_activity_chooser_view_see_all">Показать все</string>
+    <string name="abc_activitychooserview_choose_application">Выберите приложение</string>
+    <string name="abc_capital_off">ВЫКЛ</string>
+    <string name="abc_capital_on">ВКЛ</string>
+    <string name="abc_menu_alt_shortcut_label">Alt +</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl +</string>
+    <string name="abc_menu_delete_shortcut_label">Delete</string>
+    <string name="abc_menu_enter_shortcut_label">Ввод</string>
+    <string name="abc_menu_function_shortcut_label">Fn +</string>
+    <string name="abc_menu_meta_shortcut_label">Meta +</string>
+    <string name="abc_menu_shift_shortcut_label">Shift +</string>
+    <string name="abc_menu_space_shortcut_label">Пробел</string>
+    <string name="abc_menu_sym_shortcut_label">Sym +</string>
+    <string name="abc_prepend_shortcut_label">Меню +</string>
+    <string name="abc_search_hint">Введите запрос</string>
+    <string name="abc_searchview_description_clear">Удалить запрос</string>
+    <string name="abc_searchview_description_query">Поисковый запрос</string>
+    <string name="abc_searchview_description_search">Поиск</string>
+    <string name="abc_searchview_description_submit">Отправить запрос</string>
+    <string name="abc_searchview_description_voice">Голосовой поиск</string>
+    <string name="abc_shareactionprovider_share_with">Поделиться с помощью</string>
+    <string name="abc_shareactionprovider_share_with_application">Поделиться с помощью %s</string>
+    <string name="abc_toolbar_collapse_description">Свернуть</string>
+    <string name="bottomsheet_action_collapse">Свернуть нижний экран</string>
+    <string name="bottomsheet_action_expand">Развернуть нижний экран</string>
+    <string name="bottomsheet_action_expand_halfway">Развернуть наполовину</string>
+    <string name="bottomsheet_drag_handle_clicked">Двойное нажатие на маркер перемещения</string>
+    <string name="bottomsheet_drag_handle_content_description">Маркер перемещения</string>
+    <string name="call_notification_answer_action">Ответить</string>
+    <string name="call_notification_answer_video_action">Видео</string>
+    <string name="call_notification_decline_action">Отклонить</string>
+    <string name="call_notification_hang_up_action">Завершить</string>
+    <string name="call_notification_incoming_text">Входящий вызов</string>
+    <string name="call_notification_ongoing_text">Текущий вызов</string>
+    <string name="call_notification_screening_text">Фильтрация входящего вызова</string>
+    <string name="character_counter_content_description">Введено символов: %1$d из %2$d</string>
+    <string name="character_counter_overflowed_content_description">Превышено ограничение на количество символов (%1$d из %2$d)</string>
+    <string name="clear_text_end_icon_content_description">Очистить текстовое поле</string>
+    <string name="error_a11y_label">Ошибка: недопустимое значение</string>
+    <string name="error_icon_content_description">Ошибка</string>
+    <string name="exposed_dropdown_menu_content_description">Показать раскрывающееся меню</string>
+    <string name="icon_content_description">Значок диалогового окна</string>
+    <string name="item_view_role_description">Вкладка</string>
+    <string name="m3_loading_indicator_content_description">Загрузка</string>
+    <string name="material_clock_toggle_content_description">Выберите AM (до полудня) или PM (после полудня)</string>
+    <string name="material_hour_24h_suffix">%1$s ч.</string>
+    <string name="material_hour_selection">Выберите час</string>
+    <string name="material_hour_suffix">%1$s ч.</string>
+    <string name="material_minute_selection">Выберите минуты</string>
+    <string name="material_minute_suffix">%1$s мин.</string>
+    <string name="material_slider_range_end">Конец диапазона</string>
+    <string name="material_slider_range_start">Начало диапазона</string>
+    <string name="material_slider_value">Значение</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Чтобы ввести время, перейдите в режим часов.</string>
+    <string name="material_timepicker_hour">Час</string>
+    <string name="material_timepicker_minute">Минуты</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">Выбор времени</string>
+    <string name="material_timepicker_text_input_mode_description">Чтобы ввести время, перейдите в режим ввода текста.</string>
+    <string name="mtrl_badge_numberless_content_description">Новое уведомление</string>
+    <string name="mtrl_checkbox_state_description_checked">Флажок установлен.</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Флажки установлены частично.</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Флажок не установлен.</string>
+    <string name="mtrl_chip_close_icon_content_description">Удалить \"%1$s\"</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Новых уведомлений больше %1$d</string>
+    <string name="mtrl_picker_a11y_next_month">Перейти к следующему месяцу</string>
+    <string name="mtrl_picker_a11y_prev_month">Перейти к предыдущему месяцу</string>
+    <string name="mtrl_picker_announce_current_range_selection">Выбранная дата начала: %1$s. Выбранная дата окончания: %2$s.</string>
+    <string name="mtrl_picker_announce_current_selection">Выбранный элемент: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">нет</string>
+    <string name="mtrl_picker_cancel">Отмена</string>
+    <string name="mtrl_picker_confirm">ОК</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Выберите дату</string>
+    <string name="mtrl_picker_date_header_unselected">Выбранная дата</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Дата окончания: %1$s</string>
+    <string name="mtrl_picker_invalid_format">Недействительный формат.</string>
+    <string name="mtrl_picker_invalid_format_example">Пример: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Используйте: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Недопустимый диапазон.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Перейти к текущему году: %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Перейти к %1$d году</string>
+    <string name="mtrl_picker_out_of_range">Вне диапазона: %1$s</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Дата начала – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Дата окончания</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Выберите диапазон дат</string>
+    <string name="mtrl_picker_range_header_unselected">Дата начала – дата окончания</string>
+    <string name="mtrl_picker_save">Сохранить</string>
+    <string name="mtrl_picker_start_date_description">Дата начала: %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Дата</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Дата окончания</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Дата начала</string>
+    <string name="mtrl_picker_text_input_day_abbr">д</string>
+    <string name="mtrl_picker_text_input_month_abbr">м</string>
+    <string name="mtrl_picker_text_input_year_abbr">г</string>
+    <string name="mtrl_picker_today_description">Сегодня: %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Перейти в режим выбора дней</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Нажмите, чтобы перейти к Календарю</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Перейти в режим ввода текста</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Нажмите, чтобы выбрать год</string>
+    <string name="mtrl_picker_toggled_to_day_selection">Вы перешли к Календарю</string>
+    <string name="mtrl_picker_toggled_to_year_selection">Вы перешли к выбору года</string>
+    <string name="mtrl_timepicker_cancel">Отмена</string>
+    <string name="mtrl_timepicker_confirm">ОК</string>
+    <string name="password_toggle_content_description">Показать пароль</string>
+    <string name="search_menu_title">Поиск</string>
+    <string name="searchview_clear_text_content_description">Очистить текстовое поле</string>
+    <string name="searchview_navigation_content_description">Назад</string>
+    <string name="side_sheet_accessibility_pane_title">Боковая панель</string>
+    <string name="status_bar_notification_info_overflow">>999</string>
+</resources>

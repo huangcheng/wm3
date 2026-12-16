@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="CID000_1">
+        <item>@string/ID520059</item>
+        <item>@string/ID520028</item>
+        <item>@string/ID510044</item>
+        <item>@string/ID520060</item>
+        <item>@string/ID520061</item>
+        <item>@string/ID520030</item>
+        <item>@string/ID500021</item>
+    </string-array>
+    <string-array name="CID000_2">
+        <item>@string/ID520059</item>
+        <item>@string/ID520028</item>
+        <item>@string/ID510044</item>
+        <item>@string/ID520060</item>
+        <item>@string/ID520061</item>
+        <item>@string/ID500021</item>
+    </string-array>
+    <string-array name="CID001">
+        <item>@string/ID520024</item>
+        <item>@string/ID510044</item>
+        <item>@string/ID520060</item>
+        <item>@string/ID520061</item>
+        <item>@string/ID520030</item>
+        <item>@string/ID500021</item>
+    </string-array>
+    <string-array name="CID002">
+        <item>@string/ID520059</item>
+        <item>@string/ID520024</item>
+        <item>@string/ID520030</item>
+        <item>@string/ID500021</item>
+    </string-array>
+    <string-array name="CID003">
+        <item>@string/ID520024</item>
+        <item>@string/ID510044</item>
+        <item>@string/ID520060</item>
+        <item>@string/ID520061</item>
+        <item>@string/ID520030</item>
+    </string-array>
+    <string-array name="CID004_1">
+        <item>@string/ID520028</item>
+        <item>@string/ID510044</item>
+        <item>@string/ID520060</item>
+        <item>@string/ID520061</item>
+        <item>@string/ID520030</item>
+    </string-array>
+    <string-array name="CID004_2">
+        <item>@string/ID520030</item>
+    </string-array>
+    <string-array name="CID005">
+        <item>@string/ID520059</item>
+        <item>@string/ID520024</item>
+        <item>@string/ID510044</item>
+        <item>@string/ID520060</item>
+        <item>@string/ID520061</item>
+        <item>@string/ID500021</item>
+    </string-array>
+    <string-array name="CID015_1">
+        <item>@string/ID520059</item>
+        <item>@string/ID520024</item>
+        <item>@string/ID510044</item>
+        <item>@string/ID520060</item>
+        <item>@string/ID520061</item>
+        <item>@string/ID500021</item>
+        <item>@string/ID500016</item>
+    </string-array>
+    <string-array name="CID015_2">
+        <item>@string/ID500016</item>
+    </string-array>
+    <string-array name="CID016_1">
+        <item>@string/ID520059</item>
+        <item>@string/ID520024</item>
+        <item>@string/ID510044</item>
+        <item>@string/ID520060</item>
+        <item>@string/ID520061</item>
+    </string-array>
+    <string-array name="CID016_2">
+        <item>@string/ID520024</item>
+        <item>@string/ID510044</item>
+        <item>@string/ID520060</item>
+        <item>@string/ID520061</item>
+    </string-array>
+    <string-array name="CID019">
+        <item>@string/ID520024</item>
+        <item>@string/ID510044</item>
+        <item>@string/ID520060</item>
+        <item>@string/ID520061</item>
+    </string-array>
+    <string-array name="CID024">
+        <item>@string/ID500016</item>
+    </string-array>
+    <string-array name="CID025">
+        <item>@string/ID500021</item>
+    </string-array>
+    <string-array name="CID026_1">
+        <item>@string/ID520059</item>
+        <item>@string/ID520028</item>
+        <item>@string/ID510044</item>
+        <item>@string/ID520060</item>
+        <item>@string/ID520061</item>
+        <item>@string/ID520054</item>
+        <item>@string/ID500016</item>
+    </string-array>
+    <string-array name="CID026_2">
+        <item>@string/ID520059</item>
+        <item>@string/ID520054</item>
+        <item>@string/ID500016</item>
+    </string-array>
+    <string-array name="CID026_3">
+        <item>@string/ID520059</item>
+        <item>@string/ID520028</item>
+        <item>@string/ID510044</item>
+        <item>@string/ID520060</item>
+        <item>@string/ID520061</item>
+        <item>@string/ID500016</item>
+    </string-array>
+    <string-array name="CID026_4">
+        <item>@string/ID520059</item>
+        <item>@string/ID500016</item>
+    </string-array>
+    <string-array name="CID027">
+        <item>@string/ID520059</item>
+        <item>@string/ID520024</item>
+        <item>@string/ID510044</item>
+        <item>@string/ID520060</item>
+        <item>@string/ID520061</item>
+        <item>@string/ID500021</item>
+    </string-array>
+    <string-array name="SID1150">
+        <item>@string/ID510011</item>
+        <item>@string/ID510013</item>
+        <item>@string/ID510012</item>
+    </string-array>
+    <string-array name="SID1151">
+        <item>@string/ID510015</item>
+        <item>@string/ID510016</item>
+    </string-array>
+    <string-array name="SID1152">
+        <item>@string/ID500024</item>
+        <item>@string/ID500023</item>
+    </string-array>
+    <string-array name="SID1153">
+        <item>@string/ID500068</item>
+        <item>@string/ID510020</item>
+    </string-array>
+    <string-array name="SID1154">
+        <item>@string/ID510022</item>
+        <item>@string/ID510023</item>
+    </string-array>
+    <string-array name="SID1155">
+        <item>@string/ID510025</item>
+        <item>@string/ID510026</item>
+    </string-array>
+    <string-array name="ans_type_array">
+        <item>@string/ID550056</item>
+        <item>@string/ID550057</item>
+        <item>@string/ID550058</item>
+        <item>@string/ID550059</item>
+    </string-array>
+    <string-array name="ans_type_array_ICX1303">
+        <item>@string/ID550056</item>
+        <item>@string/ID550057</item>
+    </string-array>
+    <string-array name="ans_type_explanation_array">
+        <item>@string/ID550060</item>
+        <item>@string/ID550061</item>
+        <item>@string/ID550062</item>
+        <item>@string/ID550063</item>
+    </string-array>
+    <string-array name="ans_type_explanation_array_ICX1303">
+        <item>@string/ID550060</item>
+        <item>@string/ID550061</item>
+    </string-array>
+    <string-array name="dc_phase_linearizer_filter_type_array">
+        <item>@string/ID550031</item>
+        <item>@string/ID550032</item>
+        <item>@string/ID550033</item>
+        <item>@string/ID550034</item>
+        <item>@string/ID550035</item>
+        <item>@string/ID550036</item>
+    </string-array>
+    <string-array name="equalizer_preset_array">
+        <item>@string/ID550019</item>
+        <item>@string/ID550024</item>
+        <item>@string/ID550023</item>
+        <item>@string/ID550022</item>
+        <item>@string/ID550025</item>
+        <item>@string/ID550021</item>
+        <item>@string/ID550026</item>
+        <item>@string/ID550027</item>
+    </string-array>
+    <string-array name="user_preset_context_menus_array">
+        <item>@string/ID550054</item>
+        <item>@string/ID500016</item>
+        <item>@string/ID550055</item>
+    </string-array>
+    <string-array name="user_preset_menu_options_array">
+        <item>@string/ID550050</item>
+        <item>@string/ID550049</item>
+    </string-array>
+    <string-array name="vinyl_processor_type_array">
+        <item>@string/ID550040</item>
+        <item>@string/ID550042</item>
+        <item>@string/ID550041</item>
+        <item>@string/ID550043</item>
+    </string-array>
+    <array name="volumeIcon_array">
+        <item>@drawable/transition_volume_dialog_000</item>
+        <item>@drawable/transition_volume_dialog_001</item>
+        <item>@drawable/transition_volume_dialog_002</item>
+        <item>@drawable/transition_volume_dialog_003</item>
+        <item>@drawable/transition_volume_dialog_004</item>
+        <item>@drawable/transition_volume_dialog_005</item>
+        <item>@drawable/transition_volume_dialog_006</item>
+        <item>@drawable/transition_volume_dialog_007</item>
+        <item>@drawable/transition_volume_dialog_008</item>
+        <item>@drawable/transition_volume_dialog_009</item>
+        <item>@drawable/transition_volume_dialog_010</item>
+        <item>@drawable/transition_volume_dialog_011</item>
+        <item>@drawable/transition_volume_dialog_012</item>
+        <item>@drawable/transition_volume_dialog_013</item>
+        <item>@drawable/transition_volume_dialog_014</item>
+        <item>@drawable/transition_volume_dialog_015</item>
+        <item>@drawable/transition_volume_dialog_016</item>
+        <item>@drawable/transition_volume_dialog_017</item>
+        <item>@drawable/transition_volume_dialog_018</item>
+        <item>@drawable/transition_volume_dialog_019</item>
+        <item>@drawable/transition_volume_dialog_020</item>
+        <item>@drawable/transition_volume_dialog_021</item>
+        <item>@drawable/transition_volume_dialog_022</item>
+        <item>@drawable/transition_volume_dialog_023</item>
+        <item>@drawable/transition_volume_dialog_024</item>
+        <item>@drawable/transition_volume_dialog_025</item>
+        <item>@drawable/transition_volume_dialog_026</item>
+        <item>@drawable/transition_volume_dialog_027</item>
+        <item>@drawable/transition_volume_dialog_028</item>
+        <item>@drawable/transition_volume_dialog_029</item>
+        <item>@drawable/transition_volume_dialog_030</item>
+        <item>@drawable/transition_volume_dialog_031</item>
+        <item>@drawable/transition_volume_dialog_032</item>
+        <item>@drawable/transition_volume_dialog_033</item>
+        <item>@drawable/transition_volume_dialog_034</item>
+        <item>@drawable/transition_volume_dialog_035</item>
+        <item>@drawable/transition_volume_dialog_036</item>
+        <item>@drawable/transition_volume_dialog_037</item>
+        <item>@drawable/transition_volume_dialog_038</item>
+        <item>@drawable/transition_volume_dialog_039</item>
+        <item>@drawable/transition_volume_dialog_040</item>
+        <item>@drawable/transition_volume_dialog_041</item>
+        <item>@drawable/transition_volume_dialog_042</item>
+        <item>@drawable/transition_volume_dialog_043</item>
+        <item>@drawable/transition_volume_dialog_044</item>
+        <item>@drawable/transition_volume_dialog_045</item>
+        <item>@drawable/transition_volume_dialog_046</item>
+        <item>@drawable/transition_volume_dialog_047</item>
+        <item>@drawable/transition_volume_dialog_048</item>
+        <item>@drawable/transition_volume_dialog_049</item>
+        <item>@drawable/transition_volume_dialog_050</item>
+        <item>@drawable/transition_volume_dialog_051</item>
+        <item>@drawable/transition_volume_dialog_052</item>
+        <item>@drawable/transition_volume_dialog_053</item>
+        <item>@drawable/transition_volume_dialog_054</item>
+        <item>@drawable/transition_volume_dialog_055</item>
+        <item>@drawable/transition_volume_dialog_056</item>
+        <item>@drawable/transition_volume_dialog_057</item>
+        <item>@drawable/transition_volume_dialog_058</item>
+        <item>@drawable/transition_volume_dialog_059</item>
+        <item>@drawable/transition_volume_dialog_060</item>
+        <item>@drawable/transition_volume_dialog_061</item>
+        <item>@drawable/transition_volume_dialog_062</item>
+        <item>@drawable/transition_volume_dialog_063</item>
+        <item>@drawable/transition_volume_dialog_064</item>
+        <item>@drawable/transition_volume_dialog_065</item>
+        <item>@drawable/transition_volume_dialog_066</item>
+        <item>@drawable/transition_volume_dialog_067</item>
+        <item>@drawable/transition_volume_dialog_068</item>
+        <item>@drawable/transition_volume_dialog_069</item>
+        <item>@drawable/transition_volume_dialog_070</item>
+        <item>@drawable/transition_volume_dialog_071</item>
+        <item>@drawable/transition_volume_dialog_072</item>
+        <item>@drawable/transition_volume_dialog_073</item>
+        <item>@drawable/transition_volume_dialog_074</item>
+        <item>@drawable/transition_volume_dialog_075</item>
+        <item>@drawable/transition_volume_dialog_076</item>
+        <item>@drawable/transition_volume_dialog_077</item>
+        <item>@drawable/transition_volume_dialog_078</item>
+        <item>@drawable/transition_volume_dialog_079</item>
+        <item>@drawable/transition_volume_dialog_080</item>
+        <item>@drawable/transition_volume_dialog_081</item>
+        <item>@drawable/transition_volume_dialog_082</item>
+        <item>@drawable/transition_volume_dialog_083</item>
+        <item>@drawable/transition_volume_dialog_084</item>
+        <item>@drawable/transition_volume_dialog_085</item>
+        <item>@drawable/transition_volume_dialog_086</item>
+        <item>@drawable/transition_volume_dialog_087</item>
+        <item>@drawable/transition_volume_dialog_088</item>
+        <item>@drawable/transition_volume_dialog_089</item>
+        <item>@drawable/transition_volume_dialog_090</item>
+        <item>@drawable/transition_volume_dialog_091</item>
+        <item>@drawable/transition_volume_dialog_092</item>
+        <item>@drawable/transition_volume_dialog_093</item>
+        <item>@drawable/transition_volume_dialog_094</item>
+        <item>@drawable/transition_volume_dialog_095</item>
+        <item>@drawable/transition_volume_dialog_096</item>
+        <item>@drawable/transition_volume_dialog_097</item>
+        <item>@drawable/transition_volume_dialog_098</item>
+        <item>@drawable/transition_volume_dialog_099</item>
+        <item>@drawable/transition_volume_dialog_100</item>
+        <item>@drawable/transition_volume_dialog_101</item>
+        <item>@drawable/transition_volume_dialog_102</item>
+        <item>@drawable/transition_volume_dialog_103</item>
+        <item>@drawable/transition_volume_dialog_104</item>
+        <item>@drawable/transition_volume_dialog_105</item>
+        <item>@drawable/transition_volume_dialog_106</item>
+        <item>@drawable/transition_volume_dialog_107</item>
+        <item>@drawable/transition_volume_dialog_108</item>
+        <item>@drawable/transition_volume_dialog_109</item>
+        <item>@drawable/transition_volume_dialog_110</item>
+        <item>@drawable/transition_volume_dialog_111</item>
+        <item>@drawable/transition_volume_dialog_112</item>
+        <item>@drawable/transition_volume_dialog_113</item>
+        <item>@drawable/transition_volume_dialog_114</item>
+        <item>@drawable/transition_volume_dialog_115</item>
+        <item>@drawable/transition_volume_dialog_116</item>
+        <item>@drawable/transition_volume_dialog_117</item>
+        <item>@drawable/transition_volume_dialog_118</item>
+        <item>@drawable/transition_volume_dialog_119</item>
+        <item>@drawable/transition_volume_dialog_120</item>
+    </array>
+</resources>

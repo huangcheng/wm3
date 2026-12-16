@@ -1,0 +1,605 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ID500000">Tamam</string>
+    <string name="ID500001">İptal</string>
+    <string name="ID500002">Evet</string>
+    <string name="ID500003">Hayır</string>
+    <string name="ID500004">Açık</string>
+    <string name="ID500005">Kapalı</string>
+    <string name="ID500006">Mevcut</string>
+    <string name="ID500007">Yok</string>
+    <string name="ID500008">Bilinmiyor</string>
+    <string name="ID500009">-</string>
+    <string name="ID500010">--</string>
+    <string name="ID500011">----</string>
+    <string name="ID500013">---:--</string>
+    <string name="ID500014">/</string>
+    <string name="ID500015">:</string>
+    <string name="ID500016">Sil</string>
+    <string name="ID500017">Bitti</string>
+    <string name="ID500018">Kapat</string>
+    <string name="ID500019">Ayarlar</string>
+    <string name="ID500020">Seçenekler</string>
+    <string name="ID500021">Ayrıntılı şarkı bilgileri</string>
+    <string name="ID500022">Başlık</string>
+    <string name="ID500023">Sanatçı</string>
+    <string name="ID500024">Albüm sanatçısı</string>
+    <string name="ID500025">Albüm</string>
+    <string name="ID500026">Tarz</string>
+    <string name="ID500027">Yayınlandığı yıl</string>
+    <string name="ID500028">Besteci</string>
+    <string name="ID500029">Parça</string>
+    <string name="ID500030">Disk</string>
+    <string name="ID500031">Dosya adı</string>
+    <string name="ID500032">Dosya konumu</string>
+    <string name="ID500033">Uzunluk</string>
+    <string name="ID500034">Şarkı sözü verileri</string>
+    <string name="ID500035">Codec</string>
+    <string name="ID500036">Bit hızı</string>
+    <string name="ID500037">Örnekleme hızı</string>
+    <string name="ID500038">Bit derinliği</string>
+    <string name="ID500039">kbps</string>
+    <string name="ID500040">kHz</string>
+    <string name="ID500041">MHz</string>
+    <string name="ID500042">bit</string>
+    <string name="ID500043">VBR</string>
+    <string name="ID500044">MP3</string>
+    <string name="ID500045">AAC</string>
+    <string name="ID500046">WMA</string>
+    <string name="ID500047">LinearPCM</string>
+    <string name="ID500048">PCM</string>
+    <string name="ID500049">AIFF</string>
+    <string name="ID500050">FLAC</string>
+    <string name="ID500051">ALAC</string>
+    <string name="ID500052">Apple Lossless</string>
+    <string name="ID500053">DSD</string>
+    <string name="ID500054">APE</string>
+    <string name="ID500055">MQA</string>
+    <string name="ID500056">Yüksek Çözünürlük</string>
+    <string name="ID500057">Saklama konumu</string>
+    <string name="ID500058">Dahili depolama</string>
+    <string name="ID500059">SD kart</string>
+    <string name="ID500060">Kullanım kılavuzu</string>
+    <string name="ID500061">%1$s kHz / %2$s bit</string>
+    <string name="ID500062">Şarkı sözü ekranı</string>
+    <string name="ID500064">Ayarları sıfırla</string>
+    <string name="ID500065">Müzik oynatıcı hakkında</string>
+    <string name="ID500066">"Version %1$s
+©%2$s
+Sony Corporation"</string>
+    <string name="ID500067">Diğer</string>
+    <string name="ID500068">Otomatik</string>
+    <string name="ID500069">Müzik oynatıcı</string>
+    <string name="ID500072">Ayarla</string>
+    <string name="ID500073">Mevcut ayarları kaydet</string>
+    <string name="ID500074">Kaydedilecek konumu seç</string>
+    <string name="ID500077">Yüksek Çözünürlük kalitesi</string>
+    <string name="ID500082">TRACK %02d</string>
+    <string name="ID500098">%s</string>
+    <string name="ID500100">Girişi temizle</string>
+    <string name="ID500104">999+</string>
+    <string name="ID500105">Bir daha gösterme</string>
+    <string name="ID500106">Bu albümdeki şarkılar</string>
+    <string name="ID500107">Bu sanatçının albümleri</string>
+    <string name="ID500108">ON</string>
+    <string name="ID500109">OFF</string>
+    <string name="ID500110">Şarkılar</string>
+    <string name="ID500111">Albümler</string>
+    <string name="ID500112">Sanatçılar</string>
+    <string name="ID500116">-----:--</string>
+    <string name="ID500117">Yüksek Çözünürlük</string>
+    <string name="ID500118">CD kalitesi</string>
+    <string name="ID500119">Sıkıştırılmış</string>
+    <string name="ID500120">Yükleniyor…</string>
+    <string name="ID500121">31</string>
+    <string name="ID500122">62</string>
+    <string name="ID500123">125</string>
+    <string name="ID500124">250</string>
+    <string name="ID500125">500</string>
+    <string name="ID500126">1K</string>
+    <string name="ID500127">2K</string>
+    <string name="ID500128">4K</string>
+    <string name="ID500129">8K</string>
+    <string name="ID500130">16K</string>
+    <string name="ID500131">Açık</string>
+    <string name="ID500132">Kapalı</string>
+    <string name="ID500133">Hz</string>
+    <string name="ID500134">dB</string>
+    <string name="ID500135">Artır</string>
+    <string name="ID500136">Azalt</string>
+    <string name="ID500137">Saklama konumu seçin</string>
+    <string name="ID500138">İçe aktarılacak klasörler</string>
+    <string name="ID500139">Klasör konumu</string>
+    <string name="ID500140">Ayrıntılı klasör bilgileri</string>
+    <string name="ID500500">"Sil?
+
+%s"</string>
+    <string name="ID500501">"Silindi.
+
+%s"</string>
+    <string name="ID500502">Silinemiyor.</string>
+    <string name="ID500503">"Aşağıdaki öğeyi silmek istediğinizden emin misiniz?
+Not:
+Silme işlemi sırasında SD kartı çıkarmayın.
+
+%s"</string>
+    <string name="ID500504">SD kart yok. Bir SD kart takın.</string>
+    <string name="ID500505">"Lütfen bekleyin.
+
+Not:
+İşlem sırasında gücü kapatmayın."</string>
+    <string name="ID500506">Şarkı sözü verileri bulunmuyor.</string>
+    <string name="ID500507">Şarkı sözü verileri okunamıyor.</string>
+    <string name="ID500508">Düzenlenemez</string>
+    <string name="ID500511">"Eklendi.
+
+%s"</string>
+    <string name="ID500515">"Kaydedildi.
+
+%s"</string>
+    <string name="ID500516">"Değişiklikleriniz kaydedilmeyecektir.
+Devam edilsin mi?"</string>
+    <string name="ID500517">"Müzik oynatıcıdaki tüm ayarları başlangıçtaki ayarlara sıfırlar. Kütüphane ve Ses ayarı değişmez.
+Devam edilsin mi?"</string>
+    <string name="ID500518">Müzik oynatıcıdaki ayarlar sıfırlandı.</string>
+    <string name="ID500524">"Değiştir?
+
+%s"</string>
+    <string name="ID500525">"%s
+
+Güncel ayarlar kayıtlı ayarların üzerine yazılıyor.
+Devam etmek istiyor musunuz?"</string>
+    <string name="ID500527">"Ses ayarını başlangıçtaki ayara sıfırlar. Kaydedilen ses ayarları değişmez.
+Devam edilsin mi?"</string>
+    <string name="ID500528">Ses ayarı sıfırlandı.</string>
+    <string name="ID500540">Eşleşen öğe bulunamadı.</string>
+    <string name="ID500541">Favori albümlerinizi içerik menüsünden ekleyin.</string>
+    <string name="ID500542">Favori çalma listelerinizi içerik menüsünden ekleyin.</string>
+    <string name="ID500543">Müzik oynatıcıya geçmek için iki kez dokunun.</string>
+    <string name="ID500544">"Yükleme tamamlandı.
+
+%s"</string>
+    <string name="ID500547">"Ses ayarını başlangıçtaki ayara sıfırlar.
+Devam edilsin mi?"</string>
+    <string name="ID510000">Oynat</string>
+    <string name="ID510001">Duraklat</string>
+    <string name="ID510002">Çalma ekranı</string>
+    <string name="ID510005">Kaset çalma ekranını görüntüler</string>
+    <string name="ID510006">Önceki</string>
+    <string name="ID510007">Sonraki</string>
+    <string name="ID510008">Çalma</string>
+    <string name="ID510009">Karıştır</string>
+    <string name="ID510010">Tekrarla</string>
+    <string name="ID510011">Tekrarlama kapalı</string>
+    <string name="ID510012">1 şarkı tekrarla</string>
+    <string name="ID510013">Tümünü tekrarla</string>
+    <string name="ID510014">Çalma aralığı</string>
+    <string name="ID510015">Tüm aralık</string>
+    <string name="ID510016">Seçilen aralık</string>
+    <string name="ID510017">Kaset ekranında çalma</string>
+    <string name="ID510019">DSD için USB çıkışı</string>
+    <string name="ID510020">DoP</string>
+    <string name="ID510021">DSD çalma sırasında filtreleme</string>
+    <string name="ID510022">Yavaş geçiş</string>
+    <string name="ID510023">Keskin geçiş</string>
+    <string name="ID510024">DSD çalma sırasında kazanç</string>
+    <string name="ID510025">0 dB</string>
+    <string name="ID510026">-3 dB</string>
+    <string name="ID510029">USB ses çıkışı</string>
+    <string name="ID510030">Bluetooth ses çıkışı</string>
+    <string name="ID510031">"Açık
+Karıştır"</string>
+    <string name="ID510032">"Kapalı
+Karıştır"</string>
+    <string name="ID510033">"Kullanım kılavuzu
+Çalma ekranı"</string>
+    <string name="ID510039">Stereo mini:</string>
+    <string name="ID510040">Dengeli standart:</string>
+    <string name="ID510043">Bu listeyi karıştırma modunda oynat</string>
+    <string name="ID510044">Sonrakini oynat</string>
+    <string name="ID510045">Çalma süresi</string>
+    <string name="ID510047">USB DAC</string>
+    <string name="ID510050">INPUT</string>
+    <string name="ID510051">No signal</string>
+    <string name="ID510052">Giriş yok</string>
+    <string name="ID510500">Çalma ekranına geçmek için mini oynatıcıya iki kez dokunun.</string>
+    <string name="ID510502">Kaydırarak ekranlar arasında geçiş yapın.</string>
+    <string name="ID510503">Seçilen şarkıyı içeren listeyi tamamladıktan sonra bir sonraki listeyle devam edin.</string>
+    <string name="ID510504">Sadece seçilen şarkıyı içeren liste çalınır.</string>
+    <string name="ID510505">Çalma ekranı görüntülenirken belirli bir süre sonra kaset görüntülenir.</string>
+    <string name="ID510507">"DSD-RAW veya PCM'yi çıkışın verileceği cihazın kullandığı yönteme göre otomatik seç."</string>
+    <string name="ID510508">11,2 MHz örnek hızıyla DSD formatlı bir şarkı çalınamaz.</string>
+    <string name="ID510511">Benzersiz, sıcak DSD sesleri için berrak vokaller ve çalgılar gibi yüksek ifadeli müzikler için ideal.</string>
+    <string name="ID510512">Türünden bağımsız, tam sesleri keskin vuruşlarla duyacağınız yüksek enerjili müzikler için ideal.</string>
+    <string name="ID510513">PCM ile aynı düzeye ayarlayın. Bazı şarkılarda bozulmaya neden olabilir.</string>
+    <string name="ID510514">Önerilen kazanç ayarı</string>
+    <string name="ID510515">Çalınamıyor.</string>
+    <string name="ID510516">Çalınamıyor; dosya formatı desteklenmiyor.</string>
+    <string name="ID510517">Çalınamıyor; dosya bulunmuyor.</string>
+    <string name="ID510518">Kaset görüntülenir. Çalma ekranına dönmek için iki kez dokunun.</string>
+    <string name="ID510519">Ekranlar arasında geçiş yapmak için sola veya sağa kaydırın.</string>
+    <string name="ID510520">Şu anda çalan şarkıyı silmek istediğinizden emin misiniz?</string>
+    <string name="ID510522">"Ses ayarı ekranına geçmek için yukarı kaydırın.
+Kütüphane üst ekranına geçmek için aşağı kaydırın.
+Favoriler ekranına geçmek için sola kaydırın.
+Çalma sırası ekranına geçmek için sağa kaydırın."</string>
+    <string name="ID510523">"Şu anda çalan şarkıdan sonra bu şarkı çalınacak.
+
+%s"</string>
+    <string name="ID510524">Bu işlem, CUE formunda müzik çalınırken uygulanamaz.</string>
+    <string name="ID510527">"Çalma cihazıyla kurulan bağlantı onaylanamadı.
+Bağlantı kurmayı denerken gösterilen USB ayarlarında USB DAC'yi seçin."</string>
+    <string name="ID510528">"Kulaklık jakından USB DAC ses çıkışı yapılamıyor.
+Çıkış yolunu kontrol edin."</string>
+    <string name="ID510529">USB DAC işlevini açmak istiyor musunuz?</string>
+    <string name="ID510530">USB DAC işlevini kapatmak istiyor musunuz?</string>
+    <string name="ID510531">Önceki/sonraki şarkı için çalma düğmesi alanında sola/sağa kaydırın.</string>
+    <string name="ID510532">"Ses ayarı ekranına geçmek için ekranda yukarı kaydırın.
+Kütüphane üst ekranına geçmek için ekranda aşağı kaydırın.
+Favoriler ekranına geçmek için çalma düğmesi alanının dışında sola kaydırın.
+Çalma sırası ekranına geçmek için çalma düğmesi alanının dışında sağa kaydırın.
+Sonraki şarkıyı çalmak için çalma düğmesi alanında sola kaydırın.
+Önceki şarkıyı çalmak için çalma düğmesi alanında sağa kaydırın."</string>
+    <string name="ID520000">Kütüphane üst</string>
+    <string name="ID520001">Tümü</string>
+    <string name="ID520002">Tü</string>
+    <string name="ID520003">etc.</string>
+    <string name="ID520004">Tüm şarkılar</string>
+    <string name="ID520005">En yeniden en eskiye</string>
+    <string name="ID520006">Klasör</string>
+    <string name="ID520007">CUE formları</string>
+    <string name="ID520008">Kütüphane</string>
+    <string name="ID520009">Çalma listeleri</string>
+    <string name="ID520010">Çalma sırası</string>
+    <string name="ID520022">★ Favoriler</string>
+    <string name="ID520024">Çalma listesine ekle</string>
+    <string name="ID520028">Başka çalma listesine ekle</string>
+    <string name="ID520030">Bu listeden kaldır</string>
+    <string name="ID520031">Tümünü kaldır</string>
+    <string name="ID520033">Şarkı sırası düznl</string>
+    <string name="ID520034">Gösterilecek öğeleri seç</string>
+    <string name="ID520035">Ekran öğe ayarlarını sıfırla</string>
+    <string name="ID520036">Veritabanını güncelle</string>
+    <string name="ID520037">Veritabanını yapılandır</string>
+    <string name="ID520038">Veritabanı</string>
+    <string name="ID520039">Veritabanı oluşturuluyor</string>
+    <string name="ID520040">İçerik menüsü</string>
+    <string name="ID520041">Sanatçı listesi ekranı</string>
+    <string name="ID520043">Seçenekler menüsü</string>
+    <string name="ID520044">Ekleneceği listeyi seç</string>
+    <string name="ID520045">"Eklenen
+Favoriler"</string>
+    <string name="ID520046">"Eklenmeyen
+Favoriler"</string>
+    <string name="ID520047">"Kullanım kılavuzu
+Kütüphane üst"</string>
+    <string name="ID520048">Favoriler</string>
+    <string name="ID520050">Yeni çalma listesi</string>
+    <string name="ID520051">Yeni çalma listesi oluştur</string>
+    <string name="ID520052">Tüm çalma listelerini sil</string>
+    <string name="ID520053">Çalma listesi adı</string>
+    <string name="ID520054">Çalma listelerini yeniden adlandır</string>
+    <string name="ID520055">Şarkı</string>
+    <string name="ID520056">Albüm sırasını düzenle</string>
+    <string name="ID520057">Liste sırasını düzenle</string>
+    <string name="ID520058">Favoriler sırasını düzenle</string>
+    <string name="ID520059">"Favoriler'e ekle"</string>
+    <string name="ID520060">Çalma sırasının sonuna ekle</string>
+    <string name="ID520061">Çalma sırasını temizle ve ekle</string>
+    <string name="ID520062">Düzenlenen Çalma sırası</string>
+    <string name="ID520063">"Favoriler'deki şarkılar
+%s"</string>
+    <string name="ID520064">"Favoriler'deki albümler
+%s"</string>
+    <string name="ID520065">"Favoriler'deki çalma listeleri
+%s"</string>
+    <string name="ID520066">Klasör ekle</string>
+    <string name="ID520067">Bu klasörü ekle</string>
+    <string name="ID520068">Bu klasörü kaldır</string>
+    <string name="ID520500">Şarkı yok.</string>
+    <string name="ID520501">Şarkı yok. Şarkı bağlı cihazdan aktarın veya şarkı indirin.</string>
+    <string name="ID520504">CUE formu yok.</string>
+    <string name="ID520505">Çalma sırası boş.</string>
+    <string name="ID520506">"Bu ayarı etkinleştirmek için veritabanını güncellemek istiyor musunuz?
+
+İpucu: Dilediğiniz zaman Kütüphane üst ekranındaki Veritabanını güncelle düğmesinden güncelleyebilirsiniz."</string>
+    <string name="ID520507">Veritabanı hatası meydana geldi. Lütfen, Seçenek menüsü altındaki Ayarlardan veritabanı yapılandır seçimini yapın.</string>
+    <string name="ID520508">Tüm öğeler gizlenemiyor. Bir veya daha fazla sayıda öğe seçin.</string>
+    <string name="ID520509">Ekran öğe ayarlarını başlangıçtaki ayarlara sıfırlamak istiyor musunuz?</string>
+    <string name="ID520510">"Sırasını değiştirmek için istediğiniz öğeyi basılı tutun.
+USB DAC özelliğini kullanmak için USB DAC'ye dokunun."</string>
+    <string name="ID520511">"Veritabanını güncellemek için Veritabanını güncelle'ye dokunun."</string>
+    <string name="ID520512">Veritabanını güncellemek istediğinizden emin misiniz?</string>
+    <string name="ID520513">Veritabanı güncellendi.</string>
+    <string name="ID520514">Veritabanı yapılandırma</string>
+    <string name="ID520515">Veritabanı hatası meydana geldi.</string>
+    <string name="ID520516">"Şarkı veritabanı yeniden yapılandırılıyor. Bu işlem biraz zaman alabilir.
+Devam edilsin mi?"</string>
+    <string name="ID520517">Çalma ekranındaki Favoriler düğmesinden veya her bir şarkının içerik menüsünden şarkı ekleyin.</string>
+    <string name="ID520518">Şarkıları Seçenek menüsünden veya içerik menüsünden ekleyin.</string>
+    <string name="ID520519">Şarkı sanatçısına göre sırala.</string>
+    <string name="ID520520">Albüm sanatçısına göre sırala.</string>
+    <string name="ID520526">"Güncellenemedi.
+
+%s"</string>
+    <string name="ID520528">Bu şarkı zaten listeye eklenmiş. Tekrar eklemek istiyor musunuz?</string>
+    <string name="ID520529">Bu şarkılardan bazıları zaten listeye eklenmiş. Sadece listede bulunmayan şarkıları mı eklemek istiyorsunuz?</string>
+    <string name="ID520530">Zaten listede bulunan şarkılar da dahil tüm şarkıları mı eklemek istiyorsunuz?</string>
+    <string name="ID520531">"Kaldırıldı.
+
+%s"</string>
+    <string name="ID520532">"Tüm şarkıları listeden kaldırmak istediğinizden emin misiniz?
+
+%s"</string>
+    <string name="ID520533">"Tüm şarkılar, listeden kaldırıldı.
+
+%s"</string>
+    <string name="ID520534">Bu işlem CUE formlarındaki şarkılara uygulanamaz.</string>
+    <string name="ID520535">Şarkı veritabanını yeniden yapılandır.</string>
+    <string name="ID520536">Veritabanını güncelle.</string>
+    <string name="ID520537">"Eklemeye çalıştığınız tüm şarkılar zaten listede bulunuyor.
+Bunları tekrar mı eklemek istiyorsunuz?"</string>
+    <string name="ID520538">Veritabanını güncellemek için Veritabanını güncelle düğmesine iki kez dokunun.</string>
+    <string name="ID520539">"Özelliklere Kütüphane üst ekranından erişebilirsiniz.
+Sırasını değiştirmek için istediğiniz öğeyi basılı tutun.
+USB DAC özelliğini etkinleştirmek için USB DAC'ye iki kez dokunun."</string>
+    <string name="ID520540">"Çalma listesi oluşturuldu.
+
+%s"</string>
+    <string name="ID520541">İlave çalma listeleri eklenemiyor.</string>
+    <string name="ID520542">Tüm çalma listelerini silmek istediğinizden emin misiniz?</string>
+    <string name="ID520543">Tüm çalma listeleri silindi.</string>
+    <string name="ID520544">Çalma Listesi yeniden adlandırıldı.</string>
+    <string name="ID520545">Çalma listelerini Seçenek menüsünden ekleyin.</string>
+    <string name="ID520546">"Bu öğe Favoriler'e zaten eklendi.
+
+%s"</string>
+    <string name="ID520547">"Bilgisayardan aktarılan çalma listeleri düzenlenemiyor.
+
+İpucu:
+Şarkıları, Müzik oynatıcı uygulamasında oluşturulan bir çalma listesine ekleyerek bu çalma listesini düzenleyebilirsiniz. Ayrıntılar için Yardım Kılavuzu'na bakın."</string>
+    <string name="ID520548">"Çalma sırasının sonuna eklendi.
+
+%s"</string>
+    <string name="ID520549">"Çalma sırasındaki tüm öğeler kaldırıldı ve seçili öğe sıraya eklendi.
+
+%s"</string>
+    <string name="ID520550">"Favoriler'deki şarkı listesinden tüm öğeleri kaldırmak istediğinizden emin misiniz?"</string>
+    <string name="ID520551">"Favoriler'deki albüm listesinden tüm öğeleri kaldırmak istediğinizden emin misiniz?"</string>
+    <string name="ID520552">"Favoriler'deki çalma listeleri listesindeki tüm öğeleri kaldırmak istediğinizden emin misiniz?"</string>
+    <string name="ID520553">"Favoriler'de şarkı listesindeki tüm öğeler kaldırıldı."</string>
+    <string name="ID520554">"Favoriler'de albüm listesindeki tüm öğeler kaldırıldı."</string>
+    <string name="ID520555">"Favoriler'de çalma listeleri listesindeki tüm öğeler kaldırıldı."</string>
+    <string name="ID520556">"İçe aktarılacak klasörlere eklemek istiyor musunuz?
+
+Dahili depolama
+
+%s"</string>
+    <string name="ID520557">Daha fazla klasör eklenemez.</string>
+    <string name="ID520558">8. klasör seviyesinin ötesinde içe aktarılamaz.</string>
+    <string name="ID520559">"İçe aktarılacak klasörlerden kaldırmak istiyor musunuz?
+
+%s"</string>
+    <string name="ID520560">Sırasını değiştirmek için istediğiniz öğeyi basılı tutun.</string>
+    <string name="ID520561">"Özelliklere Kütüphane üst ekranından erişebilirsiniz.
+Sırasını değiştirmek için istediğiniz öğeyi basılı tutun."</string>
+    <string name="ID520562">Veritabanına içe aktarılacak klasörleri seçin.</string>
+    <string name="ID520563">"Bu klasör zaten eklendi.
+
+%s"</string>
+    <string name="ID520564">"İçe aktarılacak klasörlere eklemek istiyor musunuz?
+
+SD kart
+
+%s"</string>
+    <string name="ID540505">Müzik oynatıcıyı kullanmak için Müzik oynatıcının cihazdaki dosyalara erişmesine izin verin.</string>
+    <string name="ID550001">Ses ayarı</string>
+    <string name="ID550002">Ses ayarı hakkında</string>
+    <string name="ID550003">Ses ayarı sıfırla</string>
+    <string name="ID550004">"Kullanım kılavuzu
+Ses ayarı"</string>
+    <string name="ID550005">Kayıtlı ses ayarları</string>
+    <string name="ID550006">Kayıtlı ses ayarları 1</string>
+    <string name="ID550007">Kayıtlı ses ayarları 2</string>
+    <string name="ID550008">Kayıtlı ses ayarları 3</string>
+    <string name="ID550009">Direkt Kaynak</string>
+    <string name="ID550011">Direkt Kaynak: Açık</string>
+    <string name="ID550013">ClearAudio+</string>
+    <string name="ID550015">Ekolayzır</string>
+    <string name="ID550016">Eşitleyiciyi ayarla</string>
+    <string name="ID550017">Ön ayar</string>
+    <string name="ID550018">Ön ayar seç</string>
+    <string name="ID550019">Kapalı</string>
+    <string name="ID550020">Düz</string>
+    <string name="ID550021">Vokal</string>
+    <string name="ID550022">Neşeli</string>
+    <string name="ID550023">Heyecanlı</string>
+    <string name="ID550024">Parlak</string>
+    <string name="ID550025">Dinlendirici</string>
+    <string name="ID550026">Kişisel 1</string>
+    <string name="ID550027">Kişisel 2</string>
+    <string name="ID550028">DC Faz Doğrultucu</string>
+    <string name="ID550029">Tip</string>
+    <string name="ID550030">Tipi seç</string>
+    <string name="ID550031">A LOW tipi</string>
+    <string name="ID550032">A STANDARD tipi</string>
+    <string name="ID550033">A HIGH tipi</string>
+    <string name="ID550034">B LOW tipi</string>
+    <string name="ID550035">B STANDARD tipi</string>
+    <string name="ID550036">B HIGH tipi</string>
+    <string name="ID550037">Dinmik Normallştirici</string>
+    <string name="ID550038">DSEE Ultimate™</string>
+    <string name="ID550039">Plak İşlemcisi</string>
+    <string name="ID550040">Standart</string>
+    <string name="ID550041">Pikap rezonansı</string>
+    <string name="ID550042">Kol rezonansı</string>
+    <string name="ID550043">Yüzey gürültüsü</string>
+    <string name="ID550044">DIRECT</string>
+    <string name="ID550046">DSD Yeniden Düzenleme</string>
+    <string name="ID550049">Kayıtlı ses ayarlarını yükle</string>
+    <string name="ID550050">Kayıtlı ses ayarlarını kaydet</string>
+    <string name="ID550051">Yeni Kayıtlı ses ayarlarını kaydet</string>
+    <string name="ID550052">Yeni Kayıtlı ses ayarları</string>
+    <string name="ID550053">Kayıtlı ses ayarlarının adı</string>
+    <string name="ID550054">Kayıtlı ses ayarlarını yeniden adlandır</string>
+    <string name="ID550055">Kayıtlı ses ayarlarıyla ilgili ayrıntılar</string>
+    <string name="ID550500">Bir tek adımlı işlemde gelişmiş dijital sinyal işleme uygular.</string>
+    <string name="ID550501">Cihazın düşük frekanslı faz karakteristiklerini klasik bir analog yükselticiye yakınlaştırır.</string>
+    <string name="ID550502">Düşük frekanslı yanıtı bir analog yükselticiye yakınlaştırır.</string>
+    <string name="ID550503">Şarkılar arasındaki ses seviyesi farklarını en aza indir.</string>
+    <string name="ID550504">AI teknolojisiyle orijinal ses kaynağının frekans tepkilerini ve dinamik aralığını mükemmel şekilde yeniden üretin.</string>
+    <string name="ID550505">Kayıtların bir pikapta dinleniliyormuş gibi sıcak, zengin şekilde çalınmasını sağlar.</string>
+    <string name="ID550506">Ses ayarı kapalı. Açmak için Direkt Kaynağı kapatın.</string>
+    <string name="ID550507">ClearAudio+ açıksa diğer Ses ayarı geçerli değildir.</string>
+    <string name="ID550508">Ses ayarları, USB ses çıkışına uygulanmıyor.</string>
+    <string name="ID550510">Tüm Ses ay. etkin/devre dışı yapmak için dokunun.</string>
+    <string name="ID550513">"Tüm frekans bantlarının ayar değerleri 0'a getirilir. Devam etmek istiyor musunuz?"</string>
+    <string name="ID550514">Tüm Ses ayarlarını etkinleştirmek veya devre dışı bırakmak için Direkt Kaynak düğmesine iki kez dokunun.</string>
+    <string name="ID550516">Bu ayar, Bluetooth ses çıkışına uygulanmıyor.</string>
+    <string name="ID550517">"Bluetooth ses çıkışı yapılıyor.
+Direkt Kaynak ayarını değiştirirseniz ses düzeyi değişir."</string>
+    <string name="ID550518">Tüm PCM sinyalleri, DSD sinyallerine dönüştürülür.</string>
+    <string name="ID550519">DSD Yeniden Düzenleme açık konumdayken diğer Ses ayarları geçerli değildir.</string>
+    <string name="ID550520">Geçerli Ses ayarlarını kaydedin.</string>
+    <string name="ID550521">Geçerli Ses ayarlarını, Kayıtlı ses ayarları düğmesiyle kaydedin.</string>
+    <string name="ID550522">Geçerli Ses ayarlarını, Kayıtlı ses ayarları olarak kaydedin.</string>
+    <string name="ID550523">"Kayıtlı ses ayarlarının adı değiştirildi.
+
+%s"</string>
+    <string name="ID550524">İlave Kayıtlı ses ayarları kaydedilemiyor.</string>
+    <string name="ID550525">"DSD Yeniden Düzenleme açık konumdayken diğer Ses ayarları geçerli değildir.
+Bu ayar, Bluetooth ses çıkışına uygulanmıyor."</string>
+    <string name="ID560000">Ara</string>
+    <string name="ID560001">Kütüphanede ara</string>
+    <string name="ID560002">"Arama geçmişi
+%s"</string>
+    <string name="ID560003">Bu arama geçmişini sil</string>
+    <string name="ID560004">Tüm arama geçmişlerini sil</string>
+    <string name="ID560005">"Şarkı başlıklarına göre arama sonuçları
+%s"</string>
+    <string name="ID560006">"Albüm başlıklarına göre arama sonuçları
+%s"</string>
+    <string name="ID560007">"Sanatçı adlarına göre arama sonuçları
+%s"</string>
+    <string name="ID560008">Benzerlerini ara</string>
+    <string name="ID560501">Şarkı başlıklarına, albüm başlıklarına veya sanatçı adlarına göre arayın.</string>
+    <string name="ID560502">Tüm arama geçmişlerini silmek istediğinizden emin misiniz?</string>
+    <string name="ID560503">Tüm arama geçmişleri silindi.</string>
+    <string name="abc_action_bar_home_description">Eve gidiş yolunu göster</string>
+    <string name="abc_action_bar_up_description">Yukarı git</string>
+    <string name="abc_action_menu_overflow_description">Diğer seçenekler</string>
+    <string name="abc_action_mode_done">Bitti</string>
+    <string name="abc_activity_chooser_view_see_all">Tümünü göster</string>
+    <string name="abc_activitychooserview_choose_application">Bir uygulama seçin</string>
+    <string name="abc_capital_off">KAPAT</string>
+    <string name="abc_capital_on">AÇ</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">sil</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Üst Karakter+</string>
+    <string name="abc_menu_space_shortcut_label">boşluk</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menü+</string>
+    <string name="abc_search_hint">Ara…</string>
+    <string name="abc_searchview_description_clear">Sorguyu temizle</string>
+    <string name="abc_searchview_description_query">Arama sorgusu</string>
+    <string name="abc_searchview_description_search">Ara</string>
+    <string name="abc_searchview_description_submit">Sorguyu gönder</string>
+    <string name="abc_searchview_description_voice">Sesli arama</string>
+    <string name="abc_shareactionprovider_share_with">Şununla paylaş:</string>
+    <string name="abc_shareactionprovider_share_with_application">%s ile paylaş</string>
+    <string name="abc_toolbar_collapse_description">Daralt</string>
+    <string name="bottomsheet_action_collapse">Alt sayfayı daralt</string>
+    <string name="bottomsheet_action_expand">Alt sayfayı genişlet</string>
+    <string name="bottomsheet_action_expand_halfway">Yarım genişlet</string>
+    <string name="bottomsheet_drag_handle_clicked">Sürükleme tutamacına iki kez dokunuldu</string>
+    <string name="bottomsheet_drag_handle_content_description">Sürükleme tutamacı</string>
+    <string name="call_notification_answer_action">Yanıtla</string>
+    <string name="call_notification_answer_video_action">Video</string>
+    <string name="call_notification_decline_action">Reddet</string>
+    <string name="call_notification_hang_up_action">Kapat</string>
+    <string name="call_notification_incoming_text">Gelen arama</string>
+    <string name="call_notification_ongoing_text">Devam eden arama</string>
+    <string name="call_notification_screening_text">Gelen arama süzülüyor</string>
+    <string name="character_counter_content_description">Girilen karakter: %1$d / %2$d</string>
+    <string name="character_counter_overflowed_content_description">Karakter sınırı aşıldı %1$d / %2$d</string>
+    <string name="clear_text_end_icon_content_description">Metni temizle</string>
+    <string name="error_a11y_label">Hata: geçersiz</string>
+    <string name="error_icon_content_description">Hata</string>
+    <string name="exposed_dropdown_menu_content_description">Açılır menüyü göster</string>
+    <string name="icon_content_description">İletişim kutusu simgesi</string>
+    <string name="item_view_role_description">Sekme</string>
+    <string name="m3_loading_indicator_content_description">Yükleniyor</string>
+    <string name="material_clock_toggle_content_description">"ÖÖ veya ÖS'yi seçin"</string>
+    <string name="material_hour_24h_suffix">%1$s saat</string>
+    <string name="material_hour_selection">Saat seçin</string>
+    <string name="material_hour_suffix">Saat %1$s</string>
+    <string name="material_minute_selection">Dakikayı seçin</string>
+    <string name="material_minute_suffix">%1$s dakika</string>
+    <string name="material_slider_range_end">Aralık sonu</string>
+    <string name="material_slider_range_start">Aralık başlangıcı</string>
+    <string name="material_slider_value">Değer</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Zaman girişi için saat moduna geçin.</string>
+    <string name="material_timepicker_hour">Saat</string>
+    <string name="material_timepicker_minute">Dakika</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">Zamanı seçin</string>
+    <string name="material_timepicker_text_input_mode_description">Zaman girişi için metin girişi moduna geçin.</string>
+    <string name="mtrl_badge_numberless_content_description">Yeni bildirim</string>
+    <string name="mtrl_checkbox_state_description_checked">İşaretlendi</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Kısmi olarak işaretlendi</string>
+    <string name="mtrl_checkbox_state_description_unchecked">İşaretlenmedi</string>
+    <string name="mtrl_chip_close_icon_content_description">%1$s içeriğini kaldır</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">%1$d adetten fazla yeni bildirim</string>
+    <string name="mtrl_picker_a11y_next_month">Sonraki aya değiştir</string>
+    <string name="mtrl_picker_a11y_prev_month">Önceki aya değiştir</string>
+    <string name="mtrl_picker_announce_current_range_selection">Başlangıç tarihi seçimi: %1$s – Bitiş tarihi seçimi: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Geçerli seçim: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">yok</string>
+    <string name="mtrl_picker_cancel">İptal</string>
+    <string name="mtrl_picker_confirm">Tamam</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Tarih Seçin</string>
+    <string name="mtrl_picker_date_header_unselected">Seçilen tarih</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Bitiş tarihi: %1$s</string>
+    <string name="mtrl_picker_invalid_format">Geçersiz biçim.</string>
+    <string name="mtrl_picker_invalid_format_example">Örnek: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Tarih biçimi: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Geçersiz aralık.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Geçerli yıla (%1$d) git</string>
+    <string name="mtrl_picker_navigate_to_year_description">%1$d yılına git</string>
+    <string name="mtrl_picker_out_of_range">İzin verilen aralığın dışında: %1$s</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Başlangıç tarihi – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Bitiş tarihi</string>
+    <string name="mtrl_picker_range_header_selected">%1$s-%2$s</string>
+    <string name="mtrl_picker_range_header_title">Aralık Seçin</string>
+    <string name="mtrl_picker_range_header_unselected">Başlangıç tarihi - Bitiş tarihi</string>
+    <string name="mtrl_picker_save">Kaydet</string>
+    <string name="mtrl_picker_start_date_description">Başlangıç tarihi: %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Tarih</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Bitiş tarihi</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Başlangıç tarihi</string>
+    <string name="mtrl_picker_text_input_day_abbr">g</string>
+    <string name="mtrl_picker_text_input_month_abbr">a</string>
+    <string name="mtrl_picker_text_input_year_abbr">y</string>
+    <string name="mtrl_picker_today_description">Bugün, %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Takvim giriş moduna geç</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Takvim görünümüne geçmek için dokunun</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Metin giriş moduna geç</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Yıl görünümüne geçmek için dokunun</string>
+    <string name="mtrl_picker_toggled_to_day_selection">Takvim görünümüne geçildi</string>
+    <string name="mtrl_picker_toggled_to_year_selection">Yıl görünümüne geçildi</string>
+    <string name="mtrl_timepicker_cancel">İptal</string>
+    <string name="mtrl_timepicker_confirm">Tamam</string>
+    <string name="password_toggle_content_description">Şifreyi göster</string>
+    <string name="search_menu_title">Ara</string>
+    <string name="searchview_clear_text_content_description">Metni temizle</string>
+    <string name="searchview_navigation_content_description">Geri</string>
+    <string name="side_sheet_accessibility_pane_title">Yan Sayfa</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+</resources>

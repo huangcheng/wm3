@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="36.0dp" android:width="100.0dp" android:drawable="@drawable/track_sound_effect_switch_ripple_icx1305" />
+</layer-list>

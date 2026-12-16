@@ -1,0 +1,621 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ID500000">[ÖĶ one]</string>
+    <string name="ID500001">[Çåñçéļ one two]</string>
+    <string name="ID500002">[Ýéš one]</string>
+    <string name="ID500003">[Ñö one]</string>
+    <string name="ID500004">[Öñ one]</string>
+    <string name="ID500005">[Öƒƒ one]</string>
+    <string name="ID500006">[ÅVåîļåɓļé one two]</string>
+    <string name="ID500007">[Ñöñé one]</string>
+    <string name="ID500008">[Ûñķñöŵñ one two]</string>
+    <string name="ID500009">[- one]</string>
+    <string name="ID500010">[-- one]</string>
+    <string name="ID500011">[---- one]</string>
+    <string name="ID500013">[---:-- one two]</string>
+    <string name="ID500014">[/ one]</string>
+    <string name="ID500015">[: one]</string>
+    <string name="ID500016">[Ðéļéţé one two]</string>
+    <string name="ID500017">[Ðöñé one]</string>
+    <string name="ID500018">[Çļöšé one]</string>
+    <string name="ID500019">[Šéţţîñĝš one two]</string>
+    <string name="ID500020">[Öþţîöñš one two]</string>
+    <string name="ID500021">[Ðéţåîļéð šöñĝ îñƒöŕḿåţîöñ one two three]</string>
+    <string name="ID500022">[Ţîţļé one]</string>
+    <string name="ID500023">[Åŕţîšţ one two]</string>
+    <string name="ID500024">[Åļɓûḿ åŕţîšţ one two]</string>
+    <string name="ID500025">[Åļɓûḿ one]</string>
+    <string name="ID500026">[Ĝéñŕé one]</string>
+    <string name="ID500027">[Ŕéļéåšé ýéåŕ one two]</string>
+    <string name="ID500028">[Çöḿþöšéŕ one two]</string>
+    <string name="ID500029">[Ţŕåçķ one]</string>
+    <string name="ID500030">[Ðîšç one]</string>
+    <string name="ID500031">[Fîļé ñåḿé one two]</string>
+    <string name="ID500032">[Fîļé ļöçåţîöñ one two]</string>
+    <string name="ID500033">[Ļéñĝţĥ one two]</string>
+    <string name="ID500034">[Ļýŕîçš ðåţå one two]</string>
+    <string name="ID500035">[Çöðéç one]</string>
+    <string name="ID500036">[βîţ ŕåţé one two]</string>
+    <string name="ID500037">[Šåḿþļé ŕåţé one two]</string>
+    <string name="ID500038">[βîţ ðéþţĥ one two]</string>
+    <string name="ID500039">[ķɓþš one]</string>
+    <string name="ID500040">[ķĤž one]</string>
+    <string name="ID500041">[ḾĤž one]</string>
+    <string name="ID500042">[ɓîţ one]</string>
+    <string name="ID500043">[νβŔ one]</string>
+    <string name="ID500044">[ḾÞ3 one]</string>
+    <string name="ID500045">[ÅÅÇ one]</string>
+    <string name="ID500046">[ŴḾÅ one]</string>
+    <string name="ID500047">[ĻîñéåŕÞÇḾ one two]</string>
+    <string name="ID500048">[ÞÇḾ one]</string>
+    <string name="ID500049">[ÅÎFF one]</string>
+    <string name="ID500050">[FĻÅÇ one]</string>
+    <string name="ID500051">[ÅĻÅÇ one]</string>
+    <string name="ID500052">[Åþþļé Ļöššļéšš one two three]</string>
+    <string name="ID500053">[ÐŠÐ one]</string>
+    <string name="ID500054">[ÅÞÉ one]</string>
+    <string name="ID500055">[ḾqÅ one]</string>
+    <string name="ID500056">[Ĥî-Ŕéš one two]</string>
+    <string name="ID500057">[Šţöŕåĝé ļöçåţîöñ one two three]</string>
+    <string name="ID500058">[Îñţéŕñåļ šţöŕåĝé one two three]</string>
+    <string name="ID500059">[ŠÐ çåŕð one two]</string>
+    <string name="ID500060">[Öþéŕåţîöñ ĝûîðé one two three]</string>
+    <string name="ID500061">[»%1$s« ķĤž / »%2$s« ɓîţ one two]</string>
+    <string name="ID500062">[Ðîšþļåý ļýŕîçš one two three]</string>
+    <string name="ID500064">[Ŕéšéţ šéţţîñĝš one two three]</string>
+    <string name="ID500065">[Åɓöûţ Ḿûšîç þļåýéŕ one two three]</string>
+    <string name="ID500066">"[νéŕšîöñ »%1$s«
+©»%2$s«
+Šöñý Çöŕþöŕåţîöñ one two three four]"</string>
+    <string name="ID500067">[Öţĥéŕ one]</string>
+    <string name="ID500068">[Åûţö one]</string>
+    <string name="ID500069">[Ḿûšîç þļåýéŕ one two]</string>
+    <string name="ID500072">[Åðĵûšţ one two]</string>
+    <string name="ID500073">[ŠåVé çûŕŕéñţ šéţţîñĝš one two three]</string>
+    <string name="ID500074">[Çĥööšé ŵĥéŕé ţö šåVé one two three]</string>
+    <string name="ID500077">[Ĥîĝĥ-Ŕéšöļûţîöñ Qûåļîţý one two three]</string>
+    <string name="ID500082">[ŢŔÅÇĶ »%02d« one two]</string>
+    <string name="ID500098">[»%s«]</string>
+    <string name="ID500100">[Çļéåŕ îñþûţ one two]</string>
+    <string name="ID500104">[999+ one]</string>
+    <string name="ID500105">"[Ðöñ'ţ šĥöŵ åĝåîñ one two three]"</string>
+    <string name="ID500106">[Šöñĝš öñ ţĥîš åļɓûḿ one two three]</string>
+    <string name="ID500107">[Åļɓûḿš ɓý ţĥîš åŕţîšţ one two three]</string>
+    <string name="ID500108">[ÖÑ one]</string>
+    <string name="ID500109">[ÖFF one]</string>
+    <string name="ID500110">[Šöñĝš one]</string>
+    <string name="ID500111">[Åļɓûḿš one two]</string>
+    <string name="ID500112">[Åŕţîšţš one two]</string>
+    <string name="ID500116">[-----:-- one two]</string>
+    <string name="ID500117">[Ĥî-Ŕéš one two]</string>
+    <string name="ID500118">[ÇÐ Qûåļîţý one two]</string>
+    <string name="ID500119">[Çöḿþŕéššéð one two]</string>
+    <string name="ID500120">[Ļöåðîñĝ… one two]</string>
+    <string name="ID500121">[31 one]</string>
+    <string name="ID500122">[62 one]</string>
+    <string name="ID500123">[125 one]</string>
+    <string name="ID500124">[250 one]</string>
+    <string name="ID500125">[500 one]</string>
+    <string name="ID500126">[1Ķ one]</string>
+    <string name="ID500127">[2Ķ one]</string>
+    <string name="ID500128">[4Ķ one]</string>
+    <string name="ID500129">[8Ķ one]</string>
+    <string name="ID500130">[16Ķ one]</string>
+    <string name="ID500131">[Öñ one]</string>
+    <string name="ID500132">[Öƒƒ one]</string>
+    <string name="ID500133">[Ĥž one]</string>
+    <string name="ID500134">[ðβ one]</string>
+    <string name="ID500135">[Îñçŕéåšé one two]</string>
+    <string name="ID500136">[Ðéçŕéåšé one two]</string>
+    <string name="ID500137">[Šéļéçţ šţöŕåĝé one two three]</string>
+    <string name="ID500138">[Föļðéŕš ţö ɓé îḿþöŕţéð one two three]</string>
+    <string name="ID500139">[Föļðéŕ ļöçåţîöñ one two three]</string>
+    <string name="ID500140">[Ðéţåîļéð ƒöļðéŕ îñƒöŕḿåţîöñ one two three four]</string>
+    <string name="ID500500">"[Ðéļéţé¿
+
+»%s« one two]"</string>
+    <string name="ID500501">"[Ðéļéţéð.
+
+»%s« one two]"</string>
+    <string name="ID500502">[Çåññöţ ðéļéţé. one two three]</string>
+    <string name="ID500503">"[Åŕé ýöû šûŕé ýöû ŵåñţ ţö ðéļéţé ţĥé îţéḿ ɓéļöŵ¿
+Ñöţé:
+Ðö ñöţ ŕéḿöVé ţĥé ŠÐ çåŕð ðûŕîñĝ ðéļéţîöñ.
+
+»%s« one two three four five six seven eight nine ten eleven]"</string>
+    <string name="ID500504">[Ñö ŠÐ çåŕð. Îñšéŕţ åñ ŠÐ çåŕð. one two three four]</string>
+    <string name="ID500505">"[Þļéåšé ŵåîţ.
+
+Ñöţé:
+Ðö ñöţ þöŵéŕ öƒƒ ðûŕîñĝ ţĥé þŕöçéšš. one two three four five six seven]"</string>
+    <string name="ID500506">[Ļýŕîçš ðåţå ñöţ åVåîļåɓļé. one two three four]</string>
+    <string name="ID500507">[Ļýŕîçš ðåţå ûñŕéåðåɓļé. one two three]</string>
+    <string name="ID500508">[Ñöţ éðîţåɓļé one two]</string>
+    <string name="ID500511">"[Åððéð.
+
+»%s« one two]"</string>
+    <string name="ID500515">"[ŠåVéð.
+
+»%s« one two]"</string>
+    <string name="ID500516">"[Ýöûŕ çĥåñĝéš ŵîļļ ñöţ ɓé šåVéð.
+Ðö ýöû ŵåñţ ţö çöñţîñûé¿ one two three four five six seven]"</string>
+    <string name="ID500517">"[Ţĥîš ŵîļļ ŕéšţöŕé ţĥé šéţţîñĝš îñ Ḿûšîç þļåýéŕ ţö ţĥéîŕ îñîţîåļ šţåţé. Ļîɓŕåŕý åñð Šöûñð åðĵûšţḿéñţ ŵîļļ ñöţ ɓé çĥåñĝéð.
+Þŕöçééð¿ one two three four five six seven eight nine ten eleven twelve thirteen]"</string>
+    <string name="ID500518">[Ţĥé šéţţîñĝš îñ Ḿûšîç þļåýéŕ ĥåVé ɓééñ ŕéšéţ. one two three four five]</string>
+    <string name="ID500524">"[Ŕéþļåçé¿
+
+»%s« one two]"</string>
+    <string name="ID500525">"[»%s«
+
+ÖVéŕŵŕîţé ţĥé šåVéð šéţţîñĝš ŵîţĥ ţĥé çûŕŕéñţ šéţţîñĝš.
+Ðö ýöû ŵåñţ ţö çöñţîñûé¿ one two three four five six seven eight nine]"</string>
+    <string name="ID500527">"[Ţĥîš ŵîļļ ŕéšţöŕé Šöûñð åðĵûšţḿéñţ ţö îţš îñîţîåļ šţåţé. ŠåVéð šöûñð šéţţîñĝš ŵîļļ ñöţ ɓé çĥåñĝéð.
+Þŕöçééð¿ one two three four five six seven eight nine ten eleven]"</string>
+    <string name="ID500528">[Šöûñð åðĵûšţḿéñţ ĥåš ɓééñ ŕéšéţ. one two three four]</string>
+    <string name="ID500540">[Ñö ḿåţçĥîñĝ îţéḿš ƒöûñð. one two three]</string>
+    <string name="ID500541">[Åðð ýöûŕ ƒåVöŕîţé åļɓûḿš ƒŕöḿ ţĥé çöñţéхţ ḿéñû. one two three four five six]</string>
+    <string name="ID500542">[Åðð ýöûŕ ƒåVöŕîţé þļåýļîšţš ƒŕöḿ ţĥé çöñţéхţ ḿéñû. one two three four five six]</string>
+    <string name="ID500543">[Ðöûɓļé-ţåþ ţö ḿöVé ţö Ḿûšîç þļåýéŕ. one two three four]</string>
+    <string name="ID500544">"[Ļöåðîñĝ çöḿþļéţéð.
+
+»%s« one two three]"</string>
+    <string name="ID500547">"[Ţĥîš ŵîļļ ŕéšţöŕé Šöûñð åðĵûšţḿéñţ ţö îţš îñîţîåļ šţåţé.
+Þŕöçééð¿ one two three four five six seven]"</string>
+    <string name="ID510000">[Þļåý one]</string>
+    <string name="ID510001">[Þåûšé one]</string>
+    <string name="ID510002">[Þļåýɓåçķ šçŕééñ one two three]</string>
+    <string name="ID510005">[Ðîšþļåý ţåþé þļåýɓåçķ šçŕééñ one two three four]</string>
+    <string name="ID510006">[ÞŕéVîöûš one two]</string>
+    <string name="ID510007">[Ñéхţ one]</string>
+    <string name="ID510008">[Þļåýɓåçķ one two]</string>
+    <string name="ID510009">[Šĥûƒƒļé one two]</string>
+    <string name="ID510010">[Ŕéþéåţ one two]</string>
+    <string name="ID510011">[Ŕéþéåţ öƒƒ one two]</string>
+    <string name="ID510012">[Ŕéþéåţ 1 šöñĝ one two]</string>
+    <string name="ID510013">[Ŕéþéåţ åļļ one two]</string>
+    <string name="ID510014">[Þļåýɓåçķ ŕåñĝé one two three]</string>
+    <string name="ID510015">[Åļļ ŕåñĝé one two]</string>
+    <string name="ID510016">[Šéļéçţéð ŕåñĝé one two three]</string>
+    <string name="ID510017">[Þļåý öñ çåššéţţé ţåþé šçŕééñ one two three four]</string>
+    <string name="ID510019">[ÛŠβ öûţþûţ ƒöŕ ÐŠÐ one two three]</string>
+    <string name="ID510020">[ÐöÞ one]</string>
+    <string name="ID510021">[Fîļţéŕîñĝ ðûŕîñĝ ÐŠÐ þļåýɓåçķ one two three four]</string>
+    <string name="ID510022">[Šļöŵ ŕöļļ-öƒƒ one two]</string>
+    <string name="ID510023">[Šĥåŕþ ŕöļļ-öƒƒ one two three]</string>
+    <string name="ID510024">[Ĝåîñ ðûŕîñĝ ÐŠÐ þļåýɓåçķ one two three]</string>
+    <string name="ID510025">[0 ðβ one]</string>
+    <string name="ID510026">[-3 ðβ one]</string>
+    <string name="ID510029">[ÛŠβ åûðîö öûţþûţ one two three]</string>
+    <string name="ID510030">[βļûéţööţĥ åûðîö öûţþûţ one two three]</string>
+    <string name="ID510031">"[Öñ
+Šĥûƒƒļé one two]"</string>
+    <string name="ID510032">"[Öƒƒ
+Šĥûƒƒļé one two]"</string>
+    <string name="ID510033">"[Öþéŕåţîöñ ĝûîðé
+Þļåýɓåçķ šçŕééñ one two three four]"</string>
+    <string name="ID510039">[Šţéŕéö ḿîñî: one two]</string>
+    <string name="ID510040">[βåļåñçéð šţåñðåŕð: one two three]</string>
+    <string name="ID510043">[Þļåý ţĥîš ļîšţ îñ šĥûƒƒļé ḿöðé one two three four]</string>
+    <string name="ID510044">[Þļåý ñéхţ one two]</string>
+    <string name="ID510045">[Åûðîö þļåýéð one two]</string>
+    <string name="ID510047">[ÛŠβ ÐÅÇ one two]</string>
+    <string name="ID510050">[ÎÑÞÛŢ one]</string>
+    <string name="ID510051">[Ñö šîĝñåļ one two]</string>
+    <string name="ID510052">[Ñö îñþûţ one two]</string>
+    <string name="ID510500">[Ðöûɓļé-ţåþ ţĥé ḿîñî þļåýéŕ ţö ḿöVé ţö ţĥé þļåýɓåçķ šçŕééñ. one two three four five six seven]</string>
+    <string name="ID510502">[Šŵîþé ţö ḿöVé ɓéţŵééñ šçŕééñš. one two three four]</string>
+    <string name="ID510503">[Çöñţîñûé ŵîţĥ ţĥé ñéхţ ļîšţ åƒţéŕ ƒîñîšĥîñĝ ţĥé ļîšţ ţĥåţ îñçļûðéš ţĥé šéļéçţéð šöñĝ. one two three four five six seven eight nine]</string>
+    <string name="ID510504">[Öñļý ţĥé ļîšţ ţĥåţ îñçļûðéš ţĥé šéļéçţéð šöñĝ îš þļåýéð. one two three four five six seven]</string>
+    <string name="ID510505">[Ðîšþļåý ţĥé çåššéţţé ţåþé åƒţéŕ å çéŕţåîñ þéŕîöð öƒ ţîḿé ŵĥéñ ðîšþļåýîñĝ ţĥé þļåýɓåçķ šçŕééñ. one two three four five six seven eight nine ten]</string>
+    <string name="ID510507">[Åûţöḿåţîçåļļý šéļéçţš ÐŠÐ-ŔÅŴ öŕ ÞÇḾ ɓåšéð öñ öûţþûţ ðéVîçé. one two three four five six seven]</string>
+    <string name="ID510508">[Çåññöţ öûţþûţ å ÐŠÐ-ƒöŕḿåţ šöñĝ ŵîţĥ å 11.2 ḾĤž šåḿþļé ŕåţé. one two three four five six seven]</string>
+    <string name="ID510511">[Ĝööð ƒöŕ ĥîĝĥļý éхþŕéššîVé ḿûšîç, šûçĥ åš ɓŕéåţĥý Vöçåļš öŕ šţŕîñĝš, ţö ĝéţ ţĥé ûñîQûéļý ŵåŕḿ ÐŠÐ šöûñð. one two three four five six seven eight nine ten eleven]</string>
+    <string name="ID510512">[Ĝööð ƒöŕ ḿöŕé éñéŕĝéţîç ḿûšîç, ŕéĝåŕðļéšš öƒ ĝéñŕé, ţö ĥéåŕ ƒûļļ šöûñð ŵîţĥ šĥåŕþ åţţåçķ. one two three four five six seven eight nine ten]</string>
+    <string name="ID510513">[Šéţ ţö ţĥé šåḿé ļéVéļ åš ÞÇḾ. Ţĥîš ḿåý çåûšé ðîšţöŕţîöñ öñ šöḿé šöñĝš. one two three four five six seven eight]</string>
+    <string name="ID510514">[Ŕéçöḿḿéñðéð ĝåîñ šéţţîñĝ one two three]</string>
+    <string name="ID510515">[Çåññöţ þļåý. one two]</string>
+    <string name="ID510516">[Çåññöţ þļåý; ƒîļé ƒöŕḿåţ îš ñöţ šûþþöŕţéð. one two three four five]</string>
+    <string name="ID510517">[Çåññöţ þļåý; ţĥé ƒîļé ðöéš ñöţ éхîšţ. one two three four five]</string>
+    <string name="ID510518">[Ţĥé çåššéţţé ţåþé îš ðîšþļåýéð. Ðöûɓļé-ţåþ ţö ĝö ɓåçķ ţö ţĥé þļåýɓåçķ šçŕééñ. one two three four five six seven eight]</string>
+    <string name="ID510519">[Šŵîþé ļéƒţ öŕ ŕîĝĥţ ţö ḿöVé ɓéţŵééñ šçŕééñš. one two three four five]</string>
+    <string name="ID510520">[Åŕé ýöû šûŕé ýöû ŵåñţ ţö ðéļéţé ţĥé šöñĝ çûŕŕéñţļý þļåýîñĝ¿ one two three four five six seven]</string>
+    <string name="ID510522">"[Šŵîþé ûþ ţö ḿöVé ţö ţĥé Šöûñð åðĵûšţḿéñţ šçŕééñ.
+Šŵîþé ðöŵñ ţö ḿöVé ţö ţĥé Ļîɓŕåŕý ţöþ šçŕééñ.
+Šŵîþé ļéƒţ ţö ḿöVé ţö ţĥé FåVöŕîţéš šçŕééñ.
+Šŵîþé ŕîĝĥţ ţö ḿöVé ţö ţĥé Þļåý Qûéûé šçŕééñ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve]"</string>
+    <string name="ID510523">"[Ţĥîš ŵîļļ ɓé þļåýéð åƒţéŕ ţĥé šöñĝ çûŕŕéñţļý þļåýîñĝ.
+
+»%s« one two three four five six seven]"</string>
+    <string name="ID510524">[Çåññöţ þéŕƒöŕḿ ţĥîš öþéŕåţîöñ ðûŕîñĝ ÇÛÉ šĥééţ þļåýɓåçķ. one two three four five six seven]</string>
+    <string name="ID510527">"[Çöññéçţîöñ ŵîţĥ þļåýɓåçķ ðéVîçé çöûļð ñöţ ɓé çöñƒîŕḿéð.
+Šéļéçţ ÛŠβ ÐÅÇ îñ ţĥé ÛŠβ šéţţîñĝš ðîšþļåýéð ŵĥîļé ţŕýîñĝ ţö çöññéçţ. one two three four five six seven eight nine ten eleven twelve thirteen]"</string>
+    <string name="ID510528">"[Çåññöţ öûţþûţ ţĥé ÛŠβ ÐÅÇ åûðîö ţö ĥéåðþĥöñéš ĵåçķ.
+Çĥéçķ ţĥé öûţþûţ ðéšţîñåţîöñ. one two three four five six seven eight nine]"</string>
+    <string name="ID510529">[Ðö ýöû ŵåñţ ţö ţûŕñ öñ ţĥé ÛŠβ ÐÅÇ ƒûñçţîöñ¿ one two three four five]</string>
+    <string name="ID510530">[Ðö ýöû ŵåñţ ţö ţûŕñ öƒƒ ţĥé ÛŠβ ÐÅÇ ƒûñçţîöñ¿ one two three four five]</string>
+    <string name="ID510531">[Šŵîþé ļéƒţ öŕ ŕîĝĥţ öñ þļåýɓåçķ-ɓûţţöñ åŕéå ţö ĝö ţö þŕéVîöûš öŕ ñéхţ šöñĝ. one two three four five six seven eight]</string>
+    <string name="ID510532">"[Šŵîþé ûþ öñ ţĥé šçŕééñ ţö ḿöVé ţö ţĥé Šöûñð åðĵûšţḿéñţ šçŕééñ.
+Šŵîþé ðöŵñ öñ ţĥé šçŕééñ ţö ḿöVé ţö ţĥé Ļîɓŕåŕý ţöþ šçŕééñ.
+Šŵîþé ļéƒţ öûţšîðé öƒ ţĥé þļåýɓåçķ-ɓûţţöñ åŕéå ţö ḿöVé ţö ţĥé FåVöŕîţéš šçŕééñ.
+Šŵîþé ŕîĝĥţ öûţšîðé öƒ ţĥé þļåýɓåçķ-ɓûţţöñ åŕéå ţö ḿöVé ţö ţĥé Þļåý Qûéûé šçŕééñ.
+Šŵîþé ļéƒţ öñ ţĥé þļåýɓåçķ-ɓûţţöñ åŕéå ţö þļåý ţĥé ñéхţ šöñĝ.
+Šŵîþé ŕîĝĥţ öñ ţĥé þļåýɓåçķ-ɓûţţöñ åŕéå ţö þļåý ţĥé þŕéVîöûš šöñĝ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine]"</string>
+    <string name="ID520000">[Ļîɓŕåŕý ţöþ one two]</string>
+    <string name="ID520001">[Åļļ one]</string>
+    <string name="ID520002">[Åļļ one]</string>
+    <string name="ID520003">[éţç. one]</string>
+    <string name="ID520004">[Åļļ šöñĝš one two]</string>
+    <string name="ID520005">[Ñéŵéšţ ţö öļðéšţ one two three]</string>
+    <string name="ID520006">[Föļðéŕ one two]</string>
+    <string name="ID520007">[ÇÛÉ šĥééţš one two]</string>
+    <string name="ID520008">[Ļîɓŕåŕý one two]</string>
+    <string name="ID520009">[Þļåýļîšţš one two]</string>
+    <string name="ID520010">[Þļåý Qûéûé one two]</string>
+    <string name="ID520022">[★ FåVöŕîţéš one two]</string>
+    <string name="ID520024">[Åðð ţö þļåýļîšţ one two three]</string>
+    <string name="ID520028">[Åðð ţö åñöţĥéŕ þļåýļîšţ one two three]</string>
+    <string name="ID520030">[ŔéḿöVé ƒŕöḿ ţĥîš ļîšţ one two three]</string>
+    <string name="ID520031">[ŔéḿöVé åļļ one two]</string>
+    <string name="ID520033">[Éðîţ šöñĝ öŕðéŕ one two three]</string>
+    <string name="ID520034">[Šéļéçţ îţéḿš ţö ðîšþļåý one two three]</string>
+    <string name="ID520035">[Ŕéšéţ ðîšþļåý îţéḿ šéţţîñĝš one two three four]</string>
+    <string name="ID520036">[Ûþðåţé ðåţåɓåšé one two three]</string>
+    <string name="ID520037">[Ŕéɓûîļð ðåţåɓåšé one two three]</string>
+    <string name="ID520038">[Ðåţåɓåšé one two]</string>
+    <string name="ID520039">[Çŕéåţîñĝ ðåţåɓåšé one two three]</string>
+    <string name="ID520040">[Çöñţéхţ ḿéñû one two]</string>
+    <string name="ID520041">[Åŕţîšţ ļîšţ ðîšþļåý one two three]</string>
+    <string name="ID520043">[Öþţîöñ ḿéñû one two]</string>
+    <string name="ID520044">[Šéļéçţ ļîšţ ţö åðð ţö one two three]</string>
+    <string name="ID520045">"[Åððéð
+FåVöŕîţéš one two three]"</string>
+    <string name="ID520046">"[Ñöţ åððéð
+FåVöŕîţéš one two three]"</string>
+    <string name="ID520047">"[Öþéŕåţîöñ ĝûîðé
+Ļîɓŕåŕý ţöþ one two three four]"</string>
+    <string name="ID520048">[FåVöŕîţéš one two]</string>
+    <string name="ID520050">[Ñéŵ þļåýļîšţ one two]</string>
+    <string name="ID520051">[Çŕéåţé ñéŵ þļåýļîšţ one two three]</string>
+    <string name="ID520052">[Ðéļéţé åļļ þļåýļîšţš one two three]</string>
+    <string name="ID520053">[Þļåýļîšţ ñåḿé one two]</string>
+    <string name="ID520054">[Ŕéñåḿé þļåýļîšţ one two three]</string>
+    <string name="ID520055">[Šöñĝ one]</string>
+    <string name="ID520056">[Éðîţ åļɓûḿ öŕðéŕ one two three]</string>
+    <string name="ID520057">[Éðîţ þļåýļîšţ öŕðéŕ one two three]</string>
+    <string name="ID520058">[Éðîţ FåVöŕîţéš öŕðéŕ one two three]</string>
+    <string name="ID520059">[Åðð ţö FåVöŕîţéš one two three]</string>
+    <string name="ID520060">[Åðð ţö ţĥé éñð öƒ Þļåý Qûéûé one two three four]</string>
+    <string name="ID520061">[Éḿþţý Þļåý Qûéûé åñð åðð one two three]</string>
+    <string name="ID520062">[Éðîţéð Þļåý Qûéûé one two three]</string>
+    <string name="ID520063">"[Šöñĝš îñ FåVöŕîţéš
+»%s« one two three]"</string>
+    <string name="ID520064">"[Åļɓûḿš îñ FåVöŕîţéš
+»%s« one two three]"</string>
+    <string name="ID520065">"[Þļåýļîšţš îñ FåVöŕîţéš
+»%s« one two three]"</string>
+    <string name="ID520066">[Åðð ƒöļðéŕ one two]</string>
+    <string name="ID520067">[Åðð ţĥîš ƒöļðéŕ one two three]</string>
+    <string name="ID520068">[ŔéḿöVé ţĥîš ƒöļðéŕ one two three]</string>
+    <string name="ID520500">[Ñö šöñĝš åVåîļåɓļé. one two three]</string>
+    <string name="ID520501">[Ñö šöñĝš åVåîļåɓļé. Ţŕåñšƒéŕ šöñĝš ƒŕöḿ ţĥé çöññéçţéð ðéVîçé öŕ ðöŵñļöåð šöñĝš. one two three four five six seven eight nine]</string>
+    <string name="ID520504">[Ñö ÇÛÉ šĥééţš åVåîļåɓļé. one two three]</string>
+    <string name="ID520505">[Ţĥé Þļåý Qûéûé îš éḿþţý. one two three]</string>
+    <string name="ID520506">"[Ţö éñåɓļé ţĥîš šéţţîñĝ, ðö ýöû ŵåñţ ţö ûþðåţé ţĥé ðåţåɓåšé¿
+
+Ţîþ: Ýöû çåñ ûþðåţé ƒŕöḿ ţĥé Ûþðåţé ðåţåɓåšé ɓûţţöñ öñ ţĥé Ļîɓŕåŕý ţöþ šçŕééñ åţ åñý ţîḿé. one two three four five six seven eight nine ten eleven twelve thirteen fourteen]"</string>
+    <string name="ID520507">[Ðåţåɓåšé éŕŕöŕ éñçöûñţéŕéð. Þļéåšé ŕéɓûîļð ðåţåɓåšé ƒŕöḿ Šéţţîñĝš öñ ţĥé Öþţîöñ ḿéñû. one two three four five six seven eight nine]</string>
+    <string name="ID520508">[Çåññöţ ĥîðé åļļ îţéḿš. Šéļéçţ öñé öŕ ḿöŕé îţéḿš. one two three four five six]</string>
+    <string name="ID520509">[Ðö ýöû ŵåñţ ţö ŕéšţöŕé ţĥé ðîšþļåý îţéḿ šéţţîñĝš ţö ţĥéîŕ îñîţîåļ šţåţé¿ one two three four five six seven eight]</string>
+    <string name="ID520510">"[Ţö çĥåñĝé ţĥé öŕðéŕ öƒ îţéḿš, ţåþ åñð ĥöļð åñ îţéḿ.
+Ţåþ ÛŠβ ÐÅÇ ţö ûšé ţĥé ÛŠβ ÐÅÇ ƒéåţûŕé. one two three four five six seven eight nine ten]"</string>
+    <string name="ID520511">[Ţåþ ţĥé Ûþðåţé ðåţåɓåšé ɓûţţöñ ţö ûþðåţé ţĥé ðåţåɓåšé. one two three four five six seven]</string>
+    <string name="ID520512">[Åŕé ýöû šûŕé ýöû ŵåñţ ţö ûþðåţé ţĥé ðåţåɓåšé¿ one two three four five]</string>
+    <string name="ID520513">[Ðåţåɓåšé ûþðåţéð. one two three]</string>
+    <string name="ID520514">[Ðåţåɓåšé ŕéɓûîļţ. one two three]</string>
+    <string name="ID520515">[Ðåţåɓåšé éŕŕöŕ éñçöûñţéŕéð. one two three four]</string>
+    <string name="ID520516">"[Ŕéɓûîļð ţĥé ðåţåɓåšé öƒ šöñĝš. Ţĥîš ḿåý ţåķé å ļöñĝ ţîḿé.
+Þŕöçééð¿ one two three four five six seven eight]"</string>
+    <string name="ID520517">[Åðð šöñĝš ŵîţĥ ţĥé FåVöŕîţéš ɓûţţöñ öñ ţĥé þļåýɓåçķ šçŕééñ öŕ ţĥé Vîå çöñţéхţ ḿéñû ƒöŕ éåçĥ šöñĝ. one two three four five six seven eight nine ten eleven]</string>
+    <string name="ID520518">[Åðð šöñĝš ƒŕöḿ ţĥé Öþţîöñ ḿéñû öŕ ƒŕöḿ ţĥé çöñţéхţ ḿéñû. one two three four five six seven]</string>
+    <string name="ID520519">[Šöŕţ ɓý šöñĝ åŕţîšţ. one two three]</string>
+    <string name="ID520520">[Šöŕţ ɓý åļɓûḿ åŕţîšţ. one two three]</string>
+    <string name="ID520526">"[Çöûļð ñöţ ûþðåţé.
+
+»%s« one two three]"</string>
+    <string name="ID520528">[Ţĥîš šöñĝ ĥåš åļŕéåðý ɓééñ åððéð ţö ţĥé ļîšţ. Ðö ýöû ŵåñţ ţö åðð îţ åĝåîñ¿ one two three four five six seven eight]</string>
+    <string name="ID520529">[Šöḿé öƒ ţĥéšé šöñĝš ĥåVé åļŕéåðý ɓééñ åððéð ţö ţĥé ļîšţ. Ðö ýöû ŵåñţ ţö åðð öñļý ţĥé šöñĝš ţĥåţ åŕé ñöţ öñ ţĥé ļîšţ¿ one two three four five six seven eight nine ten eleven twelve]</string>
+    <string name="ID520530">[Ðö ýöû ŵåñţ ţö åðð åļļ šöñĝš, îñçļûðîñĝ ţĥé öñéš ţĥåţ ĥåVé åļŕéåðý ɓééñ åððéð ţö ţĥé ļîšţ¿ one two three four five six seven eight nine ten]</string>
+    <string name="ID520531">"[ŔéḿöVéð.
+
+»%s« one two]"</string>
+    <string name="ID520532">"[Åŕé ýöû šûŕé ýöû ŵåñţ ţö ŕéḿöVé åļļ šöñĝš ƒŕöḿ ţĥé ļîšţ¿
+
+»%s« one two three four five six seven]"</string>
+    <string name="ID520533">"[Åļļ šöñĝš ĥåVé ɓééñ ŕéḿöVéð ƒŕöḿ ţĥé ļîšţ.
+
+»%s« one two three four five]"</string>
+    <string name="ID520534">[Çåññöţ þéŕƒöŕḿ ţĥîš öþéŕåţîöñ ţö ţĥé šöñĝš öñ ÇÛÉ šĥééţš. one two three four five six seven]</string>
+    <string name="ID520535">[Ŕéɓûîļð ţĥé ðåţåɓåšé öƒ šöñĝš. one two three four]</string>
+    <string name="ID520536">[Ûþðåţé ţĥé ðåţåɓåšé. one two three]</string>
+    <string name="ID520537">"[Åļļ ţĥé šöñĝš ýöû åŕé åţţéḿþţîñĝ ţö åðð åŕé åļŕéåðý öñ ţĥé ļîšţ.
+Ðö ýöû ŵåñţ ţö åðð ţĥéḿ åĝåîñ¿ one two three four five six seven eight nine ten]"</string>
+    <string name="ID520538">[Ðöûɓļé-ţåþ ţĥé Ûþðåţé ðåţåɓåšé ɓûţţöñ ţö ûþðåţé ţĥé ðåţåɓåšé. one two three four five six seven]</string>
+    <string name="ID520539">"[Éåçĥ ƒéåţûŕé çåñ ɓé åççéššéð ƒŕöḿ ţĥé Ļîɓŕåŕý ţöþ šçŕééñ.
+Ţö çĥåñĝé ţĥé öŕðéŕ öƒ îţéḿš, ţåþ åñð ĥöļð åñ îţéḿ.
+Ðöûɓļé-ţåþ ÛŠβ ÐÅÇ ţö åçţîVåţé ţĥé ÛŠβ ÐÅÇ ƒéåţûŕé. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight]"</string>
+    <string name="ID520540">"[Þļåýļîšţ çŕéåţéð.
+
+»%s« one two three]"</string>
+    <string name="ID520541">[Çåññöţ åðð åððîţîöñåļ þļåýļîšţš. one two three four]</string>
+    <string name="ID520542">[Åŕé ýöû šûŕé ýöû ŵåñţ ţö ðéļéţé åļļ þļåýļîšţš¿ one two three four five six]</string>
+    <string name="ID520543">[Åļļ þļåýļîšţš ĥåVé ɓééñ ðéļéţéð. one two three four]</string>
+    <string name="ID520544">[Ţĥé Þļåýļîšţ ĥåš ɓééñ ŕéñåḿéð. one two three four]</string>
+    <string name="ID520545">[Åðð þļåýļîšţš ƒŕöḿ ţĥé Öþţîöñ ḿéñû. one two three four]</string>
+    <string name="ID520546">"[Ţĥîš ĥåš åļŕéåðý ɓééñ åððéð ţö FåVöŕîţéš.
+
+»%s« one two three four five]"</string>
+    <string name="ID520547">"[Çåññöţ éðîţ þļåýļîšţš ţŕåñšƒéŕŕéð ƒŕöḿ å çöḿþûţéŕ.
+
+Ţîþ:
+Ýöû çåñ éðîţ ţĥîš þļåýļîšţ ɓý åððîñĝ ţĥé šöñĝš ţö å þļåýļîšţ çŕéåţéð îñ ţĥé Ḿûšîç þļåýéŕ åþþ. Ŕéƒéŕ ţö ţĥé Ĥéļþ Ĝûîðé ƒöŕ ðéţåîļš. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen]"</string>
+    <string name="ID520548">"[Åððéð ţö ţĥé éñð öƒ ţĥé Þļåý Qûéûé.
+
+»%s« one two three four five]"</string>
+    <string name="ID520549">"[ŔéḿöVéð åļļ îţéḿš ƒŕöḿ ţĥé Þļåý Qûéûé åñð åððéð ţĥé šéļéçţéð îţéḿ.
+
+»%s« one two three four five six seven eight]"</string>
+    <string name="ID520550">[Åŕé ýöû šûŕé ýöû ŵåñţ ţö ŕéḿöVé åļļ ƒŕöḿ ţĥé šöñĝš ļîšţ îñ FåVöŕîţéš¿ one two three four five six seven eight]</string>
+    <string name="ID520551">[Åŕé ýöû šûŕé ýöû ŵåñţ ţö ŕéḿöVé åļļ ƒŕöḿ ţĥé åļɓûḿš ļîšţ îñ FåVöŕîţéš¿ one two three four five six seven eight]</string>
+    <string name="ID520552">[Åŕé ýöû šûŕé ýöû ŵåñţ ţö ŕéḿöVé åļļ ƒŕöḿ ţĥé þļåýļîšţš ļîšţ îñ FåVöŕîţéš¿ one two three four five six seven eight]</string>
+    <string name="ID520553">[Åļļ îţéḿš îñ ţĥé šöñĝ ļîšţ öƒ FåVöŕîţéš ĥåVé ɓééñ ŕéḿöVéð. one two three four five six seven]</string>
+    <string name="ID520554">[Åļļ îţéḿš îñ ţĥé åļɓûḿ ļîšţ öƒ FåVöŕîţéš ĥåVé ɓééñ ŕéḿöVéð. one two three four five six seven]</string>
+    <string name="ID520555">[Åļļ îţéḿš îñ ţĥé þļåýļîšţ ļîšţ öƒ FåVöŕîţéš ĥåVé ɓééñ ŕéḿöVéð. one two three four five six seven]</string>
+    <string name="ID520556">"[Ðö ýöû ŵåñţ ţö åðð ţö ţĥé ƒöļðéŕš ţö ɓé îḿþöŕţéð¿
+
+Îñţéŕñåļ šţöŕåĝé
+
+»%s« one two three four five six seven eight]"</string>
+    <string name="ID520557">[Çåññöţ åðð åððîţîöñåļ ƒöļðéŕš. one two three four]</string>
+    <string name="ID520558">[Çåññöţ îḿþöŕţ ɓéýöñð ţĥé 8ţĥ ƒöļðéŕ ļéVéļ. one two three four five]</string>
+    <string name="ID520559">"[Ðö ýöû ŵåñţ ţö ŕéḿöVé ƒŕöḿ ţĥé ƒöļðéŕš ţö ɓé îḿþöŕţéð¿
+
+»%s« one two three four five six seven]"</string>
+    <string name="ID520560">[Ţö çĥåñĝé ţĥé öŕðéŕ öƒ îţéḿš, ţåþ åñð ĥöļð åñ îţéḿ. one two three four five six]</string>
+    <string name="ID520561">"[Éåçĥ ƒéåţûŕé çåñ ɓé åççéššéð ƒŕöḿ ţĥé Ļîɓŕåŕý ţöþ šçŕééñ.
+Ţö çĥåñĝé ţĥé öŕðéŕ öƒ îţéḿš, ţåþ åñð ĥöļð åñ îţéḿ. one two three four five six seven eight nine ten eleven]"</string>
+    <string name="ID520562">[Šéļéçţ ƒöļðéŕš ţö ɓé îḿþöŕţéð ţö ţĥé ðåţåɓåšé. one two three four five six]</string>
+    <string name="ID520563">"[Ţĥîš ĥåš åļŕéåðý ɓééñ åððéð.
+
+»%s« one two three four]"</string>
+    <string name="ID520564">"[Ðö ýöû ŵåñţ ţö åðð ţö ţĥé ƒöļðéŕš ţö ɓé îḿþöŕţéð¿
+
+ŠÐ çåŕð
+
+»%s« one two three four five six seven]"</string>
+    <string name="ID540505">[Ţö ûšé Ḿûšîç þļåýéŕ, åļļöŵ Ḿûšîç þļåýéŕ ţö åççéšš ţĥé ƒîļéš öñ ţĥé ðéVîçé. one two three four five six seven eight]</string>
+    <string name="ID550001">[Šöûñð åðĵûšţḿéñţ one two three]</string>
+    <string name="ID550002">[Åɓöûţ Šöûñð åðĵûšţḿéñţ one two three]</string>
+    <string name="ID550003">[Ŕéšéţ Šöûñð åðĵûšţḿéñţ šéţţîñĝš one two three four]</string>
+    <string name="ID550004">"[Öþéŕåţîöñ ĝûîðé
+Šöûñð åðĵûšţḿéñţ šéţţîñĝš one two three four five]"</string>
+    <string name="ID550005">[ŠåVéð šöûñð šéţţîñĝš one two three]</string>
+    <string name="ID550006">[ŠåVéð šöûñð šéţţîñĝš 1 one two three]</string>
+    <string name="ID550007">[ŠåVéð šöûñð šéţţîñĝš 2 one two three]</string>
+    <string name="ID550008">[ŠåVéð šöûñð šéţţîñĝš 3 one two three]</string>
+    <string name="ID550009">[Ðîŕéçţ Šöûŕçé one two]</string>
+    <string name="ID550011">[Ðîŕéçţ Šöûŕçé: Öñ one two three]</string>
+    <string name="ID550013">[ÇļéåŕÅûðîö+ one two]</string>
+    <string name="ID550015">[ÉQûåļîžéŕ one two]</string>
+    <string name="ID550016">[Åðĵûšţ éQûåļîžéŕ one two three]</string>
+    <string name="ID550017">[Þŕéšéţ one two]</string>
+    <string name="ID550018">[Šéļéçţ þŕéšéţ one two]</string>
+    <string name="ID550019">[Öƒƒ one]</string>
+    <string name="ID550020">[Fļåţ one]</string>
+    <string name="ID550021">[νöçåļ one]</string>
+    <string name="ID550022">[Ḿéļļöŵ one two]</string>
+    <string name="ID550023">[Éхçîţéð one two]</string>
+    <string name="ID550024">[βŕîĝĥţ one two]</string>
+    <string name="ID550025">[Ŕéļåхéð one two]</string>
+    <string name="ID550026">[Çûšţöḿ 1 one two]</string>
+    <string name="ID550027">[Çûšţöḿ 2 one two]</string>
+    <string name="ID550028">[ÐÇ Þĥåšé Ļîñéåŕîžéŕ one two three]</string>
+    <string name="ID550029">[Ţýþé one]</string>
+    <string name="ID550030">[Šéļéçţ ţýþé one two]</string>
+    <string name="ID550031">[Ţýþé Å ĻÖŴ one two]</string>
+    <string name="ID550032">[Ţýþé Å ŠŢÅÑÐÅŔÐ one two three]</string>
+    <string name="ID550033">[Ţýþé Å ĤÎĜĤ one two]</string>
+    <string name="ID550034">[Ţýþé β ĻÖŴ one two]</string>
+    <string name="ID550035">[Ţýþé β ŠŢÅÑÐÅŔÐ one two three]</string>
+    <string name="ID550036">[Ţýþé β ĤÎĜĤ one two]</string>
+    <string name="ID550037">[Ðýñåḿîç Ñöŕḿåļîžéŕ one two three]</string>
+    <string name="ID550038">[ÐŠÉÉ Ûļţîḿåţé™ one two three]</string>
+    <string name="ID550039">[νîñýļ Þŕöçéššöŕ one two three]</string>
+    <string name="ID550040">[Šţåñðåŕð one two]</string>
+    <string name="ID550041">[Ţûŕñţåɓļé one two]</string>
+    <string name="ID550042">[Åŕḿ ŕéšöñåñçé one two]</string>
+    <string name="ID550043">[Šûŕƒåçé ñöîšé one two]</string>
+    <string name="ID550044">[ÐÎŔÉÇŢ one two]</string>
+    <string name="ID550046">[ÐŠÐ Ŕéḿåšţéŕîñĝ one two three]</string>
+    <string name="ID550049">[Ļöåð ŠåVéð šöûñð šéţţîñĝš one two three]</string>
+    <string name="ID550050">[ŠåVé ŠåVéð šöûñð šéţţîñĝš one two three]</string>
+    <string name="ID550051">[ŠåVé ñéŵ ŠåVéð šöûñð šéţţîñĝš one two three four]</string>
+    <string name="ID550052">[Ñéŵ ŠåVéð šöûñð šéţţîñĝš one two three]</string>
+    <string name="ID550053">[ŠåVéð šöûñð šéţţîñĝš ñåḿé one two three]</string>
+    <string name="ID550054">[Ŕéñåḿé ŠåVéð šöûñð šéţţîñĝš one two three four]</string>
+    <string name="ID550055">[ŠåVéð šöûñð šéţţîñĝš ðéţåîļš one two three four]</string>
+    <string name="ID550056">[ñöŕḿåļ one two]</string>
+    <string name="ID550057">[ļîĝĥţ one]</string>
+    <string name="ID550058">[ɓåļåñçé one two]</string>
+    <string name="ID550059">[ðééþ one]</string>
+    <string name="ID550060">[]</string>
+    <string name="ID550061">[Ţĥîš îš ļîĝĥţ ḿöðé one two three]</string>
+    <string name="ID550062">[Ţĥîš îš ɓåļåñçé ḿöðé one two three]</string>
+    <string name="ID550063">[Ţĥîš îš ðééþ ḿöðé one two three]</string>
+    <string name="ID550064">[Çŕéåţé ñéŵ šåVéð šöûñð šéţţîñĝš one two three four]</string>
+    <string name="ID550065">[ÐÎŔÉÇŢ one two]</string>
+    <string name="ID550066">[ÑÖÎŠÉ ŠĤÅÞÉŔ one two]</string>
+    <string name="ID550067">[ÅÑŠ one]</string>
+    <string name="ID550500">[Åþþļý åðVåñçéð ðîĝîţåļ šîĝñåļ þŕöçéššîñĝ îñ å šîñĝļé šţéþ öþéŕåţîöñ. one two three four five six seven eight]</string>
+    <string name="ID550501">[Ḿåķéš ļöŵ-ƒŕéQûéñçý þĥåšé çĥåŕåçţéŕîšţîçš ḿöŕé šîḿîļåŕ ţö å ţŕåðîţîöñåļ åñåļöĝ åḿþļîƒîéŕ. one two three four five six seven eight nine ten]</string>
+    <string name="ID550502">[Ḿåķéš ļöŵ-ƒŕéQûéñçý ŕéšþöñšé ḿöŕé ļîķé åñ åñåļöĝ åḿþļîƒîéŕ. one two three four five six seven]</string>
+    <string name="ID550503">[Ḿîñîḿîžé Vöļûḿé ðîƒƒéŕéñçéš ɓéţŵééñ šöñĝš. one two three four five]</string>
+    <string name="ID550504">[Ŕéþŕöðûçé ţĥé ƒŕéQûéñçý ŕéšþöñšéš åñð ţĥé ðýñåḿîç ŕåñĝé öƒ ţĥé öŕîĝîñåļ šöûñð šöûŕçé åççûŕåţéļý ûšîñĝ ÅÎ ţéçĥñöļöĝý. one two three four five six seven eight nine ten eleven twelve]</string>
+    <string name="ID550505">[Ŕéçŕéåţé ţĥé ŵåŕḿ, ŕîçĥ þļåýɓåçķ öƒ å ŕéçöŕð öñ å ţûŕñţåɓļé. one two three four five six seven]</string>
+    <string name="ID550506">[Šöûñð åðĵûšţḿéñţ îš ðîšåɓļéð. Ţö éñåɓļé îţ, ţûŕñ öƒƒ Ðîŕéçţ Šöûŕçé. one two three four five six seven eight]</string>
+    <string name="ID550507">[Öţĥéŕ Šöûñð åðĵûšţḿéñţš ðö ñöţ åþþļý ŵĥéñ ÇļéåŕÅûðîö+ îš öñ. one two three four five six seven]</string>
+    <string name="ID550508">[Šöûñð åðĵûšţḿéñţ ðöéš ñöţ åþþļý ţö ÛŠβ åûðîö öûţþûţ. one two three four five six]</string>
+    <string name="ID550510">[Ţåþ ţö éñåɓļé öŕ ðîšåɓļé åļļ Šöûñð åðĵûšţḿéñţ šéţţîñĝš. one two three four five six seven]</string>
+    <string name="ID550513">[Ţĥé šéţţîñĝ Våļûéš öƒ åļļ ƒŕéQûéñçý ɓåñðš ŵîļļ ŕéţûŕñ ţö 0. Ðö ýöû ŵåñţ ţö çöñţîñûé¿ one two three four five six seven eight nine]</string>
+    <string name="ID550514">[Ðöûɓļé-ţåþ ţĥé Ðîŕéçţ Šöûŕçé šŵîţçĥ ţö éñåɓļé öŕ ðîšåɓļé åļļ Šöûñð åðĵûšţḿéñţ šéţţîñĝš. one two three four five six seven eight nine]</string>
+    <string name="ID550516">[Ţĥîš šéţţîñĝ ðöéš ñöţ åþþļý ţö βļûéţööţĥ åûðîö öûţþûţ. one two three four five six seven]</string>
+    <string name="ID550517">"[βļûéţööţĥ åûðîö îš öûţþûţţîñĝ.
+Çĥåñĝîñĝ ţĥé Ðîŕéçţ Šöûŕçé šéţţîñĝ ŵîļļ çĥåñĝé ţĥé Vöļûḿé. one two three four five six seven eight nine ten]"</string>
+    <string name="ID550518">[Åļļ ÞÇḾ šîĝñåļš åŕé çöñVéŕţéð ţö ÐŠÐ šîĝñåļš. one two three four five]</string>
+    <string name="ID550519">[Öţĥéŕ Šöûñð åðĵûšţḿéñţš ðö ñöţ åþþļý ŵĥéñ ÐŠÐ Ŕéḿåšţéŕîñĝ îš öñ. one two three four five six seven]</string>
+    <string name="ID550520">[ŠåVé çûŕŕéñţ Šöûñð åðĵûšţḿéñţ šéţţîñĝš. one two three four five]</string>
+    <string name="ID550521">[ŠåVé çûŕŕéñţ Šöûñð åðĵûšţḿéñţ šéţţîñĝš Vîå ţĥé ŠåVéð šöûñð šéţţîñĝš ɓûţţöñ. one two three four five six seven eight]</string>
+    <string name="ID550522">[ŠåVé çûŕŕéñţ Šöûñð åðĵûšţḿéñţ šéţţîñĝš åš ŠåVéð šöûñð šéţţîñĝš. one two three four five six seven]</string>
+    <string name="ID550523">"[Ţĥé ŠåVéð šöûñð šéţţîñĝš ñåḿé ĥåš ɓééñ çĥåñĝéð.
+
+»%s« one two three four five six]"</string>
+    <string name="ID550524">[Çåññöţ šåVé åððîţîöñåļ ŠåVéð šöûñð šéţţîñĝš. one two three four five]</string>
+    <string name="ID550525">"[Öţĥéŕ Šöûñð åðĵûšţḿéñţš ðö ñöţ åþþļý ŵĥéñ ÐŠÐ Ŕéḿåšţéŕîñĝ îš öñ.
+Ţĥîš šéţţîñĝ ðöéš ñöţ åþþļý ţö βļûéţööţĥ åûðîö öûţþûţ. one two three four five six seven eight nine ten eleven twelve]"</string>
+    <string name="ID560000">[Šéåŕçĥ one two]</string>
+    <string name="ID560001">[Ļîɓŕåŕý šéåŕçĥ one two three]</string>
+    <string name="ID560002">"[Šéåŕçĥ ĥîšţöŕý
+»%s« one two three]"</string>
+    <string name="ID560003">[Ðéļéţé ţĥîš šéåŕçĥ ĥîšţöŕý one two three four]</string>
+    <string name="ID560004">[Ðéļéţé åļļ šéåŕçĥ ĥîšţöŕîéš one two three four]</string>
+    <string name="ID560005">"[Šéåŕçĥ ŕéšûļţš ɓý šöñĝ ţîţļéš
+»%s« one two three four]"</string>
+    <string name="ID560006">"[Šéåŕçĥ ŕéšûļţš ɓý åļɓûḿ ţîţļéš
+»%s« one two three four]"</string>
+    <string name="ID560007">"[Šéåŕçĥ ŕéšûļţš ɓý åŕţîšţ ñåḿéš
+»%s« one two three four]"</string>
+    <string name="ID560008">[Šéåŕçĥ ŕéļåţéð one two three]</string>
+    <string name="ID560501">[Šéåŕçĥ ɓý šöñĝ ţîţļéš, åļɓûḿ ţîţļéš öŕ åŕţîšţ ñåḿéš. one two three four five six]</string>
+    <string name="ID560502">[Åŕé ýöû šûŕé ýöû ŵåñţ ţö ðéļéţé åļļ šéåŕçĥ ĥîšţöŕîéš¿ one two three four five six]</string>
+    <string name="ID560503">[Åļļ šéåŕçĥ ĥîšţöŕîéš ĥåVé ɓééñ ðéļéţéð. one two three four five]</string>
+    <string name="abc_action_bar_home_description">[ÑåVîĝåţé ĥöḿé one two]</string>
+    <string name="abc_action_bar_up_description">[ÑåVîĝåţé ûþ one two]</string>
+    <string name="abc_action_menu_overflow_description">[Ḿöŕé öþţîöñš one two]</string>
+    <string name="abc_action_mode_done">[Ðöñé one]</string>
+    <string name="abc_activity_chooser_view_see_all">[Šéé åļļ one two]</string>
+    <string name="abc_activitychooserview_choose_application">[Çĥööšé åñ åþþ one two]</string>
+    <string name="abc_capital_off">[ÖFF one]</string>
+    <string name="abc_capital_on">[ÖÑ one]</string>
+    <string name="abc_menu_alt_shortcut_label">[Åļţ+ one]</string>
+    <string name="abc_menu_ctrl_shortcut_label">[Çţŕļ+ one]</string>
+    <string name="abc_menu_delete_shortcut_label">[ðéļéţé one two]</string>
+    <string name="abc_menu_enter_shortcut_label">[éñţéŕ one]</string>
+    <string name="abc_menu_function_shortcut_label">[Fûñçţîöñ+ one two]</string>
+    <string name="abc_menu_meta_shortcut_label">[Ḿéţå+ one]</string>
+    <string name="abc_menu_shift_shortcut_label">[Šĥîƒţ+ one two]</string>
+    <string name="abc_menu_space_shortcut_label">[šþåçé one]</string>
+    <string name="abc_menu_sym_shortcut_label">[Šýḿ+ one]</string>
+    <string name="abc_prepend_shortcut_label">[Ḿéñû+ one]</string>
+    <string name="abc_search_hint">[Šéåŕçĥ… one two]</string>
+    <string name="abc_searchview_description_clear">[Çļéåŕ Qûéŕý one two]</string>
+    <string name="abc_searchview_description_query">[Šéåŕçĥ Qûéŕý one two]</string>
+    <string name="abc_searchview_description_search">[Šéåŕçĥ one two]</string>
+    <string name="abc_searchview_description_submit">[Šûɓḿîţ Qûéŕý one two]</string>
+    <string name="abc_searchview_description_voice">[νöîçé šéåŕçĥ one two]</string>
+    <string name="abc_shareactionprovider_share_with">[Šĥåŕé ŵîţĥ one two]</string>
+    <string name="abc_shareactionprovider_share_with_application">[Šĥåŕé ŵîţĥ %s one two]</string>
+    <string name="abc_toolbar_collapse_description">[Çöļļåþšé one two]</string>
+    <string name="app_name">[ÞļåýɓåçķŠéŕVîçé one two three]</string>
+    <string name="bottomsheet_action_collapse">[Çöļļåþšé ţĥé ɓöţţöḿ šĥééţ one two three]</string>
+    <string name="bottomsheet_action_expand">[Éхþåñð ţĥé ɓöţţöḿ šĥééţ one two three]</string>
+    <string name="bottomsheet_action_expand_halfway">[Éхþåñð ĥåļƒŵåý one two three]</string>
+    <string name="bottomsheet_drag_handle_clicked">[Ðŕåĝ ĥåñðļé ðöûɓļé-ţåþþéð one two three]</string>
+    <string name="bottomsheet_drag_handle_content_description">[Ðŕåĝ ĥåñðļé one two]</string>
+    <string name="call_notification_answer_action">[Åñšŵéŕ one two]</string>
+    <string name="call_notification_answer_video_action">[νîðéö one]</string>
+    <string name="call_notification_decline_action">[Ðéçļîñé one two]</string>
+    <string name="call_notification_hang_up_action">[Ĥåñĝ Ûþ one two]</string>
+    <string name="call_notification_incoming_text">[Îñçöḿîñĝ çåļļ one two]</string>
+    <string name="call_notification_ongoing_text">[Öñĝöîñĝ çåļļ one two]</string>
+    <string name="call_notification_screening_text">[Šçŕééñîñĝ åñ îñçöḿîñĝ çåļļ one two three four]</string>
+    <string name="character_counter_content_description">[Çĥåŕåçţéŕš éñţéŕéð »%1$d« öƒ »%2$d« one two three]</string>
+    <string name="character_counter_overflowed_content_description">[Çĥåŕåçţéŕ ļîḿîţ éхçééðéð »%1$d« öƒ »%2$d« one two three four]</string>
+    <string name="clear_text_end_icon_content_description">[Çļéåŕ ţéхţ one two]</string>
+    <string name="error_a11y_label">[Éŕŕöŕ: îñVåļîð one two three]</string>
+    <string name="error_icon_content_description">[Éŕŕöŕ one]</string>
+    <string name="exposed_dropdown_menu_content_description">[Šĥöŵ ðŕöþðöŵñ ḿéñû one two three]</string>
+    <string name="icon_content_description">[Ðîåļöĝ Îçöñ one two]</string>
+    <string name="item_view_role_description">[Ţåɓ one]</string>
+    <string name="m3_loading_indicator_content_description">[Ļöåðîñĝ one two]</string>
+    <string name="material_clock_toggle_content_description">[Šéļéçţ ÅḾ öŕ ÞḾ one two three]</string>
+    <string name="material_hour_24h_suffix">[%1$s ĥöûŕš one two]</string>
+    <string name="material_hour_selection">[Šéļéçţ ĥöûŕ one two]</string>
+    <string name="material_hour_suffix">"[%1$s ö'çļöçķ one two]"</string>
+    <string name="material_minute_selection">[Šéļéçţ ḿîñûţéš one two three]</string>
+    <string name="material_minute_suffix">[%1$s ḿîñûţéš one two]</string>
+    <string name="material_slider_range_end">[Ŕåñĝé éñð one two]</string>
+    <string name="material_slider_range_start">[Ŕåñĝé šţåŕţ one two]</string>
+    <string name="material_slider_value">[νåļûé one]</string>
+    <string name="material_timepicker_am">[ÅḾ one]</string>
+    <string name="material_timepicker_clock_mode_description">[Šŵîţçĥ ţö çļöçķ ḿöðé ƒöŕ ţĥé ţîḿé îñþûţ. one two three four five]</string>
+    <string name="material_timepicker_hour">[Ĥöûŕ one]</string>
+    <string name="material_timepicker_minute">[Ḿîñûţé one two]</string>
+    <string name="material_timepicker_pm">[ÞḾ one]</string>
+    <string name="material_timepicker_select_time">[Šéļéçţ ţîḿé one two]</string>
+    <string name="material_timepicker_text_input_mode_description">[Šŵîţçĥ ţö ţéхţ îñþûţ ḿöðé ƒöŕ ţĥé ţîḿé îñþûţ. one two three four five]</string>
+    <string name="mtrl_badge_numberless_content_description">[Ñéŵ ñöţîƒîçåţîöñ one two three]</string>
+    <string name="mtrl_checkbox_state_description_checked">[Çĥéçķéð one two]</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">[Þåŕţîåļļý çĥéçķéð one two three]</string>
+    <string name="mtrl_checkbox_state_description_unchecked">[Ñöţ çĥéçķéð one two]</string>
+    <string name="mtrl_chip_close_icon_content_description">[ŔéḿöVé »%1$s« one two]</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">[Ḿöŕé ţĥåñ %1$d ñéŵ ñöţîƒîçåţîöñš one two three four]</string>
+    <string name="mtrl_picker_a11y_next_month">[Çĥåñĝé ţö ñéхţ ḿöñţĥ one two three]</string>
+    <string name="mtrl_picker_a11y_prev_month">[Çĥåñĝé ţö þŕéVîöûš ḿöñţĥ one two three]</string>
+    <string name="mtrl_picker_announce_current_range_selection">[Šţåŕţ ðåţé šéļéçţîöñ: »%1$s« – Éñð ðåţé šéļéçţîöñ: »%2$s« one two three four five six]</string>
+    <string name="mtrl_picker_announce_current_selection">[Çûŕŕéñţ šéļéçţîöñ: »%1$s« one two three]</string>
+    <string name="mtrl_picker_announce_current_selection_none">[ñöñé one]</string>
+    <string name="mtrl_picker_cancel">[Çåñçéļ one two]</string>
+    <string name="mtrl_picker_confirm">[ÖĶ one]</string>
+    <string name="mtrl_picker_date_header_selected">[»%1$s«]</string>
+    <string name="mtrl_picker_date_header_title">[Šéļéçţ Ðåţé one two]</string>
+    <string name="mtrl_picker_date_header_unselected">[Šéļéçţéð ðåţé one two]</string>
+    <string name="mtrl_picker_day_of_week_column_header">[»%1$s«]</string>
+    <string name="mtrl_picker_end_date_description">[Éñð ðåţé »%1$s« one two]</string>
+    <string name="mtrl_picker_invalid_format">[ÎñVåļîð ƒöŕḿåţ. one two three]</string>
+    <string name="mtrl_picker_invalid_format_example">[Éхåḿþļé: »%1$s« one two]</string>
+    <string name="mtrl_picker_invalid_format_use">[Ûšé: »%1$s« one]</string>
+    <string name="mtrl_picker_invalid_range">[ÎñVåļîð ŕåñĝé. one two three]</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">[ÑåVîĝåţé ţö çûŕŕéñţ ýéåŕ »%1$d« one two three]</string>
+    <string name="mtrl_picker_navigate_to_year_description">[ÑåVîĝåţé ţö ýéåŕ »%1$d« one two three]</string>
+    <string name="mtrl_picker_out_of_range">[Öûţ öƒ ŕåñĝé: »%1$s« one two three]</string>
+    <string name="mtrl_picker_range_header_only_end_selected">[Šţåŕţ ðåţé – »%1$s« one two three]</string>
+    <string name="mtrl_picker_range_header_only_start_selected">[»%1$s« – Éñð ðåţé one two]</string>
+    <string name="mtrl_picker_range_header_selected">[»%1$s« – »%2$s« one]</string>
+    <string name="mtrl_picker_range_header_title">[Šéļéçţ Ŕåñĝé one two]</string>
+    <string name="mtrl_picker_range_header_unselected">[Šţåŕţ ðåţé – Éñð ðåţé one two three]</string>
+    <string name="mtrl_picker_save">[ŠåVé one]</string>
+    <string name="mtrl_picker_start_date_description">[Šţåŕţ ðåţé »%1$s« one two]</string>
+    <string name="mtrl_picker_text_input_date_hint">[Ðåţé one]</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">[Éñð ðåţé one two]</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">[Šţåŕţ ðåţé one two]</string>
+    <string name="mtrl_picker_text_input_day_abbr">[ð one]</string>
+    <string name="mtrl_picker_text_input_month_abbr">[ḿ one]</string>
+    <string name="mtrl_picker_text_input_year_abbr">[ý one]</string>
+    <string name="mtrl_picker_today_description">[Ţöðåý »%1$s« one two]</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">[Šŵîţçĥ ţö çåļéñðåŕ îñþûţ ḿöðé one two three four]</string>
+    <string name="mtrl_picker_toggle_to_day_selection">[Ţåþ ţö šŵîţçĥ ţö Çåļéñðåŕ Vîéŵ one two three four]</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">[Šŵîţçĥ ţö ţéхţ îñþûţ ḿöðé one two three]</string>
+    <string name="mtrl_picker_toggle_to_year_selection">[Ţåþ ţö šŵîţçĥ ţö ýéåŕ Vîéŵ one two three four]</string>
+    <string name="mtrl_picker_toggled_to_day_selection">[Šŵîţçĥéð ţö Çåļéñðåŕ Vîéŵ one two three]</string>
+    <string name="mtrl_picker_toggled_to_year_selection">[Šŵîţçĥéð ţö ýéåŕ Vîéŵ one two three]</string>
+    <string name="mtrl_timepicker_cancel">[Çåñçéļ one two]</string>
+    <string name="mtrl_timepicker_confirm">[ÖĶ one]</string>
+    <string name="nav_rail_collapsed_a11y_label">[Çöļļåþšéð one two]</string>
+    <string name="nav_rail_expanded_a11y_label">[Éхþåñðéð one two]</string>
+    <string name="password_toggle_content_description">[Šĥöŵ þåššŵöŕð one two]</string>
+    <string name="search_menu_title">[Šéåŕçĥ one two]</string>
+    <string name="searchview_clear_text_content_description">[Çļéåŕ ţéхţ one two]</string>
+    <string name="searchview_navigation_content_description">[βåçķ one]</string>
+    <string name="side_sheet_accessibility_pane_title">[Šîðé Šĥééţ one two]</string>
+    <string name="snackbar_accessibility_pane_title">[Åļéŕţ one]</string>
+    <string name="status_bar_notification_info_overflow">[999+ one]</string>
+</resources>

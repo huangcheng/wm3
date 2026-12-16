@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/keyword_search_settings" android:title="@string/ID500019" />
+    <item android:id="@id/keyword_search_remove_all_history" android:title="@string/ID560004" />
+</menu>

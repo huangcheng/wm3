@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/music_player_settings" android:title="@string/ID500019" />
+    <item android:id="@id/music_player_add_playlist" android:title="@string/ID520024" />
+    <item android:id="@id/meta_search" android:title="@string/ID560008" />
+    <item android:id="@id/music_player_display_cassette_tape" android:title="@string/ID510005" android:checkable="true" />
+    <item android:id="@id/music_player_detailed_information" android:title="@string/ID500021" />
+    <item android:id="@id/music_player_display_lyrics" android:title="@string/ID500062" />
+    <item android:id="@id/music_player_delete" android:title="@string/ID500016" />
+    <item android:id="@id/music_player_help" android:title="@string/ID500060" />
+</menu>

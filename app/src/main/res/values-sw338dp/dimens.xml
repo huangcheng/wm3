@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="equalizer_band_margin">4.0dp</dimen>
+    <dimen name="equalizer_edit_mode_title_width">194.0dp</dimen>
+    <dimen name="equalizer_normal_mode_title_width">222.0dp</dimen>
+    <dimen name="equalizer_pointer_width">29.0dp</dimen>
+</resources>

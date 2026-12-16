@@ -1,0 +1,621 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ID500000">(F)‏‮OK‬‏</string>
+    <string name="ID500001">(F)‏‮Cancel‬‏</string>
+    <string name="ID500002">(F)‏‮Yes‬‏</string>
+    <string name="ID500003">(F)‏‮No‬‏</string>
+    <string name="ID500004">(F)‏‮On‬‏</string>
+    <string name="ID500005">(F)‏‮Off‬‏</string>
+    <string name="ID500006">(F)‏‮Available‬‏</string>
+    <string name="ID500007">(F)‏‮None‬‏</string>
+    <string name="ID500008">(F)‏‮Unknown‬‏</string>
+    <string name="ID500009">(F)‏‮-‬‏</string>
+    <string name="ID500010">(F)‏‮--‬‏</string>
+    <string name="ID500011">(F)‏‮----‬‏</string>
+    <string name="ID500013">(F)‏‮---:--‬‏</string>
+    <string name="ID500014">(F)‏‮/‬‏</string>
+    <string name="ID500015">(F)‏‮:‬‏</string>
+    <string name="ID500016">(F)‏‮Delete‬‏</string>
+    <string name="ID500017">(F)‏‮Done‬‏</string>
+    <string name="ID500018">(F)‏‮Close‬‏</string>
+    <string name="ID500019">(F)‏‮Settings‬‏</string>
+    <string name="ID500020">(F)‏‮Options‬‏</string>
+    <string name="ID500021">(F)‏‮Detailed‬‏ ‏‮song‬‏ ‏‮information‬‏</string>
+    <string name="ID500022">(F)‏‮Title‬‏</string>
+    <string name="ID500023">(F)‏‮Artist‬‏</string>
+    <string name="ID500024">(F)‏‮Album‬‏ ‏‮artist‬‏</string>
+    <string name="ID500025">(F)‏‮Album‬‏</string>
+    <string name="ID500026">(F)‏‮Genre‬‏</string>
+    <string name="ID500027">(F)‏‮Release‬‏ ‏‮year‬‏</string>
+    <string name="ID500028">(F)‏‮Composer‬‏</string>
+    <string name="ID500029">(F)‏‮Track‬‏</string>
+    <string name="ID500030">(F)‏‮Disc‬‏</string>
+    <string name="ID500031">(F)‏‮File‬‏ ‏‮name‬‏</string>
+    <string name="ID500032">(F)‏‮File‬‏ ‏‮location‬‏</string>
+    <string name="ID500033">(F)‏‮Length‬‏</string>
+    <string name="ID500034">(F)‏‮Lyrics‬‏ ‏‮data‬‏</string>
+    <string name="ID500035">(F)‏‮Codec‬‏</string>
+    <string name="ID500036">(F)‏‮Bit‬‏ ‏‮rate‬‏</string>
+    <string name="ID500037">(F)‏‮Sample‬‏ ‏‮rate‬‏</string>
+    <string name="ID500038">(F)‏‮Bit‬‏ ‏‮depth‬‏</string>
+    <string name="ID500039">(F)‏‮kbps‬‏</string>
+    <string name="ID500040">(F)‏‮kHz‬‏</string>
+    <string name="ID500041">(F)‏‮MHz‬‏</string>
+    <string name="ID500042">(F)‏‮bit‬‏</string>
+    <string name="ID500043">(F)‏‮VBR‬‏</string>
+    <string name="ID500044">(F)‏‮MP3‬‏</string>
+    <string name="ID500045">(F)‏‮AAC‬‏</string>
+    <string name="ID500046">(F)‏‮WMA‬‏</string>
+    <string name="ID500047">(F)‏‮LinearPCM‬‏</string>
+    <string name="ID500048">(F)‏‮PCM‬‏</string>
+    <string name="ID500049">(F)‏‮AIFF‬‏</string>
+    <string name="ID500050">(F)‏‮FLAC‬‏</string>
+    <string name="ID500051">(F)‏‮ALAC‬‏</string>
+    <string name="ID500052">(F)‏‮Apple‬‏ ‏‮Lossless‬‏</string>
+    <string name="ID500053">(F)‏‮DSD‬‏</string>
+    <string name="ID500054">(F)‏‮APE‬‏</string>
+    <string name="ID500055">(F)‏‮MQA‬‏</string>
+    <string name="ID500056">(F)‏‮Hi-Res‬‏</string>
+    <string name="ID500057">(F)‏‮Storage‬‏ ‏‮location‬‏</string>
+    <string name="ID500058">(F)‏‮Internal‬‏ ‏‮storage‬‏</string>
+    <string name="ID500059">(F)‏‮SD‬‏ ‏‮card‬‏</string>
+    <string name="ID500060">(F)‏‮Operation‬‏ ‏‮guide‬‏</string>
+    <string name="ID500061">(F)‏‮%1$s‬‏ ‏‮kHz‬‏ ‏‮/‬‏ ‏‮%2$s‬‏ ‏‮bit‬‏</string>
+    <string name="ID500062">(F)‏‮Display‬‏ ‏‮lyrics‬‏</string>
+    <string name="ID500064">(F)‏‮Reset‬‏ ‏‮settings‬‏</string>
+    <string name="ID500065">(F)‏‮About‬‏ ‏‮Music‬‏ ‏‮player‬‏</string>
+    <string name="ID500066">"(F)‏‮Version‬‏ ‏‮%1$s‬‏
+‏‮©%2$s‬‏
+‏‮Sony‬‏ ‏‮Corporation‬‏"</string>
+    <string name="ID500067">(F)‏‮Other‬‏</string>
+    <string name="ID500068">(F)‏‮Auto‬‏</string>
+    <string name="ID500069">(F)‏‮Music‬‏ ‏‮player‬‏</string>
+    <string name="ID500072">(F)‏‮Adjust‬‏</string>
+    <string name="ID500073">(F)‏‮Save‬‏ ‏‮current‬‏ ‏‮settings‬‏</string>
+    <string name="ID500074">(F)‏‮Choose‬‏ ‏‮where‬‏ ‏‮to‬‏ ‏‮save‬‏</string>
+    <string name="ID500077">(F)‏‮High-Resolution‬‏ ‏‮quality‬‏</string>
+    <string name="ID500082">(F)‏‮TRACK‬‏ ‏‮%02d‬‏</string>
+    <string name="ID500098">(F)‏‮%s‬‏</string>
+    <string name="ID500100">(F)‏‮Clear‬‏ ‏‮input‬‏</string>
+    <string name="ID500104">(F)‏‮999+‬‏</string>
+    <string name="ID500105">"(F)‏‮Don't‬‏ ‏‮show‬‏ ‏‮again‬‏"</string>
+    <string name="ID500106">(F)‏‮Songs‬‏ ‏‮on‬‏ ‏‮this‬‏ ‏‮album‬‏</string>
+    <string name="ID500107">(F)‏‮Albums‬‏ ‏‮by‬‏ ‏‮this‬‏ ‏‮artist‬‏</string>
+    <string name="ID500108">(F)‏‮ON‬‏</string>
+    <string name="ID500109">(F)‏‮OFF‬‏</string>
+    <string name="ID500110">(F)‏‮Songs‬‏</string>
+    <string name="ID500111">(F)‏‮Albums‬‏</string>
+    <string name="ID500112">(F)‏‮Artists‬‏</string>
+    <string name="ID500116">(F)‏‮-----:--‬‏</string>
+    <string name="ID500117">(F)‏‮Hi-Res‬‏</string>
+    <string name="ID500118">(F)‏‮CD‬‏ ‏‮quality‬‏</string>
+    <string name="ID500119">(F)‏‮Compressed‬‏</string>
+    <string name="ID500120">(F)‏‮Loading…‬‏</string>
+    <string name="ID500121">(F)‏‮31‬‏</string>
+    <string name="ID500122">(F)‏‮62‬‏</string>
+    <string name="ID500123">(F)‏‮125‬‏</string>
+    <string name="ID500124">(F)‏‮250‬‏</string>
+    <string name="ID500125">(F)‏‮500‬‏</string>
+    <string name="ID500126">(F)‏‮1K‬‏</string>
+    <string name="ID500127">(F)‏‮2K‬‏</string>
+    <string name="ID500128">(F)‏‮4K‬‏</string>
+    <string name="ID500129">(F)‏‮8K‬‏</string>
+    <string name="ID500130">(F)‏‮16K‬‏</string>
+    <string name="ID500131">(F)‏‮On‬‏</string>
+    <string name="ID500132">(F)‏‮Off‬‏</string>
+    <string name="ID500133">(F)‏‮Hz‬‏</string>
+    <string name="ID500134">(F)‏‮dB‬‏</string>
+    <string name="ID500135">(F)‏‮Increase‬‏</string>
+    <string name="ID500136">(F)‏‮Decrease‬‏</string>
+    <string name="ID500137">(F)‏‮Select‬‏ ‏‮storage‬‏</string>
+    <string name="ID500138">(F)‏‮Folders‬‏ ‏‮to‬‏ ‏‮be‬‏ ‏‮imported‬‏</string>
+    <string name="ID500139">(F)‏‮Folder‬‏ ‏‮location‬‏</string>
+    <string name="ID500140">(F)‏‮Detailed‬‏ ‏‮folder‬‏ ‏‮information‬‏</string>
+    <string name="ID500500">"(F)‏‮Delete?‬‏
+
+‏‮%s‬‏"</string>
+    <string name="ID500501">"(F)‏‮Deleted.‬‏
+
+‏‮%s‬‏"</string>
+    <string name="ID500502">(F)‏‮Cannot‬‏ ‏‮delete.‬‏</string>
+    <string name="ID500503">"(F)‏‮Are‬‏ ‏‮you‬‏ ‏‮sure‬‏ ‏‮you‬‏ ‏‮want‬‏ ‏‮to‬‏ ‏‮delete‬‏ ‏‮the‬‏ ‏‮item‬‏ ‏‮below?‬‏
+‏‮Note:‬‏
+‏‮Do‬‏ ‏‮not‬‏ ‏‮remove‬‏ ‏‮the‬‏ ‏‮SD‬‏ ‏‮card‬‏ ‏‮during‬‏ ‏‮deletion.‬‏
+
+‏‮%s‬‏"</string>
+    <string name="ID500504">(F)‏‮No‬‏ ‏‮SD‬‏ ‏‮card.‬‏ ‏‮Insert‬‏ ‏‮an‬‏ ‏‮SD‬‏ ‏‮card.‬‏</string>
+    <string name="ID500505">"(F)‏‮Please‬‏ ‏‮wait.‬‏
+
+‏‮Note:‬‏
+‏‮Do‬‏ ‏‮not‬‏ ‏‮power‬‏ ‏‮off‬‏ ‏‮during‬‏ ‏‮the‬‏ ‏‮process.‬‏"</string>
+    <string name="ID500506">(F)‏‮Lyrics‬‏ ‏‮data‬‏ ‏‮not‬‏ ‏‮available.‬‏</string>
+    <string name="ID500507">(F)‏‮Lyrics‬‏ ‏‮data‬‏ ‏‮unreadable.‬‏</string>
+    <string name="ID500508">(F)‏‮Not‬‏ ‏‮editable‬‏</string>
+    <string name="ID500511">"(F)‏‮Added.‬‏
+
+‏‮%s‬‏"</string>
+    <string name="ID500515">"(F)‏‮Saved.‬‏
+
+‏‮%s‬‏"</string>
+    <string name="ID500516">"(F)‏‮Your‬‏ ‏‮changes‬‏ ‏‮will‬‏ ‏‮not‬‏ ‏‮be‬‏ ‏‮saved.‬‏
+‏‮Do‬‏ ‏‮you‬‏ ‏‮want‬‏ ‏‮to‬‏ ‏‮continue?‬‏"</string>
+    <string name="ID500517">"(F)‏‮This‬‏ ‏‮will‬‏ ‏‮restore‬‏ ‏‮the‬‏ ‏‮settings‬‏ ‏‮in‬‏ ‏‮Music‬‏ ‏‮player‬‏ ‏‮to‬‏ ‏‮their‬‏ ‏‮initial‬‏ ‏‮state.‬‏ ‏‮Library‬‏ ‏‮and‬‏ ‏‮Sound‬‏ ‏‮adjustment‬‏ ‏‮will‬‏ ‏‮not‬‏ ‏‮be‬‏ ‏‮changed.‬‏
+‏‮Proceed?‬‏"</string>
+    <string name="ID500518">(F)‏‮The‬‏ ‏‮settings‬‏ ‏‮in‬‏ ‏‮Music‬‏ ‏‮player‬‏ ‏‮have‬‏ ‏‮been‬‏ ‏‮reset.‬‏</string>
+    <string name="ID500524">"(F)‏‮Replace?‬‏
+
+‏‮%s‬‏"</string>
+    <string name="ID500525">"(F)‏‮%s‬‏
+
+‏‮Overwrite‬‏ ‏‮the‬‏ ‏‮saved‬‏ ‏‮settings‬‏ ‏‮with‬‏ ‏‮the‬‏ ‏‮current‬‏ ‏‮settings.‬‏
+‏‮Do‬‏ ‏‮you‬‏ ‏‮want‬‏ ‏‮to‬‏ ‏‮continue?‬‏"</string>
+    <string name="ID500527">"(F)‏‮This‬‏ ‏‮will‬‏ ‏‮restore‬‏ ‏‮Sound‬‏ ‏‮adjustment‬‏ ‏‮to‬‏ ‏‮its‬‏ ‏‮initial‬‏ ‏‮state.‬‏ ‏‮Saved‬‏ ‏‮sound‬‏ ‏‮settings‬‏ ‏‮will‬‏ ‏‮not‬‏ ‏‮be‬‏ ‏‮changed.‬‏
+‏‮Proceed?‬‏"</string>
+    <string name="ID500528">(F)‏‮Sound‬‏ ‏‮adjustment‬‏ ‏‮has‬‏ ‏‮been‬‏ ‏‮reset.‬‏</string>
+    <string name="ID500540">(F)‏‮No‬‏ ‏‮matching‬‏ ‏‮items‬‏ ‏‮found.‬‏</string>
+    <string name="ID500541">(F)‏‮Add‬‏ ‏‮your‬‏ ‏‮favorite‬‏ ‏‮albums‬‏ ‏‮from‬‏ ‏‮the‬‏ ‏‮context‬‏ ‏‮menu.‬‏</string>
+    <string name="ID500542">(F)‏‮Add‬‏ ‏‮your‬‏ ‏‮favorite‬‏ ‏‮playlists‬‏ ‏‮from‬‏ ‏‮the‬‏ ‏‮context‬‏ ‏‮menu.‬‏</string>
+    <string name="ID500543">(F)‏‮Double-tap‬‏ ‏‮to‬‏ ‏‮move‬‏ ‏‮to‬‏ ‏‮Music‬‏ ‏‮player.‬‏</string>
+    <string name="ID500544">"(F)‏‮Loading‬‏ ‏‮completed.‬‏
+
+‏‮%s‬‏"</string>
+    <string name="ID500547">"(F)‏‮This‬‏ ‏‮will‬‏ ‏‮restore‬‏ ‏‮Sound‬‏ ‏‮adjustment‬‏ ‏‮to‬‏ ‏‮its‬‏ ‏‮initial‬‏ ‏‮state.‬‏
+‏‮Proceed?‬‏"</string>
+    <string name="ID510000">(F)‏‮Play‬‏</string>
+    <string name="ID510001">(F)‏‮Pause‬‏</string>
+    <string name="ID510002">(F)‏‮Playback‬‏ ‏‮screen‬‏</string>
+    <string name="ID510005">(F)‏‮Display‬‏ ‏‮tape‬‏ ‏‮playback‬‏ ‏‮screen‬‏</string>
+    <string name="ID510006">(F)‏‮Previous‬‏</string>
+    <string name="ID510007">(F)‏‮Next‬‏</string>
+    <string name="ID510008">(F)‏‮Playback‬‏</string>
+    <string name="ID510009">(F)‏‮Shuffle‬‏</string>
+    <string name="ID510010">(F)‏‮Repeat‬‏</string>
+    <string name="ID510011">(F)‏‮Repeat‬‏ ‏‮off‬‏</string>
+    <string name="ID510012">(F)‏‮Repeat‬‏ ‏‮1‬‏ ‏‮song‬‏</string>
+    <string name="ID510013">(F)‏‮Repeat‬‏ ‏‮all‬‏</string>
+    <string name="ID510014">(F)‏‮Playback‬‏ ‏‮range‬‏</string>
+    <string name="ID510015">(F)‏‮All‬‏ ‏‮range‬‏</string>
+    <string name="ID510016">(F)‏‮Selected‬‏ ‏‮range‬‏</string>
+    <string name="ID510017">(F)‏‮Play‬‏ ‏‮on‬‏ ‏‮cassette‬‏ ‏‮tape‬‏ ‏‮screen‬‏</string>
+    <string name="ID510019">(F)‏‮USB‬‏ ‏‮output‬‏ ‏‮for‬‏ ‏‮DSD‬‏</string>
+    <string name="ID510020">(F)‏‮DoP‬‏</string>
+    <string name="ID510021">(F)‏‮Filtering‬‏ ‏‮during‬‏ ‏‮DSD‬‏ ‏‮playback‬‏</string>
+    <string name="ID510022">(F)‏‮Slow‬‏ ‏‮roll-off‬‏</string>
+    <string name="ID510023">(F)‏‮Sharp‬‏ ‏‮roll-off‬‏</string>
+    <string name="ID510024">(F)‏‮Gain‬‏ ‏‮during‬‏ ‏‮DSD‬‏ ‏‮playback‬‏</string>
+    <string name="ID510025">(F)‏‮0‬‏ ‏‮dB‬‏</string>
+    <string name="ID510026">(F)‏‮-3‬‏ ‏‮dB‬‏</string>
+    <string name="ID510029">(F)‏‮USB‬‏ ‏‮audio‬‏ ‏‮output‬‏</string>
+    <string name="ID510030">(F)‏‮Bluetooth‬‏ ‏‮audio‬‏ ‏‮output‬‏</string>
+    <string name="ID510031">"(F)‏‮On‬‏
+‏‮Shuffle‬‏"</string>
+    <string name="ID510032">"(F)‏‮Off‬‏
+‏‮Shuffle‬‏"</string>
+    <string name="ID510033">"(F)‏‮Operation‬‏ ‏‮guide‬‏
+‏‮Playback‬‏ ‏‮screen‬‏"</string>
+    <string name="ID510039">(F)‏‮Stereo‬‏ ‏‮mini:‬‏</string>
+    <string name="ID510040">(F)‏‮Balanced‬‏ ‏‮standard:‬‏</string>
+    <string name="ID510043">(F)‏‮Play‬‏ ‏‮this‬‏ ‏‮list‬‏ ‏‮in‬‏ ‏‮shuffle‬‏ ‏‮mode‬‏</string>
+    <string name="ID510044">(F)‏‮Play‬‏ ‏‮next‬‏</string>
+    <string name="ID510045">(F)‏‮Audio‬‏ ‏‮played‬‏</string>
+    <string name="ID510047">(F)‏‮USB‬‏ ‏‮DAC‬‏</string>
+    <string name="ID510050">(F)‏‮INPUT‬‏</string>
+    <string name="ID510051">(F)‏‮No‬‏ ‏‮signal‬‏</string>
+    <string name="ID510052">(F)‏‮No‬‏ ‏‮input‬‏</string>
+    <string name="ID510500">(F)‏‮Double-tap‬‏ ‏‮the‬‏ ‏‮mini‬‏ ‏‮player‬‏ ‏‮to‬‏ ‏‮move‬‏ ‏‮to‬‏ ‏‮the‬‏ ‏‮playback‬‏ ‏‮screen.‬‏</string>
+    <string name="ID510502">(F)‏‮Swipe‬‏ ‏‮to‬‏ ‏‮move‬‏ ‏‮between‬‏ ‏‮screens.‬‏</string>
+    <string name="ID510503">(F)‏‮Continue‬‏ ‏‮with‬‏ ‏‮the‬‏ ‏‮next‬‏ ‏‮list‬‏ ‏‮after‬‏ ‏‮finishing‬‏ ‏‮the‬‏ ‏‮list‬‏ ‏‮that‬‏ ‏‮includes‬‏ ‏‮the‬‏ ‏‮selected‬‏ ‏‮song.‬‏</string>
+    <string name="ID510504">(F)‏‮Only‬‏ ‏‮the‬‏ ‏‮list‬‏ ‏‮that‬‏ ‏‮includes‬‏ ‏‮the‬‏ ‏‮selected‬‏ ‏‮song‬‏ ‏‮is‬‏ ‏‮played.‬‏</string>
+    <string name="ID510505">(F)‏‮Display‬‏ ‏‮the‬‏ ‏‮cassette‬‏ ‏‮tape‬‏ ‏‮after‬‏ ‏‮a‬‏ ‏‮certain‬‏ ‏‮period‬‏ ‏‮of‬‏ ‏‮time‬‏ ‏‮when‬‏ ‏‮displaying‬‏ ‏‮the‬‏ ‏‮playback‬‏ ‏‮screen.‬‏</string>
+    <string name="ID510507">(F)‏‮Automatically‬‏ ‏‮selects‬‏ ‏‮DSD-RAW‬‏ ‏‮or‬‏ ‏‮PCM‬‏ ‏‮based‬‏ ‏‮on‬‏ ‏‮output‬‏ ‏‮device.‬‏</string>
+    <string name="ID510508">(F)‏‮Cannot‬‏ ‏‮output‬‏ ‏‮a‬‏ ‏‮DSD-format‬‏ ‏‮song‬‏ ‏‮with‬‏ ‏‮a‬‏ ‏‮11.2‬‏ ‏‮MHz‬‏ ‏‮sample‬‏ ‏‮rate.‬‏</string>
+    <string name="ID510511">(F)‏‮Good‬‏ ‏‮for‬‏ ‏‮highly‬‏ ‏‮expressive‬‏ ‏‮music,‬‏ ‏‮such‬‏ ‏‮as‬‏ ‏‮breathy‬‏ ‏‮vocals‬‏ ‏‮or‬‏ ‏‮strings,‬‏ ‏‮to‬‏ ‏‮get‬‏ ‏‮the‬‏ ‏‮uniquely‬‏ ‏‮warm‬‏ ‏‮DSD‬‏ ‏‮sound.‬‏</string>
+    <string name="ID510512">(F)‏‮Good‬‏ ‏‮for‬‏ ‏‮more‬‏ ‏‮energetic‬‏ ‏‮music,‬‏ ‏‮regardless‬‏ ‏‮of‬‏ ‏‮genre,‬‏ ‏‮to‬‏ ‏‮hear‬‏ ‏‮full‬‏ ‏‮sound‬‏ ‏‮with‬‏ ‏‮sharp‬‏ ‏‮attack.‬‏</string>
+    <string name="ID510513">(F)‏‮Set‬‏ ‏‮to‬‏ ‏‮the‬‏ ‏‮same‬‏ ‏‮level‬‏ ‏‮as‬‏ ‏‮PCM.‬‏ ‏‮This‬‏ ‏‮may‬‏ ‏‮cause‬‏ ‏‮distortion‬‏ ‏‮on‬‏ ‏‮some‬‏ ‏‮songs.‬‏</string>
+    <string name="ID510514">(F)‏‮Recommended‬‏ ‏‮gain‬‏ ‏‮setting‬‏</string>
+    <string name="ID510515">(F)‏‮Cannot‬‏ ‏‮play.‬‏</string>
+    <string name="ID510516">(F)‏‮Cannot‬‏ ‏‮play;‬‏ ‏‮file‬‏ ‏‮format‬‏ ‏‮is‬‏ ‏‮not‬‏ ‏‮supported.‬‏</string>
+    <string name="ID510517">(F)‏‮Cannot‬‏ ‏‮play;‬‏ ‏‮the‬‏ ‏‮file‬‏ ‏‮does‬‏ ‏‮not‬‏ ‏‮exist.‬‏</string>
+    <string name="ID510518">(F)‏‮The‬‏ ‏‮cassette‬‏ ‏‮tape‬‏ ‏‮is‬‏ ‏‮displayed.‬‏ ‏‮Double-tap‬‏ ‏‮to‬‏ ‏‮go‬‏ ‏‮back‬‏ ‏‮to‬‏ ‏‮the‬‏ ‏‮playback‬‏ ‏‮screen.‬‏</string>
+    <string name="ID510519">(F)‏‮Swipe‬‏ ‏‮left‬‏ ‏‮or‬‏ ‏‮right‬‏ ‏‮to‬‏ ‏‮move‬‏ ‏‮between‬‏ ‏‮screens.‬‏</string>
+    <string name="ID510520">(F)‏‮Are‬‏ ‏‮you‬‏ ‏‮sure‬‏ ‏‮you‬‏ ‏‮want‬‏ ‏‮to‬‏ ‏‮delete‬‏ ‏‮the‬‏ ‏‮song‬‏ ‏‮currently‬‏ ‏‮playing?‬‏</string>
+    <string name="ID510522">"(F)‏‮Swipe‬‏ ‏‮up‬‏ ‏‮to‬‏ ‏‮move‬‏ ‏‮to‬‏ ‏‮the‬‏ ‏‮Sound‬‏ ‏‮adjustment‬‏ ‏‮screen.‬‏
+‏‮Swipe‬‏ ‏‮down‬‏ ‏‮to‬‏ ‏‮move‬‏ ‏‮to‬‏ ‏‮the‬‏ ‏‮Library‬‏ ‏‮top‬‏ ‏‮screen.‬‏
+‏‮Swipe‬‏ ‏‮left‬‏ ‏‮to‬‏ ‏‮move‬‏ ‏‮to‬‏ ‏‮the‬‏ ‏‮Favorites‬‏ ‏‮screen.‬‏
+‏‮Swipe‬‏ ‏‮right‬‏ ‏‮to‬‏ ‏‮move‬‏ ‏‮to‬‏ ‏‮the‬‏ ‏‮Play‬‏ ‏‮queue‬‏ ‏‮screen.‬‏"</string>
+    <string name="ID510523">"(F)‏‮This‬‏ ‏‮will‬‏ ‏‮be‬‏ ‏‮played‬‏ ‏‮after‬‏ ‏‮the‬‏ ‏‮song‬‏ ‏‮currently‬‏ ‏‮playing.‬‏
+
+‏‮%s‬‏"</string>
+    <string name="ID510524">(F)‏‮Cannot‬‏ ‏‮perform‬‏ ‏‮this‬‏ ‏‮operation‬‏ ‏‮during‬‏ ‏‮CUE‬‏ ‏‮sheet‬‏ ‏‮playback.‬‏</string>
+    <string name="ID510527">"(F)‏‮Connection‬‏ ‏‮with‬‏ ‏‮playback‬‏ ‏‮device‬‏ ‏‮could‬‏ ‏‮not‬‏ ‏‮be‬‏ ‏‮confirmed.‬‏
+‏‮Select‬‏ ‏‮USB‬‏ ‏‮DAC‬‏ ‏‮in‬‏ ‏‮the‬‏ ‏‮USB‬‏ ‏‮settings‬‏ ‏‮displayed‬‏ ‏‮while‬‏ ‏‮trying‬‏ ‏‮to‬‏ ‏‮connect.‬‏"</string>
+    <string name="ID510528">"(F)‏‮Cannot‬‏ ‏‮output‬‏ ‏‮the‬‏ ‏‮USB‬‏ ‏‮DAC‬‏ ‏‮audio‬‏ ‏‮to‬‏ ‏‮headphones‬‏ ‏‮jack.‬‏
+‏‮Check‬‏ ‏‮the‬‏ ‏‮output‬‏ ‏‮destination.‬‏"</string>
+    <string name="ID510529">(F)‏‮Do‬‏ ‏‮you‬‏ ‏‮want‬‏ ‏‮to‬‏ ‏‮turn‬‏ ‏‮on‬‏ ‏‮the‬‏ ‏‮USB‬‏ ‏‮DAC‬‏ ‏‮function?‬‏</string>
+    <string name="ID510530">(F)‏‮Do‬‏ ‏‮you‬‏ ‏‮want‬‏ ‏‮to‬‏ ‏‮turn‬‏ ‏‮off‬‏ ‏‮the‬‏ ‏‮USB‬‏ ‏‮DAC‬‏ ‏‮function?‬‏</string>
+    <string name="ID510531">(F)‏‮Swipe‬‏ ‏‮left‬‏ ‏‮or‬‏ ‏‮right‬‏ ‏‮on‬‏ ‏‮playback-button‬‏ ‏‮area‬‏ ‏‮to‬‏ ‏‮go‬‏ ‏‮to‬‏ ‏‮previous‬‏ ‏‮or‬‏ ‏‮next‬‏ ‏‮song.‬‏</string>
+    <string name="ID510532">"(F)‏‮Swipe‬‏ ‏‮up‬‏ ‏‮on‬‏ ‏‮the‬‏ ‏‮screen‬‏ ‏‮to‬‏ ‏‮move‬‏ ‏‮to‬‏ ‏‮the‬‏ ‏‮Sound‬‏ ‏‮adjustment‬‏ ‏‮screen.‬‏
+‏‮Swipe‬‏ ‏‮down‬‏ ‏‮on‬‏ ‏‮the‬‏ ‏‮screen‬‏ ‏‮to‬‏ ‏‮move‬‏ ‏‮to‬‏ ‏‮the‬‏ ‏‮Library‬‏ ‏‮top‬‏ ‏‮screen.‬‏
+‏‮Swipe‬‏ ‏‮left‬‏ ‏‮outside‬‏ ‏‮of‬‏ ‏‮the‬‏ ‏‮playback-button‬‏ ‏‮area‬‏ ‏‮to‬‏ ‏‮move‬‏ ‏‮to‬‏ ‏‮the‬‏ ‏‮Favorites‬‏ ‏‮screen.‬‏
+‏‮Swipe‬‏ ‏‮right‬‏ ‏‮outside‬‏ ‏‮of‬‏ ‏‮the‬‏ ‏‮playback-button‬‏ ‏‮area‬‏ ‏‮to‬‏ ‏‮move‬‏ ‏‮to‬‏ ‏‮the‬‏ ‏‮Play‬‏ ‏‮queue‬‏ ‏‮screen.‬‏
+‏‮Swipe‬‏ ‏‮left‬‏ ‏‮on‬‏ ‏‮the‬‏ ‏‮playback-button‬‏ ‏‮area‬‏ ‏‮to‬‏ ‏‮play‬‏ ‏‮the‬‏ ‏‮next‬‏ ‏‮song.‬‏
+‏‮Swipe‬‏ ‏‮right‬‏ ‏‮on‬‏ ‏‮the‬‏ ‏‮playback-button‬‏ ‏‮area‬‏ ‏‮to‬‏ ‏‮play‬‏ ‏‮the‬‏ ‏‮previous‬‏ ‏‮song.‬‏"</string>
+    <string name="ID520000">(F)‏‮Library‬‏ ‏‮top‬‏</string>
+    <string name="ID520001">(F)‏‮All‬‏</string>
+    <string name="ID520002">(F)‏‮All‬‏</string>
+    <string name="ID520003">(F)‏‮etc.‬‏</string>
+    <string name="ID520004">(F)‏‮All‬‏ ‏‮songs‬‏</string>
+    <string name="ID520005">(F)‏‮Newest‬‏ ‏‮to‬‏ ‏‮oldest‬‏</string>
+    <string name="ID520006">(F)‏‮Folder‬‏</string>
+    <string name="ID520007">(F)‏‮CUE‬‏ ‏‮sheets‬‏</string>
+    <string name="ID520008">(F)‏‮Library‬‏</string>
+    <string name="ID520009">(F)‏‮Playlists‬‏</string>
+    <string name="ID520010">(F)‏‮Play‬‏ ‏‮queue‬‏</string>
+    <string name="ID520022">(F)‏‮★‬‏ ‏‮Favorites‬‏</string>
+    <string name="ID520024">(F)‏‮Add‬‏ ‏‮to‬‏ ‏‮playlist‬‏</string>
+    <string name="ID520028">(F)‏‮Add‬‏ ‏‮to‬‏ ‏‮another‬‏ ‏‮playlist‬‏</string>
+    <string name="ID520030">(F)‏‮Remove‬‏ ‏‮from‬‏ ‏‮this‬‏ ‏‮list‬‏</string>
+    <string name="ID520031">(F)‏‮Remove‬‏ ‏‮all‬‏</string>
+    <string name="ID520033">(F)‏‮Edit‬‏ ‏‮song‬‏ ‏‮order‬‏</string>
+    <string name="ID520034">(F)‏‮Select‬‏ ‏‮items‬‏ ‏‮to‬‏ ‏‮display‬‏</string>
+    <string name="ID520035">(F)‏‮Reset‬‏ ‏‮display‬‏ ‏‮item‬‏ ‏‮settings‬‏</string>
+    <string name="ID520036">(F)‏‮Update‬‏ ‏‮database‬‏</string>
+    <string name="ID520037">(F)‏‮Rebuild‬‏ ‏‮database‬‏</string>
+    <string name="ID520038">(F)‏‮Database‬‏</string>
+    <string name="ID520039">(F)‏‮Creating‬‏ ‏‮database‬‏</string>
+    <string name="ID520040">(F)‏‮Context‬‏ ‏‮menu‬‏</string>
+    <string name="ID520041">(F)‏‮Artist‬‏ ‏‮list‬‏ ‏‮display‬‏</string>
+    <string name="ID520043">(F)‏‮Option‬‏ ‏‮menu‬‏</string>
+    <string name="ID520044">(F)‏‮Select‬‏ ‏‮list‬‏ ‏‮to‬‏ ‏‮add‬‏ ‏‮to‬‏</string>
+    <string name="ID520045">"(F)‏‮Added‬‏
+‏‮Favorites‬‏"</string>
+    <string name="ID520046">"(F)‏‮Not‬‏ ‏‮added‬‏
+‏‮Favorites‬‏"</string>
+    <string name="ID520047">"(F)‏‮Operation‬‏ ‏‮guide‬‏
+‏‮Library‬‏ ‏‮top‬‏"</string>
+    <string name="ID520048">(F)‏‮Favorites‬‏</string>
+    <string name="ID520050">(F)‏‮New‬‏ ‏‮playlist‬‏</string>
+    <string name="ID520051">(F)‏‮Create‬‏ ‏‮new‬‏ ‏‮playlist‬‏</string>
+    <string name="ID520052">(F)‏‮Delete‬‏ ‏‮all‬‏ ‏‮playlists‬‏</string>
+    <string name="ID520053">(F)‏‮Playlist‬‏ ‏‮name‬‏</string>
+    <string name="ID520054">(F)‏‮Rename‬‏ ‏‮playlist‬‏</string>
+    <string name="ID520055">(F)‏‮Song‬‏</string>
+    <string name="ID520056">(F)‏‮Edit‬‏ ‏‮album‬‏ ‏‮order‬‏</string>
+    <string name="ID520057">(F)‏‮Edit‬‏ ‏‮playlist‬‏ ‏‮order‬‏</string>
+    <string name="ID520058">(F)‏‮Edit‬‏ ‏‮Favorites‬‏ ‏‮order‬‏</string>
+    <string name="ID520059">(F)‏‮Add‬‏ ‏‮to‬‏ ‏‮Favorites‬‏</string>
+    <string name="ID520060">(F)‏‮Add‬‏ ‏‮to‬‏ ‏‮the‬‏ ‏‮end‬‏ ‏‮of‬‏ ‏‮Play‬‏ ‏‮queue‬‏</string>
+    <string name="ID520061">(F)‏‮Empty‬‏ ‏‮Play‬‏ ‏‮queue‬‏ ‏‮and‬‏ ‏‮add‬‏</string>
+    <string name="ID520062">(F)‏‮Edited‬‏ ‏‮Play‬‏ ‏‮queue‬‏</string>
+    <string name="ID520063">"(F)‏‮Songs‬‏ ‏‮in‬‏ ‏‮Favorites‬‏
+‏‮%s‬‏"</string>
+    <string name="ID520064">"(F)‏‮Albums‬‏ ‏‮in‬‏ ‏‮Favorites‬‏
+‏‮%s‬‏"</string>
+    <string name="ID520065">"(F)‏‮Playlists‬‏ ‏‮in‬‏ ‏‮Favorites‬‏
+‏‮%s‬‏"</string>
+    <string name="ID520066">(F)‏‮Add‬‏ ‏‮folder‬‏</string>
+    <string name="ID520067">(F)‏‮Add‬‏ ‏‮this‬‏ ‏‮folder‬‏</string>
+    <string name="ID520068">(F)‏‮Remove‬‏ ‏‮this‬‏ ‏‮folder‬‏</string>
+    <string name="ID520500">(F)‏‮No‬‏ ‏‮songs‬‏ ‏‮available.‬‏</string>
+    <string name="ID520501">(F)‏‮No‬‏ ‏‮songs‬‏ ‏‮available.‬‏ ‏‮Transfer‬‏ ‏‮songs‬‏ ‏‮from‬‏ ‏‮the‬‏ ‏‮connected‬‏ ‏‮device‬‏ ‏‮or‬‏ ‏‮download‬‏ ‏‮songs.‬‏</string>
+    <string name="ID520504">(F)‏‮No‬‏ ‏‮CUE‬‏ ‏‮sheets‬‏ ‏‮available.‬‏</string>
+    <string name="ID520505">(F)‏‮The‬‏ ‏‮Play‬‏ ‏‮queue‬‏ ‏‮is‬‏ ‏‮empty.‬‏</string>
+    <string name="ID520506">"(F)‏‮To‬‏ ‏‮enable‬‏ ‏‮this‬‏ ‏‮setting,‬‏ ‏‮do‬‏ ‏‮you‬‏ ‏‮want‬‏ ‏‮to‬‏ ‏‮update‬‏ ‏‮the‬‏ ‏‮database?‬‏
+
+‏‮Tip:‬‏ ‏‮You‬‏ ‏‮can‬‏ ‏‮update‬‏ ‏‮from‬‏ ‏‮the‬‏ ‏‮Update‬‏ ‏‮database‬‏ ‏‮button‬‏ ‏‮on‬‏ ‏‮the‬‏ ‏‮Library‬‏ ‏‮top‬‏ ‏‮screen‬‏ ‏‮at‬‏ ‏‮any‬‏ ‏‮time.‬‏"</string>
+    <string name="ID520507">(F)‏‮Database‬‏ ‏‮error‬‏ ‏‮encountered.‬‏ ‏‮Please‬‏ ‏‮rebuild‬‏ ‏‮database‬‏ ‏‮from‬‏ ‏‮Settings‬‏ ‏‮on‬‏ ‏‮the‬‏ ‏‮Option‬‏ ‏‮menu.‬‏</string>
+    <string name="ID520508">(F)‏‮Cannot‬‏ ‏‮hide‬‏ ‏‮all‬‏ ‏‮items.‬‏ ‏‮Select‬‏ ‏‮one‬‏ ‏‮or‬‏ ‏‮more‬‏ ‏‮items.‬‏</string>
+    <string name="ID520509">(F)‏‮Do‬‏ ‏‮you‬‏ ‏‮want‬‏ ‏‮to‬‏ ‏‮restore‬‏ ‏‮the‬‏ ‏‮display‬‏ ‏‮item‬‏ ‏‮settings‬‏ ‏‮to‬‏ ‏‮their‬‏ ‏‮initial‬‏ ‏‮state?‬‏</string>
+    <string name="ID520510">"(F)‏‮To‬‏ ‏‮change‬‏ ‏‮the‬‏ ‏‮order‬‏ ‏‮of‬‏ ‏‮items,‬‏ ‏‮tap‬‏ ‏‮and‬‏ ‏‮hold‬‏ ‏‮an‬‏ ‏‮item.‬‏
+‏‮Tap‬‏ ‏‮USB‬‏ ‏‮DAC‬‏ ‏‮to‬‏ ‏‮use‬‏ ‏‮the‬‏ ‏‮USB‬‏ ‏‮DAC‬‏ ‏‮feature.‬‏"</string>
+    <string name="ID520511">(F)‏‮Tap‬‏ ‏‮the‬‏ ‏‮Update‬‏ ‏‮database‬‏ ‏‮button‬‏ ‏‮to‬‏ ‏‮update‬‏ ‏‮the‬‏ ‏‮database.‬‏</string>
+    <string name="ID520512">(F)‏‮Are‬‏ ‏‮you‬‏ ‏‮sure‬‏ ‏‮you‬‏ ‏‮want‬‏ ‏‮to‬‏ ‏‮update‬‏ ‏‮the‬‏ ‏‮database?‬‏</string>
+    <string name="ID520513">(F)‏‮Database‬‏ ‏‮updated.‬‏</string>
+    <string name="ID520514">(F)‏‮Database‬‏ ‏‮rebuilt.‬‏</string>
+    <string name="ID520515">(F)‏‮Database‬‏ ‏‮error‬‏ ‏‮encountered.‬‏</string>
+    <string name="ID520516">"(F)‏‮Rebuild‬‏ ‏‮the‬‏ ‏‮database‬‏ ‏‮of‬‏ ‏‮songs.‬‏ ‏‮This‬‏ ‏‮may‬‏ ‏‮take‬‏ ‏‮a‬‏ ‏‮long‬‏ ‏‮time.‬‏
+‏‮Proceed?‬‏"</string>
+    <string name="ID520517">(F)‏‮Add‬‏ ‏‮songs‬‏ ‏‮with‬‏ ‏‮the‬‏ ‏‮Favorites‬‏ ‏‮button‬‏ ‏‮on‬‏ ‏‮the‬‏ ‏‮playback‬‏ ‏‮screen‬‏ ‏‮or‬‏ ‏‮the‬‏ ‏‮via‬‏ ‏‮context‬‏ ‏‮menu‬‏ ‏‮for‬‏ ‏‮each‬‏ ‏‮song.‬‏</string>
+    <string name="ID520518">(F)‏‮Add‬‏ ‏‮songs‬‏ ‏‮from‬‏ ‏‮the‬‏ ‏‮Option‬‏ ‏‮menu‬‏ ‏‮or‬‏ ‏‮from‬‏ ‏‮the‬‏ ‏‮context‬‏ ‏‮menu.‬‏</string>
+    <string name="ID520519">(F)‏‮Sort‬‏ ‏‮by‬‏ ‏‮song‬‏ ‏‮artist.‬‏</string>
+    <string name="ID520520">(F)‏‮Sort‬‏ ‏‮by‬‏ ‏‮album‬‏ ‏‮artist.‬‏</string>
+    <string name="ID520526">"(F)‏‮Could‬‏ ‏‮not‬‏ ‏‮update.‬‏
+
+‏‮%s‬‏"</string>
+    <string name="ID520528">(F)‏‮This‬‏ ‏‮song‬‏ ‏‮has‬‏ ‏‮already‬‏ ‏‮been‬‏ ‏‮added‬‏ ‏‮to‬‏ ‏‮the‬‏ ‏‮list.‬‏ ‏‮Do‬‏ ‏‮you‬‏ ‏‮want‬‏ ‏‮to‬‏ ‏‮add‬‏ ‏‮it‬‏ ‏‮again?‬‏</string>
+    <string name="ID520529">(F)‏‮Some‬‏ ‏‮of‬‏ ‏‮these‬‏ ‏‮songs‬‏ ‏‮have‬‏ ‏‮already‬‏ ‏‮been‬‏ ‏‮added‬‏ ‏‮to‬‏ ‏‮the‬‏ ‏‮list.‬‏ ‏‮Do‬‏ ‏‮you‬‏ ‏‮want‬‏ ‏‮to‬‏ ‏‮add‬‏ ‏‮only‬‏ ‏‮the‬‏ ‏‮songs‬‏ ‏‮that‬‏ ‏‮are‬‏ ‏‮not‬‏ ‏‮on‬‏ ‏‮the‬‏ ‏‮list?‬‏</string>
+    <string name="ID520530">(F)‏‮Do‬‏ ‏‮you‬‏ ‏‮want‬‏ ‏‮to‬‏ ‏‮add‬‏ ‏‮all‬‏ ‏‮songs,‬‏ ‏‮including‬‏ ‏‮the‬‏ ‏‮ones‬‏ ‏‮that‬‏ ‏‮have‬‏ ‏‮already‬‏ ‏‮been‬‏ ‏‮added‬‏ ‏‮to‬‏ ‏‮the‬‏ ‏‮list?‬‏</string>
+    <string name="ID520531">"(F)‏‮Removed.‬‏
+
+‏‮%s‬‏"</string>
+    <string name="ID520532">"(F)‏‮Are‬‏ ‏‮you‬‏ ‏‮sure‬‏ ‏‮you‬‏ ‏‮want‬‏ ‏‮to‬‏ ‏‮remove‬‏ ‏‮all‬‏ ‏‮songs‬‏ ‏‮from‬‏ ‏‮the‬‏ ‏‮list?‬‏
+
+‏‮%s‬‏"</string>
+    <string name="ID520533">"(F)‏‮All‬‏ ‏‮songs‬‏ ‏‮have‬‏ ‏‮been‬‏ ‏‮removed‬‏ ‏‮from‬‏ ‏‮the‬‏ ‏‮list.‬‏
+
+‏‮%s‬‏"</string>
+    <string name="ID520534">(F)‏‮Cannot‬‏ ‏‮perform‬‏ ‏‮this‬‏ ‏‮operation‬‏ ‏‮to‬‏ ‏‮the‬‏ ‏‮songs‬‏ ‏‮on‬‏ ‏‮CUE‬‏ ‏‮sheets.‬‏</string>
+    <string name="ID520535">(F)‏‮Rebuild‬‏ ‏‮the‬‏ ‏‮database‬‏ ‏‮of‬‏ ‏‮songs.‬‏</string>
+    <string name="ID520536">(F)‏‮Update‬‏ ‏‮the‬‏ ‏‮database.‬‏</string>
+    <string name="ID520537">"(F)‏‮All‬‏ ‏‮the‬‏ ‏‮songs‬‏ ‏‮you‬‏ ‏‮are‬‏ ‏‮attempting‬‏ ‏‮to‬‏ ‏‮add‬‏ ‏‮are‬‏ ‏‮already‬‏ ‏‮on‬‏ ‏‮the‬‏ ‏‮list.‬‏
+‏‮Do‬‏ ‏‮you‬‏ ‏‮want‬‏ ‏‮to‬‏ ‏‮add‬‏ ‏‮them‬‏ ‏‮again?‬‏"</string>
+    <string name="ID520538">(F)‏‮Double-tap‬‏ ‏‮the‬‏ ‏‮Update‬‏ ‏‮database‬‏ ‏‮button‬‏ ‏‮to‬‏ ‏‮update‬‏ ‏‮the‬‏ ‏‮database.‬‏</string>
+    <string name="ID520539">"(F)‏‮Each‬‏ ‏‮feature‬‏ ‏‮can‬‏ ‏‮be‬‏ ‏‮accessed‬‏ ‏‮from‬‏ ‏‮the‬‏ ‏‮Library‬‏ ‏‮top‬‏ ‏‮screen.‬‏
+‏‮To‬‏ ‏‮change‬‏ ‏‮the‬‏ ‏‮order‬‏ ‏‮of‬‏ ‏‮items,‬‏ ‏‮tap‬‏ ‏‮and‬‏ ‏‮hold‬‏ ‏‮an‬‏ ‏‮item.‬‏
+‏‮Double-tap‬‏ ‏‮USB‬‏ ‏‮DAC‬‏ ‏‮to‬‏ ‏‮activate‬‏ ‏‮the‬‏ ‏‮USB‬‏ ‏‮DAC‬‏ ‏‮feature.‬‏"</string>
+    <string name="ID520540">"(F)‏‮Playlist‬‏ ‏‮created.‬‏
+
+‏‮%s‬‏"</string>
+    <string name="ID520541">(F)‏‮Cannot‬‏ ‏‮add‬‏ ‏‮additional‬‏ ‏‮playlists.‬‏</string>
+    <string name="ID520542">(F)‏‮Are‬‏ ‏‮you‬‏ ‏‮sure‬‏ ‏‮you‬‏ ‏‮want‬‏ ‏‮to‬‏ ‏‮delete‬‏ ‏‮all‬‏ ‏‮playlists?‬‏</string>
+    <string name="ID520543">(F)‏‮All‬‏ ‏‮playlists‬‏ ‏‮have‬‏ ‏‮been‬‏ ‏‮deleted.‬‏</string>
+    <string name="ID520544">(F)‏‮The‬‏ ‏‮Playlist‬‏ ‏‮has‬‏ ‏‮been‬‏ ‏‮renamed.‬‏</string>
+    <string name="ID520545">(F)‏‮Add‬‏ ‏‮playlists‬‏ ‏‮from‬‏ ‏‮the‬‏ ‏‮Option‬‏ ‏‮menu.‬‏</string>
+    <string name="ID520546">"(F)‏‮This‬‏ ‏‮has‬‏ ‏‮already‬‏ ‏‮been‬‏ ‏‮added‬‏ ‏‮to‬‏ ‏‮Favorites.‬‏
+
+‏‮%s‬‏"</string>
+    <string name="ID520547">"(F)‏‮Cannot‬‏ ‏‮edit‬‏ ‏‮playlists‬‏ ‏‮transferred‬‏ ‏‮from‬‏ ‏‮a‬‏ ‏‮computer.‬‏
+
+‏‮Tip:‬‏
+‏‮You‬‏ ‏‮can‬‏ ‏‮edit‬‏ ‏‮this‬‏ ‏‮playlist‬‏ ‏‮by‬‏ ‏‮adding‬‏ ‏‮the‬‏ ‏‮songs‬‏ ‏‮to‬‏ ‏‮a‬‏ ‏‮playlist‬‏ ‏‮created‬‏ ‏‮in‬‏ ‏‮the‬‏ ‏‮Music‬‏ ‏‮player‬‏ ‏‮app.‬‏ ‏‮Refer‬‏ ‏‮to‬‏ ‏‮the‬‏ ‏‮Help‬‏ ‏‮Guide‬‏ ‏‮for‬‏ ‏‮details.‬‏"</string>
+    <string name="ID520548">"(F)‏‮Added‬‏ ‏‮to‬‏ ‏‮the‬‏ ‏‮end‬‏ ‏‮of‬‏ ‏‮the‬‏ ‏‮Play‬‏ ‏‮queue.‬‏
+
+‏‮%s‬‏"</string>
+    <string name="ID520549">"(F)‏‮Removed‬‏ ‏‮all‬‏ ‏‮items‬‏ ‏‮from‬‏ ‏‮the‬‏ ‏‮Play‬‏ ‏‮queue‬‏ ‏‮and‬‏ ‏‮added‬‏ ‏‮the‬‏ ‏‮selected‬‏ ‏‮item.‬‏
+
+‏‮%s‬‏"</string>
+    <string name="ID520550">(F)‏‮Are‬‏ ‏‮you‬‏ ‏‮sure‬‏ ‏‮you‬‏ ‏‮want‬‏ ‏‮to‬‏ ‏‮remove‬‏ ‏‮all‬‏ ‏‮from‬‏ ‏‮the‬‏ ‏‮songs‬‏ ‏‮list‬‏ ‏‮in‬‏ ‏‮Favorites?‬‏</string>
+    <string name="ID520551">(F)‏‮Are‬‏ ‏‮you‬‏ ‏‮sure‬‏ ‏‮you‬‏ ‏‮want‬‏ ‏‮to‬‏ ‏‮remove‬‏ ‏‮all‬‏ ‏‮from‬‏ ‏‮the‬‏ ‏‮albums‬‏ ‏‮list‬‏ ‏‮in‬‏ ‏‮Favorites?‬‏</string>
+    <string name="ID520552">(F)‏‮Are‬‏ ‏‮you‬‏ ‏‮sure‬‏ ‏‮you‬‏ ‏‮want‬‏ ‏‮to‬‏ ‏‮remove‬‏ ‏‮all‬‏ ‏‮from‬‏ ‏‮the‬‏ ‏‮playlists‬‏ ‏‮list‬‏ ‏‮in‬‏ ‏‮Favorites?‬‏</string>
+    <string name="ID520553">(F)‏‮All‬‏ ‏‮items‬‏ ‏‮in‬‏ ‏‮the‬‏ ‏‮song‬‏ ‏‮list‬‏ ‏‮of‬‏ ‏‮Favorites‬‏ ‏‮have‬‏ ‏‮been‬‏ ‏‮removed.‬‏</string>
+    <string name="ID520554">(F)‏‮All‬‏ ‏‮items‬‏ ‏‮in‬‏ ‏‮the‬‏ ‏‮album‬‏ ‏‮list‬‏ ‏‮of‬‏ ‏‮Favorites‬‏ ‏‮have‬‏ ‏‮been‬‏ ‏‮removed.‬‏</string>
+    <string name="ID520555">(F)‏‮All‬‏ ‏‮items‬‏ ‏‮in‬‏ ‏‮the‬‏ ‏‮playlist‬‏ ‏‮list‬‏ ‏‮of‬‏ ‏‮Favorites‬‏ ‏‮have‬‏ ‏‮been‬‏ ‏‮removed.‬‏</string>
+    <string name="ID520556">"(F)‏‮Do‬‏ ‏‮you‬‏ ‏‮want‬‏ ‏‮to‬‏ ‏‮add‬‏ ‏‮to‬‏ ‏‮the‬‏ ‏‮folders‬‏ ‏‮to‬‏ ‏‮be‬‏ ‏‮imported?‬‏
+
+‏‮Internal‬‏ ‏‮storage‬‏
+
+‏‮%s‬‏"</string>
+    <string name="ID520557">(F)‏‮Cannot‬‏ ‏‮add‬‏ ‏‮additional‬‏ ‏‮folders.‬‏</string>
+    <string name="ID520558">(F)‏‮Cannot‬‏ ‏‮import‬‏ ‏‮beyond‬‏ ‏‮the‬‏ ‏‮8th‬‏ ‏‮folder‬‏ ‏‮level.‬‏</string>
+    <string name="ID520559">"(F)‏‮Do‬‏ ‏‮you‬‏ ‏‮want‬‏ ‏‮to‬‏ ‏‮remove‬‏ ‏‮from‬‏ ‏‮the‬‏ ‏‮folders‬‏ ‏‮to‬‏ ‏‮be‬‏ ‏‮imported?‬‏
+
+‏‮%s‬‏"</string>
+    <string name="ID520560">(F)‏‮To‬‏ ‏‮change‬‏ ‏‮the‬‏ ‏‮order‬‏ ‏‮of‬‏ ‏‮items,‬‏ ‏‮tap‬‏ ‏‮and‬‏ ‏‮hold‬‏ ‏‮an‬‏ ‏‮item.‬‏</string>
+    <string name="ID520561">"(F)‏‮Each‬‏ ‏‮feature‬‏ ‏‮can‬‏ ‏‮be‬‏ ‏‮accessed‬‏ ‏‮from‬‏ ‏‮the‬‏ ‏‮Library‬‏ ‏‮top‬‏ ‏‮screen.‬‏
+‏‮To‬‏ ‏‮change‬‏ ‏‮the‬‏ ‏‮order‬‏ ‏‮of‬‏ ‏‮items,‬‏ ‏‮tap‬‏ ‏‮and‬‏ ‏‮hold‬‏ ‏‮an‬‏ ‏‮item.‬‏"</string>
+    <string name="ID520562">(F)‏‮Select‬‏ ‏‮folders‬‏ ‏‮to‬‏ ‏‮be‬‏ ‏‮imported‬‏ ‏‮to‬‏ ‏‮the‬‏ ‏‮database.‬‏</string>
+    <string name="ID520563">"(F)‏‮This‬‏ ‏‮has‬‏ ‏‮already‬‏ ‏‮been‬‏ ‏‮added.‬‏
+
+‏‮%s‬‏"</string>
+    <string name="ID520564">"(F)‏‮Do‬‏ ‏‮you‬‏ ‏‮want‬‏ ‏‮to‬‏ ‏‮add‬‏ ‏‮to‬‏ ‏‮the‬‏ ‏‮folders‬‏ ‏‮to‬‏ ‏‮be‬‏ ‏‮imported?‬‏
+
+‏‮SD‬‏ ‏‮card‬‏
+
+‏‮%s‬‏"</string>
+    <string name="ID540505">(F)‏‮To‬‏ ‏‮use‬‏ ‏‮Music‬‏ ‏‮player,‬‏ ‏‮allow‬‏ ‏‮Music‬‏ ‏‮player‬‏ ‏‮to‬‏ ‏‮access‬‏ ‏‮the‬‏ ‏‮files‬‏ ‏‮on‬‏ ‏‮the‬‏ ‏‮device.‬‏</string>
+    <string name="ID550001">(F)‏‮Sound‬‏ ‏‮adjustment‬‏</string>
+    <string name="ID550002">(F)‏‮About‬‏ ‏‮Sound‬‏ ‏‮adjustment‬‏</string>
+    <string name="ID550003">(F)‏‮Reset‬‏ ‏‮Sound‬‏ ‏‮adjustment‬‏ ‏‮settings‬‏</string>
+    <string name="ID550004">"(F)‏‮Operation‬‏ ‏‮guide‬‏
+‏‮Sound‬‏ ‏‮adjustment‬‏ ‏‮settings‬‏"</string>
+    <string name="ID550005">(F)‏‮Saved‬‏ ‏‮sound‬‏ ‏‮settings‬‏</string>
+    <string name="ID550006">(F)‏‮Saved‬‏ ‏‮sound‬‏ ‏‮settings‬‏ ‏‮1‬‏</string>
+    <string name="ID550007">(F)‏‮Saved‬‏ ‏‮sound‬‏ ‏‮settings‬‏ ‏‮2‬‏</string>
+    <string name="ID550008">(F)‏‮Saved‬‏ ‏‮sound‬‏ ‏‮settings‬‏ ‏‮3‬‏</string>
+    <string name="ID550009">(F)‏‮Direct‬‏ ‏‮Source‬‏</string>
+    <string name="ID550011">(F)‏‮Direct‬‏ ‏‮Source:‬‏ ‏‮On‬‏</string>
+    <string name="ID550013">(F)‏‮ClearAudio+‬‏</string>
+    <string name="ID550015">(F)‏‮Equalizer‬‏</string>
+    <string name="ID550016">(F)‏‮Adjust‬‏ ‏‮equalizer‬‏</string>
+    <string name="ID550017">(F)‏‮Preset‬‏</string>
+    <string name="ID550018">(F)‏‮Select‬‏ ‏‮preset‬‏</string>
+    <string name="ID550019">(F)‏‮Off‬‏</string>
+    <string name="ID550020">(F)‏‮Flat‬‏</string>
+    <string name="ID550021">(F)‏‮Vocal‬‏</string>
+    <string name="ID550022">(F)‏‮Mellow‬‏</string>
+    <string name="ID550023">(F)‏‮Excited‬‏</string>
+    <string name="ID550024">(F)‏‮Bright‬‏</string>
+    <string name="ID550025">(F)‏‮Relaxed‬‏</string>
+    <string name="ID550026">(F)‏‮Custom‬‏ ‏‮1‬‏</string>
+    <string name="ID550027">(F)‏‮Custom‬‏ ‏‮2‬‏</string>
+    <string name="ID550028">(F)‏‮DC‬‏ ‏‮Phase‬‏ ‏‮Linearizer‬‏</string>
+    <string name="ID550029">(F)‏‮Type‬‏</string>
+    <string name="ID550030">(F)‏‮Select‬‏ ‏‮type‬‏</string>
+    <string name="ID550031">(F)‏‮Type‬‏ ‏‮A‬‏ ‏‮LOW‬‏</string>
+    <string name="ID550032">(F)‏‮Type‬‏ ‏‮A‬‏ ‏‮STANDARD‬‏</string>
+    <string name="ID550033">(F)‏‮Type‬‏ ‏‮A‬‏ ‏‮HIGH‬‏</string>
+    <string name="ID550034">(F)‏‮Type‬‏ ‏‮B‬‏ ‏‮LOW‬‏</string>
+    <string name="ID550035">(F)‏‮Type‬‏ ‏‮B‬‏ ‏‮STANDARD‬‏</string>
+    <string name="ID550036">(F)‏‮Type‬‏ ‏‮B‬‏ ‏‮HIGH‬‏</string>
+    <string name="ID550037">(F)‏‮Dynamic‬‏ ‏‮Normalizer‬‏</string>
+    <string name="ID550038">(F)‏‮DSEE‬‏ ‏‮Ultimate™‬‏</string>
+    <string name="ID550039">(F)‏‮Vinyl‬‏ ‏‮Processor‬‏</string>
+    <string name="ID550040">(F)‏‮Standard‬‏</string>
+    <string name="ID550041">(F)‏‮Turntable‬‏</string>
+    <string name="ID550042">(F)‏‮Arm‬‏ ‏‮resonance‬‏</string>
+    <string name="ID550043">(F)‏‮Surface‬‏ ‏‮noise‬‏</string>
+    <string name="ID550044">(F)‏‮DIRECT‬‏</string>
+    <string name="ID550046">(F)‏‮DSD‬‏ ‏‮Remastering‬‏</string>
+    <string name="ID550049">(F)‏‮Load‬‏ ‏‮Saved‬‏ ‏‮sound‬‏ ‏‮settings‬‏</string>
+    <string name="ID550050">(F)‏‮Save‬‏ ‏‮Saved‬‏ ‏‮sound‬‏ ‏‮settings‬‏</string>
+    <string name="ID550051">(F)‏‮Save‬‏ ‏‮new‬‏ ‏‮Saved‬‏ ‏‮sound‬‏ ‏‮settings‬‏</string>
+    <string name="ID550052">(F)‏‮New‬‏ ‏‮Saved‬‏ ‏‮sound‬‏ ‏‮settings‬‏</string>
+    <string name="ID550053">(F)‏‮Saved‬‏ ‏‮sound‬‏ ‏‮settings‬‏ ‏‮name‬‏</string>
+    <string name="ID550054">(F)‏‮Rename‬‏ ‏‮Saved‬‏ ‏‮sound‬‏ ‏‮settings‬‏</string>
+    <string name="ID550055">(F)‏‮Saved‬‏ ‏‮sound‬‏ ‏‮settings‬‏ ‏‮details‬‏</string>
+    <string name="ID550056">(F)‏‮normal‬‏</string>
+    <string name="ID550057">(F)‏‮light‬‏</string>
+    <string name="ID550058">(F)‏‮balance‬‏</string>
+    <string name="ID550059">(F)‏‮deep‬‏</string>
+    <string name="ID550060">(F)</string>
+    <string name="ID550061">(F)‏‮This‬‏ ‏‮is‬‏ ‏‮light‬‏ ‏‮mode‬‏</string>
+    <string name="ID550062">(F)‏‮This‬‏ ‏‮is‬‏ ‏‮balance‬‏ ‏‮mode‬‏</string>
+    <string name="ID550063">(F)‏‮This‬‏ ‏‮is‬‏ ‏‮deep‬‏ ‏‮mode‬‏</string>
+    <string name="ID550064">(F)‏‮Create‬‏ ‏‮new‬‏ ‏‮saved‬‏ ‏‮sound‬‏ ‏‮settings‬‏</string>
+    <string name="ID550065">(F)‏‮DIRECT‬‏</string>
+    <string name="ID550066">(F)‏‮NOISE‬‏ ‏‮SHAPER‬‏</string>
+    <string name="ID550067">(F)‏‮ANS‬‏</string>
+    <string name="ID550500">(F)‏‮Apply‬‏ ‏‮advanced‬‏ ‏‮digital‬‏ ‏‮signal‬‏ ‏‮processing‬‏ ‏‮in‬‏ ‏‮a‬‏ ‏‮single‬‏ ‏‮step‬‏ ‏‮operation.‬‏</string>
+    <string name="ID550501">(F)‏‮Makes‬‏ ‏‮low-frequency‬‏ ‏‮phase‬‏ ‏‮characteristics‬‏ ‏‮more‬‏ ‏‮similar‬‏ ‏‮to‬‏ ‏‮a‬‏ ‏‮traditional‬‏ ‏‮analog‬‏ ‏‮amplifier.‬‏</string>
+    <string name="ID550502">(F)‏‮Makes‬‏ ‏‮low-frequency‬‏ ‏‮response‬‏ ‏‮more‬‏ ‏‮like‬‏ ‏‮an‬‏ ‏‮analog‬‏ ‏‮amplifier.‬‏</string>
+    <string name="ID550503">(F)‏‮Minimize‬‏ ‏‮volume‬‏ ‏‮differences‬‏ ‏‮between‬‏ ‏‮songs.‬‏</string>
+    <string name="ID550504">(F)‏‮Reproduce‬‏ ‏‮the‬‏ ‏‮frequency‬‏ ‏‮responses‬‏ ‏‮and‬‏ ‏‮the‬‏ ‏‮dynamic‬‏ ‏‮range‬‏ ‏‮of‬‏ ‏‮the‬‏ ‏‮original‬‏ ‏‮sound‬‏ ‏‮source‬‏ ‏‮accurately‬‏ ‏‮using‬‏ ‏‮AI‬‏ ‏‮technology.‬‏</string>
+    <string name="ID550505">(F)‏‮Recreate‬‏ ‏‮the‬‏ ‏‮warm,‬‏ ‏‮rich‬‏ ‏‮playback‬‏ ‏‮of‬‏ ‏‮a‬‏ ‏‮record‬‏ ‏‮on‬‏ ‏‮a‬‏ ‏‮turntable.‬‏</string>
+    <string name="ID550506">(F)‏‮Sound‬‏ ‏‮adjustment‬‏ ‏‮is‬‏ ‏‮disabled.‬‏ ‏‮To‬‏ ‏‮enable‬‏ ‏‮it,‬‏ ‏‮turn‬‏ ‏‮off‬‏ ‏‮Direct‬‏ ‏‮Source.‬‏</string>
+    <string name="ID550507">(F)‏‮Other‬‏ ‏‮Sound‬‏ ‏‮adjustments‬‏ ‏‮do‬‏ ‏‮not‬‏ ‏‮apply‬‏ ‏‮when‬‏ ‏‮ClearAudio+‬‏ ‏‮is‬‏ ‏‮on.‬‏</string>
+    <string name="ID550508">(F)‏‮Sound‬‏ ‏‮adjustment‬‏ ‏‮does‬‏ ‏‮not‬‏ ‏‮apply‬‏ ‏‮to‬‏ ‏‮USB‬‏ ‏‮audio‬‏ ‏‮output.‬‏</string>
+    <string name="ID550510">(F)‏‮Tap‬‏ ‏‮to‬‏ ‏‮enable‬‏ ‏‮or‬‏ ‏‮disable‬‏ ‏‮all‬‏ ‏‮Sound‬‏ ‏‮adjustment‬‏ ‏‮settings.‬‏</string>
+    <string name="ID550513">(F)‏‮The‬‏ ‏‮setting‬‏ ‏‮values‬‏ ‏‮of‬‏ ‏‮all‬‏ ‏‮frequency‬‏ ‏‮bands‬‏ ‏‮will‬‏ ‏‮return‬‏ ‏‮to‬‏ ‏‮0.‬‏ ‏‮Do‬‏ ‏‮you‬‏ ‏‮want‬‏ ‏‮to‬‏ ‏‮continue?‬‏</string>
+    <string name="ID550514">(F)‏‮Double-tap‬‏ ‏‮the‬‏ ‏‮Direct‬‏ ‏‮Source‬‏ ‏‮switch‬‏ ‏‮to‬‏ ‏‮enable‬‏ ‏‮or‬‏ ‏‮disable‬‏ ‏‮all‬‏ ‏‮Sound‬‏ ‏‮adjustment‬‏ ‏‮settings.‬‏</string>
+    <string name="ID550516">(F)‏‮This‬‏ ‏‮setting‬‏ ‏‮does‬‏ ‏‮not‬‏ ‏‮apply‬‏ ‏‮to‬‏ ‏‮Bluetooth‬‏ ‏‮audio‬‏ ‏‮output.‬‏</string>
+    <string name="ID550517">"(F)‏‮Bluetooth‬‏ ‏‮audio‬‏ ‏‮is‬‏ ‏‮outputting.‬‏
+‏‮Changing‬‏ ‏‮the‬‏ ‏‮Direct‬‏ ‏‮Source‬‏ ‏‮setting‬‏ ‏‮will‬‏ ‏‮change‬‏ ‏‮the‬‏ ‏‮volume.‬‏"</string>
+    <string name="ID550518">(F)‏‮All‬‏ ‏‮PCM‬‏ ‏‮signals‬‏ ‏‮are‬‏ ‏‮converted‬‏ ‏‮to‬‏ ‏‮DSD‬‏ ‏‮signals.‬‏</string>
+    <string name="ID550519">(F)‏‮Other‬‏ ‏‮Sound‬‏ ‏‮adjustments‬‏ ‏‮do‬‏ ‏‮not‬‏ ‏‮apply‬‏ ‏‮when‬‏ ‏‮DSD‬‏ ‏‮Remastering‬‏ ‏‮is‬‏ ‏‮on.‬‏</string>
+    <string name="ID550520">(F)‏‮Save‬‏ ‏‮current‬‏ ‏‮Sound‬‏ ‏‮adjustment‬‏ ‏‮settings.‬‏</string>
+    <string name="ID550521">(F)‏‮Save‬‏ ‏‮current‬‏ ‏‮Sound‬‏ ‏‮adjustment‬‏ ‏‮settings‬‏ ‏‮via‬‏ ‏‮the‬‏ ‏‮Saved‬‏ ‏‮sound‬‏ ‏‮settings‬‏ ‏‮button.‬‏</string>
+    <string name="ID550522">(F)‏‮Save‬‏ ‏‮current‬‏ ‏‮Sound‬‏ ‏‮adjustment‬‏ ‏‮settings‬‏ ‏‮as‬‏ ‏‮Saved‬‏ ‏‮sound‬‏ ‏‮settings.‬‏</string>
+    <string name="ID550523">"(F)‏‮The‬‏ ‏‮Saved‬‏ ‏‮sound‬‏ ‏‮settings‬‏ ‏‮name‬‏ ‏‮has‬‏ ‏‮been‬‏ ‏‮changed.‬‏
+
+‏‮%s‬‏"</string>
+    <string name="ID550524">(F)‏‮Cannot‬‏ ‏‮save‬‏ ‏‮additional‬‏ ‏‮Saved‬‏ ‏‮sound‬‏ ‏‮settings.‬‏</string>
+    <string name="ID550525">"(F)‏‮Other‬‏ ‏‮Sound‬‏ ‏‮adjustments‬‏ ‏‮do‬‏ ‏‮not‬‏ ‏‮apply‬‏ ‏‮when‬‏ ‏‮DSD‬‏ ‏‮Remastering‬‏ ‏‮is‬‏ ‏‮on.‬‏
+‏‮This‬‏ ‏‮setting‬‏ ‏‮does‬‏ ‏‮not‬‏ ‏‮apply‬‏ ‏‮to‬‏ ‏‮Bluetooth‬‏ ‏‮audio‬‏ ‏‮output.‬‏"</string>
+    <string name="ID560000">(F)‏‮Search‬‏</string>
+    <string name="ID560001">(F)‏‮Library‬‏ ‏‮search‬‏</string>
+    <string name="ID560002">"(F)‏‮Search‬‏ ‏‮history‬‏
+‏‮%s‬‏"</string>
+    <string name="ID560003">(F)‏‮Delete‬‏ ‏‮this‬‏ ‏‮search‬‏ ‏‮history‬‏</string>
+    <string name="ID560004">(F)‏‮Delete‬‏ ‏‮all‬‏ ‏‮search‬‏ ‏‮histories‬‏</string>
+    <string name="ID560005">"(F)‏‮Search‬‏ ‏‮results‬‏ ‏‮by‬‏ ‏‮song‬‏ ‏‮titles‬‏
+‏‮%s‬‏"</string>
+    <string name="ID560006">"(F)‏‮Search‬‏ ‏‮results‬‏ ‏‮by‬‏ ‏‮album‬‏ ‏‮titles‬‏
+‏‮%s‬‏"</string>
+    <string name="ID560007">"(F)‏‮Search‬‏ ‏‮results‬‏ ‏‮by‬‏ ‏‮artist‬‏ ‏‮names‬‏
+‏‮%s‬‏"</string>
+    <string name="ID560008">(F)‏‮Search‬‏ ‏‮related‬‏</string>
+    <string name="ID560501">(F)‏‮Search‬‏ ‏‮by‬‏ ‏‮song‬‏ ‏‮titles,‬‏ ‏‮album‬‏ ‏‮titles‬‏ ‏‮or‬‏ ‏‮artist‬‏ ‏‮names.‬‏</string>
+    <string name="ID560502">(F)‏‮Are‬‏ ‏‮you‬‏ ‏‮sure‬‏ ‏‮you‬‏ ‏‮want‬‏ ‏‮to‬‏ ‏‮delete‬‏ ‏‮all‬‏ ‏‮search‬‏ ‏‮histories?‬‏</string>
+    <string name="ID560503">(F)‏‮All‬‏ ‏‮search‬‏ ‏‮histories‬‏ ‏‮have‬‏ ‏‮been‬‏ ‏‮deleted.‬‏</string>
+    <string name="abc_action_bar_home_description">(F)‏‮Navigate‬‏ ‏‮home‬‏</string>
+    <string name="abc_action_bar_up_description">(F)‏‮Navigate‬‏ ‏‮up‬‏</string>
+    <string name="abc_action_menu_overflow_description">(F)‏‮More‬‏ ‏‮options‬‏</string>
+    <string name="abc_action_mode_done">(F)‏‮Done‬‏</string>
+    <string name="abc_activity_chooser_view_see_all">(F)‏‮See‬‏ ‏‮all‬‏</string>
+    <string name="abc_activitychooserview_choose_application">(F)‏‮Choose‬‏ ‏‮an‬‏ ‏‮app‬‏</string>
+    <string name="abc_capital_off">(F)‏‮OFF‬‏</string>
+    <string name="abc_capital_on">(F)‏‮ON‬‏</string>
+    <string name="abc_menu_alt_shortcut_label">(F)‏‮Alt+‬‏</string>
+    <string name="abc_menu_ctrl_shortcut_label">(F)‏‮Ctrl+‬‏</string>
+    <string name="abc_menu_delete_shortcut_label">(F)‏‮delete‬‏</string>
+    <string name="abc_menu_enter_shortcut_label">(F)‏‮enter‬‏</string>
+    <string name="abc_menu_function_shortcut_label">(F)‏‮Function+‬‏</string>
+    <string name="abc_menu_meta_shortcut_label">(F)‏‮Meta+‬‏</string>
+    <string name="abc_menu_shift_shortcut_label">(F)‏‮Shift+‬‏</string>
+    <string name="abc_menu_space_shortcut_label">(F)‏‮space‬‏</string>
+    <string name="abc_menu_sym_shortcut_label">(F)‏‮Sym+‬‏</string>
+    <string name="abc_prepend_shortcut_label">(F)‏‮Menu+‬‏</string>
+    <string name="abc_search_hint">(F)‏‮Search…‬‏</string>
+    <string name="abc_searchview_description_clear">(F)‏‮Clear‬‏ ‏‮query‬‏</string>
+    <string name="abc_searchview_description_query">(F)‏‮Search‬‏ ‏‮query‬‏</string>
+    <string name="abc_searchview_description_search">(F)‏‮Search‬‏</string>
+    <string name="abc_searchview_description_submit">(F)‏‮Submit‬‏ ‏‮query‬‏</string>
+    <string name="abc_searchview_description_voice">(F)‏‮Voice‬‏ ‏‮search‬‏</string>
+    <string name="abc_shareactionprovider_share_with">(F)‏‮Share‬‏ ‏‮with‬‏</string>
+    <string name="abc_shareactionprovider_share_with_application">(F)‏‮Share‬‏ ‏‮with‬‏ %s</string>
+    <string name="abc_toolbar_collapse_description">(F)‏‮Collapse‬‏</string>
+    <string name="app_name">(F)‏‮PlaybackService‬‏</string>
+    <string name="bottomsheet_action_collapse">(F)‏‮Collapse‬‏ ‏‮the‬‏ ‏‮bottom‬‏ ‏‮sheet‬‏</string>
+    <string name="bottomsheet_action_expand">(F)‏‮Expand‬‏ ‏‮the‬‏ ‏‮bottom‬‏ ‏‮sheet‬‏</string>
+    <string name="bottomsheet_action_expand_halfway">(F)‏‮Expand‬‏ ‏‮halfway‬‏</string>
+    <string name="bottomsheet_drag_handle_clicked">(F)‏‮Drag‬‏ ‏‮handle‬‏ ‏‮double-tapped‬‏</string>
+    <string name="bottomsheet_drag_handle_content_description">(F)‏‮Drag‬‏ ‏‮handle‬‏</string>
+    <string name="call_notification_answer_action">(F)‏‮Answer‬‏</string>
+    <string name="call_notification_answer_video_action">(F)‏‮Video‬‏</string>
+    <string name="call_notification_decline_action">(F)‏‮Decline‬‏</string>
+    <string name="call_notification_hang_up_action">(F)‏‮Hang‬‏ ‏‮Up‬‏</string>
+    <string name="call_notification_incoming_text">(F)‏‮Incoming‬‏ ‏‮call‬‏</string>
+    <string name="call_notification_ongoing_text">(F)‏‮Ongoing‬‏ ‏‮call‬‏</string>
+    <string name="call_notification_screening_text">(F)‏‮Screening‬‏ ‏‮an‬‏ ‏‮incoming‬‏ ‏‮call‬‏</string>
+    <string name="character_counter_content_description">(F)‏‮Characters‬‏ ‏‮entered‬‏ ‏‮%1$d‬‏ ‏‮of‬‏ ‏‮%2$d‬‏</string>
+    <string name="character_counter_overflowed_content_description">(F)‏‮Character‬‏ ‏‮limit‬‏ ‏‮exceeded‬‏ ‏‮%1$d‬‏ ‏‮of‬‏ ‏‮%2$d‬‏</string>
+    <string name="clear_text_end_icon_content_description">(F)‏‮Clear‬‏ ‏‮text‬‏</string>
+    <string name="error_a11y_label">(F)‏‮Error:‬‏ ‏‮invalid‬‏</string>
+    <string name="error_icon_content_description">(F)‏‮Error‬‏</string>
+    <string name="exposed_dropdown_menu_content_description">(F)‏‮Show‬‏ ‏‮dropdown‬‏ ‏‮menu‬‏</string>
+    <string name="icon_content_description">(F)‏‮Dialog‬‏ ‏‮Icon‬‏</string>
+    <string name="item_view_role_description">(F)‏‮Tab‬‏</string>
+    <string name="m3_loading_indicator_content_description">(F)‏‮Loading‬‏</string>
+    <string name="material_clock_toggle_content_description">(F)‏‮Select‬‏ ‏‮AM‬‏ ‏‮or‬‏ ‏‮PM‬‏</string>
+    <string name="material_hour_24h_suffix">(F)%1$s ‏‮hours‬‏</string>
+    <string name="material_hour_selection">(F)‏‮Select‬‏ ‏‮hour‬‏</string>
+    <string name="material_hour_suffix">"(F)%1$s ‏‮o'clock‬‏"</string>
+    <string name="material_minute_selection">(F)‏‮Select‬‏ ‏‮minutes‬‏</string>
+    <string name="material_minute_suffix">(F)%1$s ‏‮minutes‬‏</string>
+    <string name="material_slider_range_end">(F)‏‮Range‬‏ ‏‮end‬‏</string>
+    <string name="material_slider_range_start">(F)‏‮Range‬‏ ‏‮start‬‏</string>
+    <string name="material_slider_value">(F)‏‮Value‬‏</string>
+    <string name="material_timepicker_am">(F)‏‮AM‬‏</string>
+    <string name="material_timepicker_clock_mode_description">(F)‏‮Switch‬‏ ‏‮to‬‏ ‏‮clock‬‏ ‏‮mode‬‏ ‏‮for‬‏ ‏‮the‬‏ ‏‮time‬‏ ‏‮input.‬‏</string>
+    <string name="material_timepicker_hour">(F)‏‮Hour‬‏</string>
+    <string name="material_timepicker_minute">(F)‏‮Minute‬‏</string>
+    <string name="material_timepicker_pm">(F)‏‮PM‬‏</string>
+    <string name="material_timepicker_select_time">(F)‏‮Select‬‏ ‏‮time‬‏</string>
+    <string name="material_timepicker_text_input_mode_description">(F)‏‮Switch‬‏ ‏‮to‬‏ ‏‮text‬‏ ‏‮input‬‏ ‏‮mode‬‏ ‏‮for‬‏ ‏‮the‬‏ ‏‮time‬‏ ‏‮input.‬‏</string>
+    <string name="mtrl_badge_numberless_content_description">(F)‏‮New‬‏ ‏‮notification‬‏</string>
+    <string name="mtrl_checkbox_state_description_checked">(F)‏‮Checked‬‏</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">(F)‏‮Partially‬‏ ‏‮checked‬‏</string>
+    <string name="mtrl_checkbox_state_description_unchecked">(F)‏‮Not‬‏ ‏‮checked‬‏</string>
+    <string name="mtrl_chip_close_icon_content_description">(F)‏‮Remove‬‏ ‏‮%1$s‬‏</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">(F)‏‮More‬‏ ‏‮than‬‏ %1$d ‏‮new‬‏ ‏‮notifications‬‏</string>
+    <string name="mtrl_picker_a11y_next_month">(F)‏‮Change‬‏ ‏‮to‬‏ ‏‮next‬‏ ‏‮month‬‏</string>
+    <string name="mtrl_picker_a11y_prev_month">(F)‏‮Change‬‏ ‏‮to‬‏ ‏‮previous‬‏ ‏‮month‬‏</string>
+    <string name="mtrl_picker_announce_current_range_selection">(F)‏‮Start‬‏ ‏‮date‬‏ ‏‮selection:‬‏ ‏‮%1$s‬‏ ‏‮–‬‏ ‏‮End‬‏ ‏‮date‬‏ ‏‮selection:‬‏ ‏‮%2$s‬‏</string>
+    <string name="mtrl_picker_announce_current_selection">(F)‏‮Current‬‏ ‏‮selection:‬‏ ‏‮%1$s‬‏</string>
+    <string name="mtrl_picker_announce_current_selection_none">(F)‏‮none‬‏</string>
+    <string name="mtrl_picker_cancel">(F)‏‮Cancel‬‏</string>
+    <string name="mtrl_picker_confirm">(F)‏‮OK‬‏</string>
+    <string name="mtrl_picker_date_header_selected">(F)‏‮%1$s‬‏</string>
+    <string name="mtrl_picker_date_header_title">(F)‏‮Select‬‏ ‏‮Date‬‏</string>
+    <string name="mtrl_picker_date_header_unselected">(F)‏‮Selected‬‏ ‏‮date‬‏</string>
+    <string name="mtrl_picker_day_of_week_column_header">(F)‏‮%1$s‬‏</string>
+    <string name="mtrl_picker_end_date_description">(F)‏‮End‬‏ ‏‮date‬‏ ‏‮%1$s‬‏</string>
+    <string name="mtrl_picker_invalid_format">(F)‏‮Invalid‬‏ ‏‮format.‬‏</string>
+    <string name="mtrl_picker_invalid_format_example">(F)‏‮Example:‬‏ ‏‮%1$s‬‏</string>
+    <string name="mtrl_picker_invalid_format_use">(F)‏‮Use:‬‏ ‏‮%1$s‬‏</string>
+    <string name="mtrl_picker_invalid_range">(F)‏‮Invalid‬‏ ‏‮range.‬‏</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">(F)‏‮Navigate‬‏ ‏‮to‬‏ ‏‮current‬‏ ‏‮year‬‏ ‏‮%1$d‬‏</string>
+    <string name="mtrl_picker_navigate_to_year_description">(F)‏‮Navigate‬‏ ‏‮to‬‏ ‏‮year‬‏ ‏‮%1$d‬‏</string>
+    <string name="mtrl_picker_out_of_range">(F)‏‮Out‬‏ ‏‮of‬‏ ‏‮range:‬‏ ‏‮%1$s‬‏</string>
+    <string name="mtrl_picker_range_header_only_end_selected">(F)‏‮Start‬‏ ‏‮date‬‏ ‏‮–‬‏ ‏‮%1$s‬‏</string>
+    <string name="mtrl_picker_range_header_only_start_selected">(F)‏‮%1$s‬‏ ‏‮–‬‏ ‏‮End‬‏ ‏‮date‬‏</string>
+    <string name="mtrl_picker_range_header_selected">(F)‏‮%1$s‬‏ ‏‮–‬‏ ‏‮%2$s‬‏</string>
+    <string name="mtrl_picker_range_header_title">(F)‏‮Select‬‏ ‏‮Range‬‏</string>
+    <string name="mtrl_picker_range_header_unselected">(F)‏‮Start‬‏ ‏‮date‬‏ ‏‮–‬‏ ‏‮End‬‏ ‏‮date‬‏</string>
+    <string name="mtrl_picker_save">(F)‏‮Save‬‏</string>
+    <string name="mtrl_picker_start_date_description">(F)‏‮Start‬‏ ‏‮date‬‏ ‏‮%1$s‬‏</string>
+    <string name="mtrl_picker_text_input_date_hint">(F)‏‮Date‬‏</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">(F)‏‮End‬‏ ‏‮date‬‏</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">(F)‏‮Start‬‏ ‏‮date‬‏</string>
+    <string name="mtrl_picker_text_input_day_abbr">(F)‏‮d‬‏</string>
+    <string name="mtrl_picker_text_input_month_abbr">(F)‏‮m‬‏</string>
+    <string name="mtrl_picker_text_input_year_abbr">(F)‏‮y‬‏</string>
+    <string name="mtrl_picker_today_description">(F)‏‮Today‬‏ ‏‮%1$s‬‏</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">(F)‏‮Switch‬‏ ‏‮to‬‏ ‏‮calendar‬‏ ‏‮input‬‏ ‏‮mode‬‏</string>
+    <string name="mtrl_picker_toggle_to_day_selection">(F)‏‮Tap‬‏ ‏‮to‬‏ ‏‮switch‬‏ ‏‮to‬‏ ‏‮Calendar‬‏ ‏‮view‬‏</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">(F)‏‮Switch‬‏ ‏‮to‬‏ ‏‮text‬‏ ‏‮input‬‏ ‏‮mode‬‏</string>
+    <string name="mtrl_picker_toggle_to_year_selection">(F)‏‮Tap‬‏ ‏‮to‬‏ ‏‮switch‬‏ ‏‮to‬‏ ‏‮year‬‏ ‏‮view‬‏</string>
+    <string name="mtrl_picker_toggled_to_day_selection">(F)‏‮Switched‬‏ ‏‮to‬‏ ‏‮Calendar‬‏ ‏‮view‬‏</string>
+    <string name="mtrl_picker_toggled_to_year_selection">(F)‏‮Switched‬‏ ‏‮to‬‏ ‏‮year‬‏ ‏‮view‬‏</string>
+    <string name="mtrl_timepicker_cancel">(F)‏‮Cancel‬‏</string>
+    <string name="mtrl_timepicker_confirm">(F)‏‮OK‬‏</string>
+    <string name="nav_rail_collapsed_a11y_label">(F)‏‮Collapsed‬‏</string>
+    <string name="nav_rail_expanded_a11y_label">(F)‏‮Expanded‬‏</string>
+    <string name="password_toggle_content_description">(F)‏‮Show‬‏ ‏‮password‬‏</string>
+    <string name="search_menu_title">(F)‏‮Search‬‏</string>
+    <string name="searchview_clear_text_content_description">(F)‏‮Clear‬‏ ‏‮text‬‏</string>
+    <string name="searchview_navigation_content_description">(F)‏‮Back‬‏</string>
+    <string name="side_sheet_accessibility_pane_title">(F)‏‮Side‬‏ ‏‮Sheet‬‏</string>
+    <string name="snackbar_accessibility_pane_title">(F)‏‮Alert‬‏</string>
+    <string name="status_bar_notification_info_overflow">(F)‏‮999+‬‏</string>
+</resources>

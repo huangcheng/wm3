@@ -1,0 +1,605 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ID500000">确定</string>
+    <string name="ID500001">取消</string>
+    <string name="ID500002">是</string>
+    <string name="ID500003">否</string>
+    <string name="ID500004">开启</string>
+    <string name="ID500005">关闭</string>
+    <string name="ID500006">可用</string>
+    <string name="ID500007">无</string>
+    <string name="ID500008">未知</string>
+    <string name="ID500009">-</string>
+    <string name="ID500010">--</string>
+    <string name="ID500011">----</string>
+    <string name="ID500013">---:--</string>
+    <string name="ID500014">/</string>
+    <string name="ID500015">:</string>
+    <string name="ID500016">删除</string>
+    <string name="ID500017">完成</string>
+    <string name="ID500018">关闭</string>
+    <string name="ID500019">设置</string>
+    <string name="ID500020">选项</string>
+    <string name="ID500021">详细歌曲信息</string>
+    <string name="ID500022">标题</string>
+    <string name="ID500023">演出者</string>
+    <string name="ID500024">专辑演出者</string>
+    <string name="ID500025">专辑</string>
+    <string name="ID500026">风格</string>
+    <string name="ID500027">发行年份</string>
+    <string name="ID500028">作曲者</string>
+    <string name="ID500029">曲目</string>
+    <string name="ID500030">光盘</string>
+    <string name="ID500031">文件名</string>
+    <string name="ID500032">文件位置</string>
+    <string name="ID500033">长度</string>
+    <string name="ID500034">歌词数据</string>
+    <string name="ID500035">编解码器</string>
+    <string name="ID500036">比特率</string>
+    <string name="ID500037">采样率</string>
+    <string name="ID500038">采样深度</string>
+    <string name="ID500039">kbps</string>
+    <string name="ID500040">kHz</string>
+    <string name="ID500041">MHz</string>
+    <string name="ID500042">bit</string>
+    <string name="ID500043">VBR</string>
+    <string name="ID500044">MP3</string>
+    <string name="ID500045">AAC</string>
+    <string name="ID500046">WMA</string>
+    <string name="ID500047">LinearPCM</string>
+    <string name="ID500048">PCM</string>
+    <string name="ID500049">AIFF</string>
+    <string name="ID500050">FLAC</string>
+    <string name="ID500051">ALAC</string>
+    <string name="ID500052">Apple Lossless</string>
+    <string name="ID500053">DSD</string>
+    <string name="ID500054">APE</string>
+    <string name="ID500055">MQA</string>
+    <string name="ID500056">高解析度</string>
+    <string name="ID500057">存储位置</string>
+    <string name="ID500058">内部存储空间</string>
+    <string name="ID500059">SD 卡</string>
+    <string name="ID500060">操作指南</string>
+    <string name="ID500061">%1$s kHz / %2$s bit</string>
+    <string name="ID500062">显示歌词</string>
+    <string name="ID500064">重置设置</string>
+    <string name="ID500065">关于音乐播放器</string>
+    <string name="ID500066">"Version %1$s
+©%2$s
+Sony Corporation"</string>
+    <string name="ID500067">其他</string>
+    <string name="ID500068">自动</string>
+    <string name="ID500069">音乐播放器</string>
+    <string name="ID500072">调整</string>
+    <string name="ID500073">保存当前设置</string>
+    <string name="ID500074">选择保存位置</string>
+    <string name="ID500077">高解析度品质</string>
+    <string name="ID500082">TRACK %02d</string>
+    <string name="ID500098">%s 年</string>
+    <string name="ID500100">清除输入</string>
+    <string name="ID500104">999+</string>
+    <string name="ID500105">不再显示</string>
+    <string name="ID500106">此专辑中的歌曲</string>
+    <string name="ID500107">此演出者的专辑</string>
+    <string name="ID500108">ON</string>
+    <string name="ID500109">OFF</string>
+    <string name="ID500110">歌曲</string>
+    <string name="ID500111">专辑</string>
+    <string name="ID500112">演出者</string>
+    <string name="ID500116">-----:--</string>
+    <string name="ID500117">高解析度</string>
+    <string name="ID500118">CD 音质</string>
+    <string name="ID500119">压缩</string>
+    <string name="ID500120">正在加载…</string>
+    <string name="ID500121">31</string>
+    <string name="ID500122">62</string>
+    <string name="ID500123">125</string>
+    <string name="ID500124">250</string>
+    <string name="ID500125">500</string>
+    <string name="ID500126">1K</string>
+    <string name="ID500127">2K</string>
+    <string name="ID500128">4K</string>
+    <string name="ID500129">8K</string>
+    <string name="ID500130">16K</string>
+    <string name="ID500131">开启</string>
+    <string name="ID500132">关闭</string>
+    <string name="ID500133">Hz</string>
+    <string name="ID500134">dB</string>
+    <string name="ID500135">增加</string>
+    <string name="ID500136">减少</string>
+    <string name="ID500137">选择存储</string>
+    <string name="ID500138">要导入的文件夹</string>
+    <string name="ID500139">文件夹位置</string>
+    <string name="ID500140">详细文件夹信息</string>
+    <string name="ID500500">"是否删除?
+
+%s"</string>
+    <string name="ID500501">"已删除。
+
+%s"</string>
+    <string name="ID500502">无法删除。</string>
+    <string name="ID500503">"是否确定删除以下项?
+注意：
+请勿在删除期间取出 SD 卡。
+
+%s"</string>
+    <string name="ID500504">无 SD 卡。请插入 SD 卡。</string>
+    <string name="ID500505">"请稍候。
+
+注意：
+切勿在此过程中关闭电源。"</string>
+    <string name="ID500506">无可用歌词数据。</string>
+    <string name="ID500507">歌词数据不可读。</string>
+    <string name="ID500508">不可编辑</string>
+    <string name="ID500511">"已添加。
+
+%s"</string>
+    <string name="ID500515">"已保存。
+
+%s"</string>
+    <string name="ID500516">"将不保存您所做的更改。
+是否继续？"</string>
+    <string name="ID500517">"这将使音乐播放器中的设置恢复到初始状态。曲库和声音调节将不会更改。
+是否继续？"</string>
+    <string name="ID500518">音乐播放器中的设置已重置。</string>
+    <string name="ID500524">"是否替换?
+
+%s"</string>
+    <string name="ID500525">"%s
+
+使用当前设置覆盖保存的设置。
+是否继续?"</string>
+    <string name="ID500527">"这将使声音调节恢复到初始状态。保存的声音设置将不会更改。
+是否继续？"</string>
+    <string name="ID500528">声音调节已重置。</string>
+    <string name="ID500540">未找到匹配项。</string>
+    <string name="ID500541">从上下文菜单中添加您喜爱的专辑。</string>
+    <string name="ID500542">从上下文菜单中添加您喜爱的播放列表。</string>
+    <string name="ID500543">点按两次以移动到音乐播放器。</string>
+    <string name="ID500544">"加载完成。
+
+%s"</string>
+    <string name="ID500547">"这将使声音调节恢复到初始状态。
+是否继续？"</string>
+    <string name="ID510000">播放</string>
+    <string name="ID510001">暂停</string>
+    <string name="ID510002">播放画面</string>
+    <string name="ID510005">显示磁带播放画面</string>
+    <string name="ID510006">上一曲</string>
+    <string name="ID510007">下一曲</string>
+    <string name="ID510008">播放</string>
+    <string name="ID510009">随机播放</string>
+    <string name="ID510010">重复播放</string>
+    <string name="ID510011">重复播放关闭</string>
+    <string name="ID510012">单曲重复播放</string>
+    <string name="ID510013">全部歌曲重复播放</string>
+    <string name="ID510014">播放范围</string>
+    <string name="ID510015">全部范围</string>
+    <string name="ID510016">选定范围</string>
+    <string name="ID510017">在磁带画面上播放</string>
+    <string name="ID510019">DSD 的 USB 输出</string>
+    <string name="ID510020">DoP</string>
+    <string name="ID510021">DSD 播放期间过滤</string>
+    <string name="ID510022">缓慢衰减</string>
+    <string name="ID510023">急剧衰减</string>
+    <string name="ID510024">DSD 播放期间的增益</string>
+    <string name="ID510025">0 dB</string>
+    <string name="ID510026">-3 dB</string>
+    <string name="ID510029">USB 音频输出</string>
+    <string name="ID510030">蓝牙音频输出</string>
+    <string name="ID510031">"开启
+随机播放"</string>
+    <string name="ID510032">"关闭
+随机播放"</string>
+    <string name="ID510033">"操作指南
+播放画面"</string>
+    <string name="ID510039">立体声迷你插孔：</string>
+    <string name="ID510040">平衡的标准插孔：</string>
+    <string name="ID510043">随机播放此列表</string>
+    <string name="ID510044">播放下一曲</string>
+    <string name="ID510045">播放时间</string>
+    <string name="ID510047">USB DAC</string>
+    <string name="ID510050">INPUT</string>
+    <string name="ID510051">No signal</string>
+    <string name="ID510052">无输入</string>
+    <string name="ID510500">点按两次迷你播放器以移动到播放画面。</string>
+    <string name="ID510502">滑动可在画面之间移动。</string>
+    <string name="ID510503">完成包含所选歌曲的列表后，继续播放下一个列表。</string>
+    <string name="ID510504">仅播放包含所选歌曲的列表。</string>
+    <string name="ID510505">在播放画面显示一段时间后显示磁带。</string>
+    <string name="ID510507">根据目标输出设备所用的方法，自动选择 DSD-RAW 或 PCM。</string>
+    <string name="ID510508">无法以 11.2 MHz 采样率输出 DSD 格式的歌曲。</string>
+    <string name="ID510511">适合极富表现力的音乐，如喘息声或弦乐器，以获得独特的柔和 DSD 声音。</string>
+    <string name="ID510512">适合更具活力的音乐，不限曲风，可以听到节奏明显的完整声音。</string>
+    <string name="ID510513">设置为 PCM 同一级别。这可能导致某些歌曲失真。</string>
+    <string name="ID510514">推荐的增益设置</string>
+    <string name="ID510515">无法播放。</string>
+    <string name="ID510516">无法播放：文件格式不支持。</string>
+    <string name="ID510517">无法播放；文件不存在。</string>
+    <string name="ID510518">显示磁带。点按两次可返回播放画面。</string>
+    <string name="ID510519">向左或向右滑动可在画面之间移动。</string>
+    <string name="ID510520">是否确定要删除当前播放的歌曲？</string>
+    <string name="ID510522">"向上滑动以移动到声音调节画面。
+向下滑动以移动到库顶部画面。
+向左滑动以移动到收藏夹画面。
+向右滑动以移动到播放队列画面。"</string>
+    <string name="ID510523">"播放完当前歌曲后将播放这首歌。
+
+%s"</string>
+    <string name="ID510524">无法对 CUE 表播放执行此操作。</string>
+    <string name="ID510527">"无法确认与播放设备的连接。
+尝试连接时，请在显示的 USB 设置中选择 USB DAC。"</string>
+    <string name="ID510528">"无法将 USB DAC 音频输出到耳机插孔。
+请检查输出目标。"</string>
+    <string name="ID510529">是否开启 USB DAC 功能?</string>
+    <string name="ID510530">是否关闭 USB DAC 功能?</string>
+    <string name="ID510531">向左或向右滑动播放按钮区域，以转到上一首或下一首歌曲。</string>
+    <string name="ID510532">"在屏幕上向上滑动以移动到声音调节画面。
+在屏幕上向下滑动以移动到库顶部画面。
+在播放按钮区域外部向左滑动以移动到收藏夹画面。
+在播放按钮区域外部向右滑动以移动到播放队列画面。
+向左滑动播放按钮区域以播放下一首歌曲。
+向右滑动播放按钮区域以播放上一首歌曲。"</string>
+    <string name="ID520000">库顶部</string>
+    <string name="ID520001">全部</string>
+    <string name="ID520002">全</string>
+    <string name="ID520003">etc.</string>
+    <string name="ID520004">所有歌曲</string>
+    <string name="ID520005">最新至最旧</string>
+    <string name="ID520006">文件夹</string>
+    <string name="ID520007">CUE 表</string>
+    <string name="ID520008">库</string>
+    <string name="ID520009">播放列表</string>
+    <string name="ID520010">播放队列</string>
+    <string name="ID520022">★ 收藏夹</string>
+    <string name="ID520024">添加到播放列表</string>
+    <string name="ID520028">添加到其他播放列表</string>
+    <string name="ID520030">从此播放列表中删除</string>
+    <string name="ID520031">全部删除</string>
+    <string name="ID520033">歌曲重新排序</string>
+    <string name="ID520034">选择要显示的项</string>
+    <string name="ID520035">重置显示顺序设置</string>
+    <string name="ID520036">更新数据库</string>
+    <string name="ID520037">重建数据库</string>
+    <string name="ID520038">数据库</string>
+    <string name="ID520039">正在创建数据库</string>
+    <string name="ID520040">上下文菜单</string>
+    <string name="ID520041">演出者列表显示</string>
+    <string name="ID520043">选项菜单</string>
+    <string name="ID520044">选择要添加到的列表</string>
+    <string name="ID520045">"已添加
+收藏夹"</string>
+    <string name="ID520046">"未添加
+收藏夹"</string>
+    <string name="ID520047">"操作指南
+库顶部"</string>
+    <string name="ID520048">收藏夹</string>
+    <string name="ID520050">新建播放列表</string>
+    <string name="ID520051">创建新播放列表</string>
+    <string name="ID520052">删除全部播放列表</string>
+    <string name="ID520053">播放列表名称</string>
+    <string name="ID520054">重命名播放列表</string>
+    <string name="ID520055">歌曲</string>
+    <string name="ID520056">专辑重新排序</string>
+    <string name="ID520057">播放列表重新排序</string>
+    <string name="ID520058">收藏夹重新排序</string>
+    <string name="ID520059">添加到收藏夹</string>
+    <string name="ID520060">添加到播放队列末尾</string>
+    <string name="ID520061">清空播放队列并添加</string>
+    <string name="ID520062">播放队列重新排序</string>
+    <string name="ID520063">"收藏夹中的歌曲
+%s"</string>
+    <string name="ID520064">"收藏夹中的专辑
+%s"</string>
+    <string name="ID520065">"收藏夹中的播放列表
+%s"</string>
+    <string name="ID520066">添加文件夹</string>
+    <string name="ID520067">添加此文件夹</string>
+    <string name="ID520068">删除此文件夹</string>
+    <string name="ID520500">没有可供播放的歌曲。</string>
+    <string name="ID520501">没有可供播放的歌曲。请从连接的设备传输歌曲或下载歌曲。</string>
+    <string name="ID520504">无可用的 CUE 表。</string>
+    <string name="ID520505">播放队列为空。</string>
+    <string name="ID520506">"要启用此设置，是否要更新数据库？
+
+提示：您可以随时通过库顶部画面上的“更新数据库”按钮进行更新。"</string>
+    <string name="ID520507">数据库出错。请从\"选项\"菜单的\"设置\"重建数据库。</string>
+    <string name="ID520508">无法隐藏所有项。请选择一或多项。</string>
+    <string name="ID520509">是否要将显示项目设置恢复为初始状态？</string>
+    <string name="ID520510">"若要更改项顺序，请轻击并按住项。
+点按 USB DAC 以使用 USB DAC 功能。"</string>
+    <string name="ID520511">点按\"更新数据库\"按钮以更新数据库。</string>
+    <string name="ID520512">是否确实要更新数据库？</string>
+    <string name="ID520513">数据库已更新。</string>
+    <string name="ID520514">已重建数据库。</string>
+    <string name="ID520515">数据库出错。</string>
+    <string name="ID520516">"重建歌曲数据库。这可能需要很长时间。
+是否继续?"</string>
+    <string name="ID520517">从播放画面上的“收藏夹”按钮或通过每首歌曲的上下文菜单添加歌曲。</string>
+    <string name="ID520518">从\"选项\"菜单或上下文菜单添加歌曲。</string>
+    <string name="ID520519">按歌曲演出者排序。</string>
+    <string name="ID520520">按专辑演出者排序。</string>
+    <string name="ID520526">"无法更新。
+
+%s"</string>
+    <string name="ID520528">此歌曲已添加到列表中。是否要再次添加？</string>
+    <string name="ID520529">其中一些歌曲已经添加到列表中。是否只添加不在列表中的歌曲？</string>
+    <string name="ID520530">是否要添加所有歌曲，包括已添加到列表中的歌曲？</string>
+    <string name="ID520531">"已删除。
+
+%s"</string>
+    <string name="ID520532">"是否确定要从列表中删除所有歌曲？
+
+%s"</string>
+    <string name="ID520533">"已从列表中删除所有歌曲。
+
+%s"</string>
+    <string name="ID520534">无法对 CUE 表中的歌曲执行此操作。</string>
+    <string name="ID520535">重建歌曲数据库。</string>
+    <string name="ID520536">更新数据库。</string>
+    <string name="ID520537">"您试图添加的所有歌曲都已在列表中。
+是否要再次添加？"</string>
+    <string name="ID520538">点按两次\"更新数据库\"按钮以更新数据库。</string>
+    <string name="ID520539">"各功能均可从库顶部画面访问。
+若要更改项顺序，请轻击并按住项。
+点按两次 USB DAC 以激活 USB DAC 功能。"</string>
+    <string name="ID520540">"播放列表已创建。
+
+%s"</string>
+    <string name="ID520541">无法添加额外的播放列表。</string>
+    <string name="ID520542">是否确定要删除所有播放列表？</string>
+    <string name="ID520543">已删除所有播放列表。</string>
+    <string name="ID520544">播放列表已重命名。</string>
+    <string name="ID520545">从“选项”菜单添加播放列表。</string>
+    <string name="ID520546">"已添加到收藏夹。
+
+%s"</string>
+    <string name="ID520547">"无法编辑从计算机传输的播放列表。
+
+提示：
+通过将歌曲添加到在音乐播放器应用中创建的播放列表，即可编辑此播放列表。请参考“帮助指南”了解详情。"</string>
+    <string name="ID520548">"已添加到播放队列末尾。
+
+%s"</string>
+    <string name="ID520549">"已从播放队列中删除所有项并添加所选项。
+
+%s"</string>
+    <string name="ID520550">是否确定要删除“收藏夹”歌曲列表中的所有项？</string>
+    <string name="ID520551">是否确定要删除“收藏夹”专辑列表中的所有项？</string>
+    <string name="ID520552">是否确定要删除“收藏夹”播放列表中的所有项？</string>
+    <string name="ID520553">“收藏夹”歌曲列表中的所有项都已删除。</string>
+    <string name="ID520554">“收藏夹”专辑列表中的所有项都已删除。</string>
+    <string name="ID520555">“收藏夹”播放列表中的所有项都已删除。</string>
+    <string name="ID520556">"是否添加到要导入的文件夹？
+
+内部存储空间
+
+%s"</string>
+    <string name="ID520557">无法添加其他文件夹。</string>
+    <string name="ID520558">无法导入超过 8 级文件夹级别。</string>
+    <string name="ID520559">"是否从要导入的文件夹中删除？
+
+%s"</string>
+    <string name="ID520560">若要更改项顺序，请轻击并按住项。</string>
+    <string name="ID520561">"各功能均可从库顶部画面访问。
+若要更改项顺序，请轻击并按住项。"</string>
+    <string name="ID520562">选择要导入到数据库的文件夹。</string>
+    <string name="ID520563">"此名称已添加。
+
+%s"</string>
+    <string name="ID520564">"是否添加到要导入的文件夹？
+
+SD 卡
+
+%s"</string>
+    <string name="ID540505">要使用音乐播放器，请允许音乐播放器使用设备中的文件。</string>
+    <string name="ID550001">声音调节</string>
+    <string name="ID550002">关于声音调节</string>
+    <string name="ID550003">重置声音调节设置</string>
+    <string name="ID550004">"操作指南
+声音调节设置"</string>
+    <string name="ID550005">保存的声音设置</string>
+    <string name="ID550006">保存的声音设置 1</string>
+    <string name="ID550007">保存的声音设置 2</string>
+    <string name="ID550008">保存的声音设置 3</string>
+    <string name="ID550009">直接源</string>
+    <string name="ID550011">直接源: 开启</string>
+    <string name="ID550013">醇音技术＋</string>
+    <string name="ID550015">均衡器</string>
+    <string name="ID550016">调整均衡器</string>
+    <string name="ID550017">预设</string>
+    <string name="ID550018">选择预设</string>
+    <string name="ID550019">关闭</string>
+    <string name="ID550020">将半调</string>
+    <string name="ID550021">原声</string>
+    <string name="ID550022">醇美</string>
+    <string name="ID550023">激昂</string>
+    <string name="ID550024">欢快</string>
+    <string name="ID550025">放松</string>
+    <string name="ID550026">自定义1</string>
+    <string name="ID550027">自定义2</string>
+    <string name="ID550028">DC 相位线性器</string>
+    <string name="ID550029">类型</string>
+    <string name="ID550030">选择类型</string>
+    <string name="ID550031">类型 A LOW</string>
+    <string name="ID550032">类型 A STANDARD</string>
+    <string name="ID550033">类型 A HIGH</string>
+    <string name="ID550034">类型 B LOW</string>
+    <string name="ID550035">类型 B STANDARD</string>
+    <string name="ID550036">类型 B HIGH</string>
+    <string name="ID550037">动态音量均衡器</string>
+    <string name="ID550038">DSEE Ultimate™</string>
+    <string name="ID550039">黑胶唱片处理器</string>
+    <string name="ID550040">标准</string>
+    <string name="ID550041">转盘共振</string>
+    <string name="ID550042">音臂共振</string>
+    <string name="ID550043">音纹杂音</string>
+    <string name="ID550044">DIRECT</string>
+    <string name="ID550046">DSD 母带重制</string>
+    <string name="ID550049">加载保存的声音设置</string>
+    <string name="ID550050">保存保存的声音设置</string>
+    <string name="ID550051">保存新的保存的声音设置</string>
+    <string name="ID550052">新建保存的声音设置</string>
+    <string name="ID550053">保存的声音设置名称</string>
+    <string name="ID550054">重命名保存的声音设置</string>
+    <string name="ID550055">保存的声音设置详细信息</string>
+    <string name="ID550500">仅需一步即可应用高级数字信号处理。</string>
+    <string name="ID550501">使低频段特性更接近传统模拟放大器。</string>
+    <string name="ID550502">使低频回应更接近模拟放大器。</string>
+    <string name="ID550503">尽量减少歌曲之间的音量差异。</string>
+    <string name="ID550504">利用 AI 技术精确再现原本声源的频率响应和动态范围。</string>
+    <string name="ID550505">重现如同黑胶唱机般的温暖、丰富的声音。</string>
+    <string name="ID550506">声音调节已禁用。要启用，请关闭直接源。</string>
+    <string name="ID550507">当醇音技术＋ 打开时，其他声音调节设置不适用。</string>
+    <string name="ID550508">声音调节不适用于 USB 音频输出。</string>
+    <string name="ID550510">点按以切换为启用或禁用所有声音调节设置。</string>
+    <string name="ID550513">所有频段的设定值将返回 0。是否继续？</string>
+    <string name="ID550514">点按两次直接源切换可启用或禁用所有声音调节设置。</string>
+    <string name="ID550516">此设置不适用于蓝牙音频输出。</string>
+    <string name="ID550517">"正在输出蓝牙音频。
+更改直接源设置可调节音量。"</string>
+    <string name="ID550518">所有 PCM 信号均转换为 DSD 信号。</string>
+    <string name="ID550519">当 DSD 母带重制设置打开时，其他声音调节设置不适用。</string>
+    <string name="ID550520">保存当前声音调节设置。</string>
+    <string name="ID550521">通过保存的声音设置按钮保存当前声音调节设置。</string>
+    <string name="ID550522">将当前声音调节设置另存为保存的声音设置。</string>
+    <string name="ID550523">"保存的声音设置名称已更改。
+
+%s"</string>
+    <string name="ID550524">无法保存其他保存的声音设置。</string>
+    <string name="ID550525">"当 DSD 母带重制设置打开时，其他声音调节设置不适用。
+此设置不适用于蓝牙音频输出。"</string>
+    <string name="ID560000">搜索</string>
+    <string name="ID560001">库搜索</string>
+    <string name="ID560002">"搜索历史
+%s"</string>
+    <string name="ID560003">删除此搜索历史</string>
+    <string name="ID560004">删除全部搜索历史</string>
+    <string name="ID560005">"按歌曲标题的搜索结果
+%s"</string>
+    <string name="ID560006">"按专辑标题的搜索结果
+%s"</string>
+    <string name="ID560007">"按演出者名字的搜索结果
+%s"</string>
+    <string name="ID560008">搜索相关</string>
+    <string name="ID560501">分别按歌曲标题、专辑标题或演出者名字搜索。</string>
+    <string name="ID560502">是否确定要删除所有搜索历史？</string>
+    <string name="ID560503">已删除所有搜索历史。</string>
+    <string name="abc_action_bar_home_description">转到首页</string>
+    <string name="abc_action_bar_up_description">转到上一层级</string>
+    <string name="abc_action_menu_overflow_description">更多选项</string>
+    <string name="abc_action_mode_done">完成</string>
+    <string name="abc_activity_chooser_view_see_all">查看全部</string>
+    <string name="abc_activitychooserview_choose_application">选择应用</string>
+    <string name="abc_capital_off">关闭</string>
+    <string name="abc_capital_on">开启</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">Delete 键</string>
+    <string name="abc_menu_enter_shortcut_label">Enter 键</string>
+    <string name="abc_menu_function_shortcut_label">Fn+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">空格键</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">搜索…</string>
+    <string name="abc_searchview_description_clear">清除查询</string>
+    <string name="abc_searchview_description_query">搜索查询</string>
+    <string name="abc_searchview_description_search">搜索</string>
+    <string name="abc_searchview_description_submit">提交查询</string>
+    <string name="abc_searchview_description_voice">语音搜索</string>
+    <string name="abc_shareactionprovider_share_with">分享对象</string>
+    <string name="abc_shareactionprovider_share_with_application">与%s分享</string>
+    <string name="abc_toolbar_collapse_description">收起</string>
+    <string name="bottomsheet_action_collapse">收起底部动作条</string>
+    <string name="bottomsheet_action_expand">展开底部动作条</string>
+    <string name="bottomsheet_action_expand_halfway">展开到一半高度</string>
+    <string name="bottomsheet_drag_handle_clicked">拖动手柄被点按两次</string>
+    <string name="bottomsheet_drag_handle_content_description">拖动手柄</string>
+    <string name="call_notification_answer_action">接听</string>
+    <string name="call_notification_answer_video_action">视频通话</string>
+    <string name="call_notification_decline_action">拒接</string>
+    <string name="call_notification_hang_up_action">挂断</string>
+    <string name="call_notification_incoming_text">来电</string>
+    <string name="call_notification_ongoing_text">正在通话</string>
+    <string name="call_notification_screening_text">正在过滤来电</string>
+    <string name="character_counter_content_description">输入了 %1$d 个字符（上限为 %2$d 个）</string>
+    <string name="character_counter_overflowed_content_description">超出字符数限制（共 %1$d 个，上限为 %2$d 个）</string>
+    <string name="clear_text_end_icon_content_description">清除文字</string>
+    <string name="error_a11y_label">错误：无效</string>
+    <string name="error_icon_content_description">错误</string>
+    <string name="exposed_dropdown_menu_content_description">显示下拉菜单</string>
+    <string name="icon_content_description">对话框图标</string>
+    <string name="item_view_role_description">标签页</string>
+    <string name="m3_loading_indicator_content_description">正在加载</string>
+    <string name="material_clock_toggle_content_description">选择上午或下午</string>
+    <string name="material_hour_24h_suffix">%1$s 小时</string>
+    <string name="material_hour_selection">选择小时</string>
+    <string name="material_hour_suffix">%1$s 点</string>
+    <string name="material_minute_selection">选择分钟</string>
+    <string name="material_minute_suffix">%1$s 分</string>
+    <string name="material_slider_range_end">范围终点</string>
+    <string name="material_slider_range_start">范围起点</string>
+    <string name="material_slider_value">值</string>
+    <string name="material_timepicker_am">上午</string>
+    <string name="material_timepicker_clock_mode_description">切换到时钟模式来输入时间。</string>
+    <string name="material_timepicker_hour">小时</string>
+    <string name="material_timepicker_minute">分钟</string>
+    <string name="material_timepicker_pm">下午</string>
+    <string name="material_timepicker_select_time">选择时间</string>
+    <string name="material_timepicker_text_input_mode_description">切换到文字输入模式来输入时间。</string>
+    <string name="mtrl_badge_numberless_content_description">新通知</string>
+    <string name="mtrl_checkbox_state_description_checked">已选中</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">部分选中</string>
+    <string name="mtrl_checkbox_state_description_unchecked">未选中</string>
+    <string name="mtrl_chip_close_icon_content_description">移除%1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">有 %1$d 条以上的新通知</string>
+    <string name="mtrl_picker_a11y_next_month">转到下个月</string>
+    <string name="mtrl_picker_a11y_prev_month">转到上个月</string>
+    <string name="mtrl_picker_announce_current_range_selection">开始日期选择：%1$s – 结束日期选择：%2$s</string>
+    <string name="mtrl_picker_announce_current_selection">当前的选择是：%1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">无</string>
+    <string name="mtrl_picker_cancel">取消</string>
+    <string name="mtrl_picker_confirm">确定</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">请选择日期</string>
+    <string name="mtrl_picker_date_header_unselected">选定的日期</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">结束日期 %1$s</string>
+    <string name="mtrl_picker_invalid_format">格式无效。</string>
+    <string name="mtrl_picker_invalid_format_example">示例：%1$s</string>
+    <string name="mtrl_picker_invalid_format_use">使用：%1$s</string>
+    <string name="mtrl_picker_invalid_range">范围无效。</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">转到今年%1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">转到 %1$d 年</string>
+    <string name="mtrl_picker_out_of_range">不在允许的范围内：%1$s</string>
+    <string name="mtrl_picker_range_header_only_end_selected">开始日期 – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – 结束日期</string>
+    <string name="mtrl_picker_range_header_selected">%1$s - %2$s</string>
+    <string name="mtrl_picker_range_header_title">请选择范围</string>
+    <string name="mtrl_picker_range_header_unselected">开始日期 - 结束日期</string>
+    <string name="mtrl_picker_save">保存</string>
+    <string name="mtrl_picker_start_date_description">开始日期 %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">日期</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">结束日期</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">开始日期</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">y</string>
+    <string name="mtrl_picker_today_description">今天%1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">切换到日历输入模式</string>
+    <string name="mtrl_picker_toggle_to_day_selection">点按即可切换到日历视图</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">切换到文本字段输入模式</string>
+    <string name="mtrl_picker_toggle_to_year_selection">点按即可切换到年视图</string>
+    <string name="mtrl_picker_toggled_to_day_selection">已切换到日历视图</string>
+    <string name="mtrl_picker_toggled_to_year_selection">已切换到年份视图</string>
+    <string name="mtrl_timepicker_cancel">取消</string>
+    <string name="mtrl_timepicker_confirm">确定</string>
+    <string name="password_toggle_content_description">显示密码</string>
+    <string name="search_menu_title">搜索</string>
+    <string name="searchview_clear_text_content_description">清除文字</string>
+    <string name="searchview_navigation_content_description">返回</string>
+    <string name="side_sheet_accessibility_pane_title">侧边动作条</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+</resources>

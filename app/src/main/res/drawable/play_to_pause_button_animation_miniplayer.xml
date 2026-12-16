@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="20" android:drawable="@drawable/btn_audio_miniplayer_play_pause_normal_01" />
+    <item android:duration="20" android:drawable="@drawable/btn_audio_miniplayer_play_pause_normal_02" />
+    <item android:duration="20" android:drawable="@drawable/btn_audio_miniplayer_play_pause_normal_03" />
+    <item android:duration="20" android:drawable="@drawable/btn_audio_miniplayer_play_pause_normal_04" />
+    <item android:duration="20" android:drawable="@drawable/btn_audio_miniplayer_play_pause_normal_05" />
+    <item android:duration="20" android:drawable="@drawable/btn_audio_miniplayer_play_pause_normal_06" />
+    <item android:duration="20" android:drawable="@drawable/btn_audio_miniplayer_play_pause_normal_07" />
+    <item android:duration="20" android:drawable="@drawable/btn_audio_miniplayer_play_pause_normal_08" />
+    <item android:duration="20" android:drawable="@drawable/btn_audio_miniplayer_play_pause_normal_09" />
+    <item android:duration="20" android:drawable="@drawable/btn_audio_miniplayer_play_pause_normal_10" />
+    <item android:duration="20" android:drawable="@drawable/btn_audio_miniplayer_play_pause_normal_11" />
+    <item android:duration="20" android:drawable="@drawable/btn_audio_miniplayer_play_pause_normal_12" />
+    <item android:duration="20" android:drawable="@drawable/btn_audio_miniplayer_play_pause_normal_13" />
+    <item android:duration="20" android:drawable="@drawable/btn_audio_miniplayer_play_pause_normal_14" />
+    <item android:duration="20" android:drawable="@drawable/btn_audio_miniplayer_play_pause_normal_15" />
+    <item android:duration="20" android:drawable="@drawable/btn_audio_miniplayer_play_pause_normal_16" />
+    <item android:duration="20" android:drawable="@drawable/btn_audio_miniplayer_play_pause_normal_17" />
+    <item android:duration="20" android:drawable="@drawable/btn_audio_miniplayer_play_pause_normal_18" />
+    <item android:duration="20" android:drawable="@drawable/btn_audio_miniplayer_play_pause_normal_19" />
+</animation-list>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/detailed_info_settings" android:title="@string/ID500019" />
+    <item android:id="@id/detailed_info_add_playlist" android:title="@string/ID520024" />
+    <item android:id="@id/detailed_info_display_lyrics" android:title="@string/ID500062" />
+    <item android:id="@id/detailed_info_delete" android:title="@string/ID500016" />
+</menu>

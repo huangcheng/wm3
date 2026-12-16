@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="equalizer_pointer_padding_bottom">5</integer>
+    <integer name="equalizer_pointer_padding_top">5</integer>
+</resources>

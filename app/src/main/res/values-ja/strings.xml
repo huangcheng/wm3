@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ID500000">OK</string>
+    <string name="ID500001">キャンセル</string>
+    <string name="ID500002">はい</string>
+    <string name="ID500003">いいえ</string>
+    <string name="ID500004">オン</string>
+    <string name="ID500005">オフ</string>
+    <string name="ID500006">あり</string>
+    <string name="ID500007">なし</string>
+    <string name="ID500008">不明</string>
+    <string name="ID500009">-</string>
+    <string name="ID500010">--</string>
+    <string name="ID500011">----</string>
+    <string name="ID500013">---:--</string>
+    <string name="ID500014">/</string>
+    <string name="ID500015">:</string>
+    <string name="ID500016">削除</string>
+    <string name="ID500017">完了</string>
+    <string name="ID500018">閉じる</string>
+    <string name="ID500019">設定</string>
+    <string name="ID500020">オプション</string>
+    <string name="ID500021">曲の詳細情報</string>
+    <string name="ID500022">曲名</string>
+    <string name="ID500023">アーティスト</string>
+    <string name="ID500024">アルバムアーティスト</string>
+    <string name="ID500025">アルバム</string>
+    <string name="ID500026">ジャンル</string>
+    <string name="ID500027">リリース年</string>
+    <string name="ID500028">作曲者</string>
+    <string name="ID500029">トラック</string>
+    <string name="ID500030">ディスク</string>
+    <string name="ID500031">ファイル名</string>
+    <string name="ID500032">ファイルの場所</string>
+    <string name="ID500033">曲の長さ</string>
+    <string name="ID500034">歌詞データ</string>
+    <string name="ID500035">コーデック</string>
+    <string name="ID500036">ビットレート</string>
+    <string name="ID500037">サンプリング周波数</string>
+    <string name="ID500038">量子化ビット数</string>
+    <string name="ID500039">kbps</string>
+    <string name="ID500040">kHz</string>
+    <string name="ID500041">MHz</string>
+    <string name="ID500042">bit</string>
+    <string name="ID500043">VBR</string>
+    <string name="ID500044">MP3</string>
+    <string name="ID500045">AAC</string>
+    <string name="ID500046">WMA</string>
+    <string name="ID500047">LinearPCM</string>
+    <string name="ID500048">PCM</string>
+    <string name="ID500049">AIFF</string>
+    <string name="ID500050">FLAC</string>
+    <string name="ID500051">ALAC</string>
+    <string name="ID500052">Apple Lossless</string>
+    <string name="ID500053">DSD</string>
+    <string name="ID500054">APE</string>
+    <string name="ID500055">MQA</string>
+    <string name="ID500056">ハイレゾ</string>
+    <string name="ID500057">保存先ストレージ</string>
+    <string name="ID500058">内部ストレージ</string>
+    <string name="ID500059">SDカード</string>
+    <string name="ID500060">操作ガイド</string>
+    <string name="ID500061">%1$s kHz / %2$s bit</string>
+    <string name="ID500062">歌詞表示</string>
+    <string name="ID500064">設定をリセット</string>
+    <string name="ID500065">W.ミュージックについて</string>
+    <string name="ID500066">"Version %1$s
+©%2$s
+Sony Corporation"</string>
+    <string name="ID500067">その他</string>
+    <string name="ID500068">オート</string>
+    <string name="ID500069">W.ミュージック</string>
+    <string name="ID500072">調整</string>
+    <string name="ID500073">現在の設定を保存</string>
+    <string name="ID500074">保存先選択</string>
+    <string name="ID500077">ハイレゾ品質</string>
+    <string name="ID500082">TRACK %02d</string>
+    <string name="ID500098">%s</string>
+    <string name="ID500100">入力を消去</string>
+    <string name="ID500104">999+</string>
+    <string name="ID500105">次回から表示しない</string>
+    <string name="ID500106">このアルバムの収録曲</string>
+    <string name="ID500107">このアーティストのアルバム</string>
+    <string name="ID500108">ON</string>
+    <string name="ID500109">OFF</string>
+    <string name="ID500110">曲</string>
+    <string name="ID500111">アルバム</string>
+    <string name="ID500112">アーティスト</string>
+    <string name="ID500116">-----:--</string>
+    <string name="ID500117">ハイレゾ音源</string>
+    <string name="ID500118">CD音源相当</string>
+    <string name="ID500119">圧縮音源</string>
+    <string name="ID500120">読み込み中…</string>
+    <string name="ID500121">31</string>
+    <string name="ID500122">62</string>
+    <string name="ID500123">125</string>
+    <string name="ID500124">250</string>
+    <string name="ID500125">500</string>
+    <string name="ID500126">1K</string>
+    <string name="ID500127">2K</string>
+    <string name="ID500128">4K</string>
+    <string name="ID500129">8K</string>
+    <string name="ID500130">16K</string>
+    <string name="ID500131">ON</string>
+    <string name="ID500132">OFF</string>
+    <string name="ID500133">Hz</string>
+    <string name="ID500134">dB</string>
+    <string name="ID500135">プラス</string>
+    <string name="ID500136">マイナス</string>
+    <string name="ID500137">ストレージ選択</string>
+    <string name="ID500138">取り込みフォルダー</string>
+    <string name="ID500139">フォルダーの場所</string>
+    <string name="ID500140">フォルダーの詳細情報</string>
+    <string name="ID500500">"削除しますか？
+
+%s"</string>
+    <string name="ID500501">"削除しました。
+
+%s"</string>
+    <string name="ID500502">削除できません。</string>
+    <string name="ID500503">"以下の項目を削除します。よろしいですか？
+ご注意：
+削除中はSDカードを取り外さないでください。
+
+%s"</string>
+    <string name="ID500504">SDカードがありません。SDカードを挿入してください。</string>
+    <string name="ID500505">"お待ちください。
+
+ご注意：処理中に、電源オフをしないでください。"</string>
+    <string name="ID500506">歌詞データがありません。</string>
+    <string name="ID500507">歌詞データが読み込めません。</string>
+    <string name="ID500508">編集できないプレイリスト</string>
+    <string name="ID500511">"追加しました。
+
+%s"</string>
+    <string name="ID500515">"保存しました。
+
+%s"</string>
+    <string name="ID500516">"変更は保存されません。
+よろしいですか?"</string>
+    <string name="ID500517">"W.ミュージックの設定を初期状態に戻します。ライブラリーや音質設定は変更されません。
+実行しますか？"</string>
+    <string name="ID500518">W.ミュージックの設定をリセットしました。</string>
+    <string name="ID500524">"上書き保存しますか？
+
+%s"</string>
+    <string name="ID500525">"%s
+
+保存されている設定で、現在の設定を上書きします。
+よろしいですか？"</string>
+    <string name="ID500527">"音質設定を初期状態に戻します。保存済みのカスタム音質は変更されません。
+実行しますか？"</string>
+    <string name="ID500528">音質設定をリセットしました。</string>
+    <string name="ID500540">該当する項目は見つかりません。</string>
+    <string name="ID500541">お気に入りのアルバムをコンテキストメニューから追加できます。</string>
+    <string name="ID500542">お気に入りのプレイリストをコンテキストメニューから追加できます。</string>
+    <string name="ID500543">ダブルタップすると、W.ミュージックに移動します。</string>
+    <string name="ID500544">"読み込みました。
+
+%s"</string>
+    <string name="ID500547">"音質設定を初期状態に戻します。
+実行しますか？"</string>
+    <string name="ID510000">再生</string>
+    <string name="ID510001">一時停止</string>
+    <string name="ID510002">再生画面</string>
+    <string name="ID510005">再生画面にカセットテープを表示</string>
+    <string name="ID510006">前へ</string>
+    <string name="ID510007">次へ</string>
+    <string name="ID510008">再生</string>
+    <string name="ID510009">シャッフル</string>
+    <string name="ID510010">リピート</string>
+    <string name="ID510011">リピートオフ</string>
+    <string name="ID510012">1曲リピート</string>
+    <string name="ID510013">全曲リピート</string>
+    <string name="ID510014">再生範囲</string>
+    <string name="ID510015">全範囲を再生</string>
+    <string name="ID510016">選択範囲内を再生</string>
+    <string name="ID510017">カセットテープ画面で再生</string>
+    <string name="ID510019">DSDのUSB出力</string>
+    <string name="ID510020">DoP</string>
+    <string name="ID510021">DSD再生時のフィルター</string>
+    <string name="ID510022">スローロールオフ</string>
+    <string name="ID510023">シャープロールオフ</string>
+    <string name="ID510024">DSD再生時のゲイン</string>
+    <string name="ID510025">0 dB</string>
+    <string name="ID510026">-3 dB</string>
+    <string name="ID510029">USBオーディオ出力中</string>
+    <string name="ID510030">Bluetoothオーディオ出力中</string>
+    <string name="ID510031">"オン
+シャッフル"</string>
+    <string name="ID510032">"オフ
+シャッフル"</string>
+    <string name="ID510033">"操作ガイド
+再生画面"</string>
+    <string name="ID510039">ステレオミニ：</string>
+    <string name="ID510040">バランス標準：</string>
+    <string name="ID510043">このリストをシャッフルして再生</string>
+    <string name="ID510044">次に再生</string>
+    <string name="ID510045">再生時間</string>
+    <string name="ID510047">USB DAC</string>
+    <string name="ID510050">INPUT</string>
+    <string name="ID510051">No signal</string>
+    <string name="ID510052">入力がありません</string>
+    <string name="ID510500">ミニプレーヤーをダブルタップすると、再生画面に移動します。</string>
+    <string name="ID510502">スワイプで画面を切り替えられます。</string>
+    <string name="ID510503">選択した曲のリストを再生した後、次のリストを続けて再生します。</string>
+    <string name="ID510504">選択した曲のリストのみを再生します。</string>
+    <string name="ID510505">再生画面を表示中に一定の時間が経つと、カセットテープを表示します。</string>
+    <string name="ID510507">出力先デバイスの方式を自動判別して、DSD-RAWまたはPCMで出力します。</string>
+    <string name="ID510508">DSD 11.2 MHzの曲は出力されません。</string>
+    <string name="ID510511">DSD特有の柔らかさ、温かみのある音で、ボーカルの息遣いや弦楽器などの繊細な表現が楽しめます。</string>
+    <string name="ID510512">明瞭でアタック感、パワー感のあるエネルギッシュな音で、音楽のジャンルを問わず楽しめます。</string>
+    <string name="ID510513">PCMと同じレベルに設定します。曲によってはひずむ場合があります。</string>
+    <string name="ID510514">推奨のゲイン設定です。</string>
+    <string name="ID510515">再生できません。</string>
+    <string name="ID510516">再生できません。未対応の形式です。</string>
+    <string name="ID510517">再生できません。ファイルが存在しません。</string>
+    <string name="ID510518">カセットテープ表示中。ダブルタップすると再生画面に戻ります。</string>
+    <string name="ID510519">左右にスワイプすると画面を切り替えられます。</string>
+    <string name="ID510520">再生中の曲を削除しますか？</string>
+    <string name="ID510522">"上にスワイプすると、音質設定に移動します。
+下にスワイプすると、ライブラリートップに移動します。
+左にスワイプすると、お気に入りに移動します。
+右にスワイプすると、再生リストに移動します。"</string>
+    <string name="ID510523">"現在再生中の曲の次に再生します。
+
+%s"</string>
+    <string name="ID510524">CUEシートの再生中は、この操作はできません。</string>
+    <string name="ID510527">"再生デバイスとの接続が確認できません。
+接続時に表示されるUSBの設定画面で、［USB DAC］を選択してください。"</string>
+    <string name="ID510528">"USB DAC の音声がヘッドホン端子に出力できません。
+出力先を確認してください。"</string>
+    <string name="ID510529">"USB DAC機能を開始します。
+よろしいですか？"</string>
+    <string name="ID510530">"USB DAC機能を終了します。
+よろしいですか？"</string>
+    <string name="ID510531">再生ボタンエリアの左右スワイプで、前後の曲の頭出しができます。</string>
+    <string name="ID510532">"画面を上にスワイプすると、音質設定に移動します。
+画面を下にスワイプすると、ライブラリートップに移動します。
+再生ボタンエリア以外を左にスワイプすると、お気に入りに移動します。
+再生ボタンエリア以外を右にスワイプすると、再生リストに移動します。
+再生ボタンエリアを左にスワイプすると、次の曲を再生します。
+再生ボタンエリアを右にスワイプすると、前の曲を再生します。"</string>
+    <string name="ID520000">ライブラリートップ</string>
+    <string name="ID520001">All</string>
+    <string name="ID520002">All</string>
+    <string name="ID520003">etc.</string>
+    <string name="ID520004">全曲</string>
+    <string name="ID520005">追加順</string>
+    <string name="ID520006">フォルダー</string>
+    <string name="ID520007">CUEシート</string>
+    <string name="ID520008">ライブラリー</string>
+    <string name="ID520009">プレイリスト</string>
+    <string name="ID520010">再生リスト</string>
+    <string name="ID520022">★ お気に入り</string>
+    <string name="ID520024">プレイリストに追加</string>
+    <string name="ID520028">他のプレイリストに追加</string>
+    <string name="ID520030">このリストから削除</string>
+    <string name="ID520031">このリストから全削除</string>
+    <string name="ID520033">曲の並べ替え</string>
+    <string name="ID520034">表示項目の選択</string>
+    <string name="ID520035">表示項目をリセット</string>
+    <string name="ID520036">データベース更新</string>
+    <string name="ID520037">データベース再構築</string>
+    <string name="ID520038">データベース</string>
+    <string name="ID520039">データベース作成中</string>
+    <string name="ID520040">コンテキストメニュー</string>
+    <string name="ID520041">アーティストリストの表示切り替え</string>
+    <string name="ID520043">オプションメニュー</string>
+    <string name="ID520044">追加先選択</string>
+    <string name="ID520045">"追加済み
+お気に入り"</string>
+    <string name="ID520046">"未追加
+お気に入り"</string>
+    <string name="ID520047">"操作ガイド
+ライブラリートップ"</string>
+    <string name="ID520048">お気に入り</string>
+    <string name="ID520050">新しいプレイリスト</string>
+    <string name="ID520051">新規プレイリスト作成</string>
+    <string name="ID520052">プレイリストを全削除</string>
+    <string name="ID520053">プレイリスト名</string>
+    <string name="ID520054">プレイリスト名を変更</string>
+    <string name="ID520055">曲</string>
+    <string name="ID520056">アルバムの並べ替え</string>
+    <string name="ID520057">プレイリストの並べ替え</string>
+    <string name="ID520058">お気に入りの並べ替え</string>
+    <string name="ID520059">お気に入りに追加</string>
+    <string name="ID520060">再生リストの最後に追加</string>
+    <string name="ID520061">再生リストから全削除して追加</string>
+    <string name="ID520062">編集した再生リスト</string>
+    <string name="ID520063">"お気に入りの曲
+%s個"</string>
+    <string name="ID520064">"お気に入りのアルバム
+%s個"</string>
+    <string name="ID520065">"お気に入りのプレイリスト
+%s個"</string>
+    <string name="ID520066">フォルダーを追加</string>
+    <string name="ID520067">このフォルダーを追加</string>
+    <string name="ID520068">このフォルダーを削除</string>
+    <string name="ID520500">曲がありません。</string>
+    <string name="ID520501">曲がありません。接続したデバイスから転送、またはダウンロードしてください。</string>
+    <string name="ID520504">CUEシートがありません。</string>
+    <string name="ID520505">再生リストが空になりました。</string>
+    <string name="ID520506">"設定を有効にするために、データベースを更新しますか？
+
+ヒント：ライブラリートップのデータベース更新ボタンで、いつでも更新できます。"</string>
+    <string name="ID520507">データベースに異常があります。オプションメニューの「設定」からデータベース再構築を行ってください。</string>
+    <string name="ID520508">すべての項目を非表示にすることはできません。項目を1つ以上選択してください。</string>
+    <string name="ID520509">表示項目を初期状態に戻しますか？</string>
+    <string name="ID520510">"項目を長押しすると、並べ替えられます。
+USB DAC機能は、［USB DAC］をタップすると使用できます。"</string>
+    <string name="ID520511">データベース更新ボタンをタップすると、データベースを最新の状態にします。</string>
+    <string name="ID520512">データベースを更新しますか？</string>
+    <string name="ID520513">データベース更新を完了しました。</string>
+    <string name="ID520514">データベース再構築を完了しました。</string>
+    <string name="ID520515">データベースに異常があります。</string>
+    <string name="ID520516">"曲をデータベースに登録し直します。時間がかかる場合があります。
+実行しますか？"</string>
+    <string name="ID520517">お気に入りの曲を、再生画面のお気に入りボタンや曲のコンテキストメニューから追加できます。</string>
+    <string name="ID520518">オプションメニューやコンテキストメニューから曲を追加できます。</string>
+    <string name="ID520519">アーティスト名で分類して表示します。</string>
+    <string name="ID520520">アルバムアーティスト名で分類して表示します。</string>
+    <string name="ID520526">"更新できませんでした。
+
+%s"</string>
+    <string name="ID520528">リストにすでに追加されている曲です。再度追加しますか？</string>
+    <string name="ID520529">リストにすでに追加されている曲があります。未追加の曲のみを追加しますか？</string>
+    <string name="ID520530">リストにすでに追加されている曲を含む、すべての曲を追加しますか？</string>
+    <string name="ID520531">"削除しました。
+
+%s"</string>
+    <string name="ID520532">"リストから曲をすべて削除しますか？
+
+%s"</string>
+    <string name="ID520533">"リストから曲をすべて削除しました。
+
+%s"</string>
+    <string name="ID520534">CUEシートの曲には、この操作はできません。</string>
+    <string name="ID520535">曲をデータベースに登録し直します。</string>
+    <string name="ID520536">データベースを最新の状態にします。</string>
+    <string name="ID520537">"リストに追加しようとしている曲は、すべてすでに追加済みです。
+すべての曲を再度追加しますか？"</string>
+    <string name="ID520538">データベース更新ボタンをダブルタップすると、データベースを最新の状態にします。</string>
+    <string name="ID520539">"ライブラリートップから、各機能が使用できます。
+項目を長押しすると、並べ替えられます。
+USB DAC機能は［USB DAC］をダブルタップすると有効になります。"</string>
+    <string name="ID520540">"プレイリストを作成しました。
+
+%s"</string>
+    <string name="ID520541">これ以上プレイリストを作成できません。</string>
+    <string name="ID520542">プレイリストをすべて削除しますか？</string>
+    <string name="ID520543">プレイリストをすべて削除しました。</string>
+    <string name="ID520544">プレイリスト名を変更しました。</string>
+    <string name="ID520545">オプションメニューからプレイリストを追加できます。</string>
+    <string name="ID520546">"すでにお気に入りに追加されています。
+
+%s"</string>
+    <string name="ID520547">"パソコンから転送したプレイリストは編集できません。
+
+ヒント：
+このプレイリストをW.ミュージックのプレイリストに追加すると編集できます。詳細はヘルプガイドをご覧ください。"</string>
+    <string name="ID520548">"再生リストの最後に追加しました。
+
+%s"</string>
+    <string name="ID520549">"再生リストの項目をすべて削除して追加しました。
+
+%s"</string>
+    <string name="ID520550">お気に入り曲のリストからすべて削除しますか？</string>
+    <string name="ID520551">お気に入りアルバムのリストからすべて削除しますか？</string>
+    <string name="ID520552">お気に入りプレイリストのリストからすべて削除しますか？</string>
+    <string name="ID520553">お気に入り曲をすべて削除しました。</string>
+    <string name="ID520554">お気に入りアルバムをすべて削除しました。</string>
+    <string name="ID520555">お気に入りプレイリストをすべて削除しました。</string>
+    <string name="ID520556">"取り込みフォルダーに追加しますか？
+
+内部ストレージ
+
+%s"</string>
+    <string name="ID520557">これ以上追加できません。</string>
+    <string name="ID520558">8階層を超えるフォルダーは取り込めません。</string>
+    <string name="ID520559">"取り込みフォルダーから削除しますか？
+
+%s"</string>
+    <string name="ID520560">項目を長押しすると、並べ替えられます。</string>
+    <string name="ID520561">"ライブラリートップから、各機能が使用できます。
+項目を長押しすると、並べ替えられます。"</string>
+    <string name="ID520562">データベースに取り込むフォルダーを設定します。</string>
+    <string name="ID520563">"すでに追加されています。
+
+%s"</string>
+    <string name="ID520564">"取り込みフォルダーに追加しますか？
+
+SDカード
+
+%s"</string>
+    <string name="ID540505">W.ミュージックを使用するには、本機内のファイルへのアクセスをW.ミュージックに許可する必要があります。</string>
+    <string name="ID550001">音質設定</string>
+    <string name="ID550002">音質設定について</string>
+    <string name="ID550003">音質設定をリセット</string>
+    <string name="ID550004">"操作ガイド
+音質設定"</string>
+    <string name="ID550005">カスタム音質</string>
+    <string name="ID550006">カスタム音質1</string>
+    <string name="ID550007">カスタム音質2</string>
+    <string name="ID550008">カスタム音質3</string>
+    <string name="ID550009">ソースダイレクト</string>
+    <string name="ID550011">ソースダイレクト：オン</string>
+    <string name="ID550013">ClearAudio+</string>
+    <string name="ID550015">イコライザー</string>
+    <string name="ID550016">イコライザー調整</string>
+    <string name="ID550017">プリセット</string>
+    <string name="ID550018">プリセット選択</string>
+    <string name="ID550019">オフ</string>
+    <string name="ID550020">フラット</string>
+    <string name="ID550021">ボーカル</string>
+    <string name="ID550022">メロウ</string>
+    <string name="ID550023">エキサイティング</string>
+    <string name="ID550024">ブライト</string>
+    <string name="ID550025">リラックス</string>
+    <string name="ID550026">カスタム1</string>
+    <string name="ID550027">カスタム2</string>
+    <string name="ID550028">DCフェーズリニアライザー</string>
+    <string name="ID550029">タイプ</string>
+    <string name="ID550030">タイプ選択</string>
+    <string name="ID550031">タイプA LOW</string>
+    <string name="ID550032">タイプA STANDARD</string>
+    <string name="ID550033">タイプA HIGH</string>
+    <string name="ID550034">タイプB LOW</string>
+    <string name="ID550035">タイプB STANDARD</string>
+    <string name="ID550036">タイプB HIGH</string>
+    <string name="ID550037">ダイナミックノーマライザー</string>
+    <string name="ID550038">DSEE Ultimate™</string>
+    <string name="ID550039">バイナルプロセッサー</string>
+    <string name="ID550040">スタンダード</string>
+    <string name="ID550041">ターンテーブル</string>
+    <string name="ID550042">アームレゾナンス</string>
+    <string name="ID550043">サーフェイスノイズ</string>
+    <string name="ID550044">DIRECT</string>
+    <string name="ID550046">DSDリマスタリング</string>
+    <string name="ID550049">カスタム音質の読み込み</string>
+    <string name="ID550050">カスタム音質の保存</string>
+    <string name="ID550051">新規カスタム音質保存</string>
+    <string name="ID550052">新しいカスタム音質</string>
+    <string name="ID550053">カスタム音質名</string>
+    <string name="ID550054">カスタム音質名を変更</string>
+    <string name="ID550055">カスタム音質の詳細情報</string>
+    <string name="ID550056">ノーマル</string>
+    <string name="ID550057">ライト</string>
+    <string name="ID550058">バランス</string>
+    <string name="ID550059">ディープ</string>
+    <string name="ID550060" />
+    <string name="ID550061">ライトなモードです</string>
+    <string name="ID550062">バランスなモードです</string>
+    <string name="ID550063">ディープなモードです</string>
+    <string name="ID550064">Create new saved sound settings</string>
+    <string name="ID550500">デジタル信号処理技術の効果を、一回の操作で簡単に設定できる機能です。</string>
+    <string name="ID550501">低域の位相特性を伝統的なアナログアンプの特性に近づけます。</string>
+    <string name="ID550502">低域をアナログアンプのような特性に近づけます。</string>
+    <string name="ID550503">曲どうしの音量レベルを揃えます。</string>
+    <string name="ID550504">圧縮により失われた音源本来の周波数特性とダイナミックレンジをAI技術で高精度に再現します。</string>
+    <string name="ID550505">アナログレコードによる豊かな再生音を再現します。</string>
+    <string name="ID550506">音質設定が無効です。有効にするにはソースダイレクトをオフにしてください。</string>
+    <string name="ID550507">ClearAudio+がオンのときは、他の音質設定は無効です。</string>
+    <string name="ID550508">USBオーディオ出力中は、音質設定が無効になります。</string>
+    <string name="ID550510">すべての音質設定の有効/無効を切り替えられます。</string>
+    <string name="ID550513">すべての周波数帯の設定値を0に戻します。よろしいですか？</string>
+    <string name="ID550514">ソースダイレクトスイッチをダブルタップすると、すべての音質設定の有効/無効を切り替えられます。</string>
+    <string name="ID550516">Bluetoothオーディオ出力中は、この設定は無効になります。</string>
+    <string name="ID550517">"Bluetoothオーディオの出力中です。
+ソースダイレクトの設定を切り替えると、音量が変更されます。"</string>
+    <string name="ID550518">すべてのPCM信号をDSD信号に変換します。</string>
+    <string name="ID550519">DSDリマスタリングがオンのときは、他の音質設定は無効です。</string>
+    <string name="ID550520">現在の音質設定を保存できます。</string>
+    <string name="ID550521">カスタム音質ボタンから、現在の音質設定を保存できます。</string>
+    <string name="ID550522">現在の音質設定をカスタム音質に保存できます。</string>
+    <string name="ID550523">"カスタム音質名を変更しました。
+
+%s"</string>
+    <string name="ID550524">これ以上カスタム音質を保存できません。</string>
+    <string name="ID550525">"DSDリマスタリングがオンのときは、他の音質設定は無効です。
+Bluetoothオーディオの出力中は、この設定は無効です。"</string>
+    <string name="ID560000">検索</string>
+    <string name="ID560001">ライブラリー検索</string>
+    <string name="ID560002">"検索履歴
+%s"</string>
+    <string name="ID560003">この履歴を削除</string>
+    <string name="ID560004">検索履歴を全削除</string>
+    <string name="ID560005">"曲名の検索結果
+%s個"</string>
+    <string name="ID560006">"アルバム名の検索結果
+%s個"</string>
+    <string name="ID560007">"アーティスト名の検索結果
+%s個"</string>
+    <string name="ID560008">関連検索</string>
+    <string name="ID560501">曲名やアルバム名、またはアーティスト名で検索できます。</string>
+    <string name="ID560502">検索履歴をすべて削除しますか？</string>
+    <string name="ID560503">検索履歴をすべて削除しました。</string>
+    <string name="abc_action_bar_home_description">ホームに戻る</string>
+    <string name="abc_action_bar_up_description">前に戻る</string>
+    <string name="abc_action_menu_overflow_description">その他のオプション</string>
+    <string name="abc_action_mode_done">完了</string>
+    <string name="abc_activity_chooser_view_see_all">すべて表示</string>
+    <string name="abc_activitychooserview_choose_application">アプリの選択</string>
+    <string name="abc_capital_off">OFF</string>
+    <string name="abc_capital_on">ON</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">Delete</string>
+    <string name="abc_menu_enter_shortcut_label">Enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">Space</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">検索…</string>
+    <string name="abc_searchview_description_clear">検索キーワードを削除</string>
+    <string name="abc_searchview_description_query">検索キーワード</string>
+    <string name="abc_searchview_description_search">検索</string>
+    <string name="abc_searchview_description_submit">検索キーワードを送信</string>
+    <string name="abc_searchview_description_voice">音声検索</string>
+    <string name="abc_shareactionprovider_share_with">共有</string>
+    <string name="abc_shareactionprovider_share_with_application">%sと共有</string>
+    <string name="abc_toolbar_collapse_description">折りたたむ</string>
+    <string name="bottomsheet_action_collapse">ボトムシートを閉じる</string>
+    <string name="bottomsheet_action_expand">ボトムシートを開く</string>
+    <string name="bottomsheet_action_expand_halfway">下半分を展開</string>
+    <string name="bottomsheet_drag_handle_clicked">ドラッグ ハンドルをダブルタップしました</string>
+    <string name="bottomsheet_drag_handle_content_description">ドラッグ ハンドル</string>
+    <string name="call_notification_answer_action">応答</string>
+    <string name="call_notification_answer_video_action">ビデオ</string>
+    <string name="call_notification_decline_action">拒否</string>
+    <string name="call_notification_hang_up_action">通話終了</string>
+    <string name="call_notification_incoming_text">着信</string>
+    <string name="call_notification_ongoing_text">通話中</string>
+    <string name="call_notification_screening_text">着信をスクリーニング中</string>
+    <string name="character_counter_content_description">入力済み文字数: %1$d/%2$d</string>
+    <string name="character_counter_overflowed_content_description">文字数制限を超えています（%1$d/%2$d 文字）</string>
+    <string name="clear_text_end_icon_content_description">テキストを消去</string>
+    <string name="error_a11y_label">エラー: 無効</string>
+    <string name="error_icon_content_description">エラー</string>
+    <string name="exposed_dropdown_menu_content_description">プルダウン メニューを表示</string>
+    <string name="icon_content_description">ダイアログ アイコン</string>
+    <string name="item_view_role_description">タブ</string>
+    <string name="m3_loading_indicator_content_description">読み込んでいます</string>
+    <string name="material_clock_toggle_content_description">午前または午後を選択</string>
+    <string name="material_hour_24h_suffix">%1$s時</string>
+    <string name="material_hour_selection">時を選択</string>
+    <string name="material_hour_suffix">%1$s時</string>
+    <string name="material_minute_selection">分を選択</string>
+    <string name="material_minute_suffix">%1$s分</string>
+    <string name="material_slider_range_end">範囲の末尾</string>
+    <string name="material_slider_range_start">範囲の先頭</string>
+    <string name="material_slider_value">値</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">時刻を時計で入力するモードに切り替えます。</string>
+    <string name="material_timepicker_hour">時</string>
+    <string name="material_timepicker_minute">分</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">時刻を選択</string>
+    <string name="material_timepicker_text_input_mode_description">時刻をテキストで入力するモードに切り替えます。</string>
+    <string name="mtrl_badge_numberless_content_description">新しい通知</string>
+    <string name="mtrl_checkbox_state_description_checked">オン</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">一部オン</string>
+    <string name="mtrl_checkbox_state_description_unchecked">オフ</string>
+    <string name="mtrl_chip_close_icon_content_description">%1$s を削除します</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">%1$d 件以上の新しい通知</string>
+    <string name="mtrl_picker_a11y_next_month">翌月に変更</string>
+    <string name="mtrl_picker_a11y_prev_month">前月に変更</string>
+    <string name="mtrl_picker_announce_current_range_selection">開始日を選択: %1$s – 終了日を選択: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">現在の選択: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">なし</string>
+    <string name="mtrl_picker_cancel">キャンセル</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">日付を選択してください</string>
+    <string name="mtrl_picker_date_header_unselected">選択した日付</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">終了日 %1$s</string>
+    <string name="mtrl_picker_invalid_format">形式が無効です。</string>
+    <string name="mtrl_picker_invalid_format_example">例: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">使用: %1$s</string>
+    <string name="mtrl_picker_invalid_range">範囲が無効です。</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">現在の年（%1$d）に移動</string>
+    <string name="mtrl_picker_navigate_to_year_description">%1$d 年に移動</string>
+    <string name="mtrl_picker_out_of_range">範囲外: %1$s</string>
+    <string name="mtrl_picker_range_header_only_end_selected">開始日～%1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s～終了日</string>
+    <string name="mtrl_picker_range_header_selected">%1$s～%2$s</string>
+    <string name="mtrl_picker_range_header_title">期間を選択してください</string>
+    <string name="mtrl_picker_range_header_unselected">開始日～終了日</string>
+    <string name="mtrl_picker_save">保存</string>
+    <string name="mtrl_picker_start_date_description">開始日 %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">日付</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">終了日</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">開始日</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">y</string>
+    <string name="mtrl_picker_today_description">今日（%1$s）</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">カレンダー入力モードに切り替え</string>
+    <string name="mtrl_picker_toggle_to_day_selection">タップするとカレンダー表示に切り替わります</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">テキスト入力モードに切り替え</string>
+    <string name="mtrl_picker_toggle_to_year_selection">タップすると年表示に切り替わります</string>
+    <string name="mtrl_picker_toggled_to_day_selection">カレンダー表示に切り替えました</string>
+    <string name="mtrl_picker_toggled_to_year_selection">年表示に切り替えました</string>
+    <string name="mtrl_timepicker_cancel">キャンセル</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="password_toggle_content_description">パスワードを表示</string>
+    <string name="search_menu_title">検索</string>
+    <string name="searchview_clear_text_content_description">テキストを消去</string>
+    <string name="searchview_navigation_content_description">戻る</string>
+    <string name="side_sheet_accessibility_pane_title">サイドシート</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+</resources>

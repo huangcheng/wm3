@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/transition_settings" android:title="@string/ID500019" />
+    <item android:id="@id/edit_order_track" android:title="@string/ID520058" />
+    <item android:id="@id/add_all_playlist" android:title="@string/ID520024" />
+    <item android:id="@id/add_next_track_sequence" android:title="@string/ID510044" />
+    <item android:id="@id/add_last_track_sequence" android:title="@string/ID520060" />
+    <item android:id="@id/clear_and_add_track_sequence" android:title="@string/ID520061" />
+    <item android:id="@id/remove_all" android:title="@string/ID520031" />
+</menu>

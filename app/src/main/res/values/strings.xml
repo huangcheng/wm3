@@ -1,0 +1,673 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ID500000">OK</string>
+    <string name="ID500001">Cancel</string>
+    <string name="ID500002">Yes</string>
+    <string name="ID500003">No</string>
+    <string name="ID500004">On</string>
+    <string name="ID500005">Off</string>
+    <string name="ID500006">Available</string>
+    <string name="ID500007">None</string>
+    <string name="ID500008">Unknown</string>
+    <string name="ID500009">-</string>
+    <string name="ID500010">--</string>
+    <string name="ID500011">----</string>
+    <string name="ID500013">---:--</string>
+    <string name="ID500014">/</string>
+    <string name="ID500015">:</string>
+    <string name="ID500016">Delete</string>
+    <string name="ID500017">Done</string>
+    <string name="ID500018">Close</string>
+    <string name="ID500019">Settings</string>
+    <string name="ID500020">Options</string>
+    <string name="ID500021">Detailed song information</string>
+    <string name="ID500022">Title</string>
+    <string name="ID500023">Artist</string>
+    <string name="ID500024">Album artist</string>
+    <string name="ID500025">Album</string>
+    <string name="ID500026">Genre</string>
+    <string name="ID500027">Release year</string>
+    <string name="ID500028">Composer</string>
+    <string name="ID500029">Track</string>
+    <string name="ID500030">Disc</string>
+    <string name="ID500031">File name</string>
+    <string name="ID500032">File location</string>
+    <string name="ID500033">Length</string>
+    <string name="ID500034">Lyrics data</string>
+    <string name="ID500035">Codec</string>
+    <string name="ID500036">Bit rate</string>
+    <string name="ID500037">Sample rate</string>
+    <string name="ID500038">Bit depth</string>
+    <string name="ID500039">kbps</string>
+    <string name="ID500040">kHz</string>
+    <string name="ID500041">MHz</string>
+    <string name="ID500042">bit</string>
+    <string name="ID500043">VBR</string>
+    <string name="ID500044">MP3</string>
+    <string name="ID500045">AAC</string>
+    <string name="ID500046">WMA</string>
+    <string name="ID500047">LinearPCM</string>
+    <string name="ID500048">PCM</string>
+    <string name="ID500049">AIFF</string>
+    <string name="ID500050">FLAC</string>
+    <string name="ID500051">ALAC</string>
+    <string name="ID500052">Apple Lossless</string>
+    <string name="ID500053">DSD</string>
+    <string name="ID500054">APE</string>
+    <string name="ID500055">MQA</string>
+    <string name="ID500056">Hi-Res</string>
+    <string name="ID500057">Storage location</string>
+    <string name="ID500058">Internal storage</string>
+    <string name="ID500059">SD card</string>
+    <string name="ID500060">Operation guide</string>
+    <string name="ID500061">%1$s kHz / %2$s bit</string>
+    <string name="ID500062">Display lyrics</string>
+    <string name="ID500064">Reset settings</string>
+    <string name="ID500065">About Music player</string>
+    <string name="ID500066">"Version %1$s
+©%2$s
+Sony Corporation"</string>
+    <string name="ID500067">Other</string>
+    <string name="ID500068">Auto</string>
+    <string name="ID500069">Music player</string>
+    <string name="ID500072">Adjust</string>
+    <string name="ID500073">Save current settings</string>
+    <string name="ID500074">Choose where to save</string>
+    <string name="ID500077">High-Resolution quality</string>
+    <string name="ID500082">TRACK %02d</string>
+    <string name="ID500098">%s</string>
+    <string name="ID500100">Clear input</string>
+    <string name="ID500104">999+</string>
+    <string name="ID500105">"Don't show again"</string>
+    <string name="ID500106">Songs on this album</string>
+    <string name="ID500107">Albums by this artist</string>
+    <string name="ID500108">ON</string>
+    <string name="ID500109">OFF</string>
+    <string name="ID500110">Songs</string>
+    <string name="ID500111">Albums</string>
+    <string name="ID500112">Artists</string>
+    <string name="ID500116">-----:--</string>
+    <string name="ID500117">Hi-Res</string>
+    <string name="ID500118">CD quality</string>
+    <string name="ID500119">Compressed</string>
+    <string name="ID500120">Loading…</string>
+    <string name="ID500121">31</string>
+    <string name="ID500122">62</string>
+    <string name="ID500123">125</string>
+    <string name="ID500124">250</string>
+    <string name="ID500125">500</string>
+    <string name="ID500126">1K</string>
+    <string name="ID500127">2K</string>
+    <string name="ID500128">4K</string>
+    <string name="ID500129">8K</string>
+    <string name="ID500130">16K</string>
+    <string name="ID500131">On</string>
+    <string name="ID500132">Off</string>
+    <string name="ID500133">Hz</string>
+    <string name="ID500134">dB</string>
+    <string name="ID500135">Increase</string>
+    <string name="ID500136">Decrease</string>
+    <string name="ID500137">Select storage</string>
+    <string name="ID500138">Folders to be imported</string>
+    <string name="ID500139">Folder location</string>
+    <string name="ID500140">Detailed folder information</string>
+    <string name="ID500500">"Delete?
+
+%s"</string>
+    <string name="ID500501">"Deleted.
+
+%s"</string>
+    <string name="ID500502">Cannot delete.</string>
+    <string name="ID500503">"Are you sure you want to delete the item below?
+Note:
+Do not remove the SD card during deletion.
+
+%s"</string>
+    <string name="ID500504">No SD card. Insert an SD card.</string>
+    <string name="ID500505">"Please wait.
+
+Note:
+Do not power off during the process."</string>
+    <string name="ID500506">Lyrics data not available.</string>
+    <string name="ID500507">Lyrics data unreadable.</string>
+    <string name="ID500508">Not editable</string>
+    <string name="ID500511">"Added.
+
+%s"</string>
+    <string name="ID500515">"Saved.
+
+%s"</string>
+    <string name="ID500516">"Your changes will not be saved.
+Do you want to continue?"</string>
+    <string name="ID500517">"This will restore the settings in Music player to their initial state. Library and Sound adjustment will not be changed.
+Proceed?"</string>
+    <string name="ID500518">The settings in Music player have been reset.</string>
+    <string name="ID500524">"Replace?
+
+%s"</string>
+    <string name="ID500525">"%s
+
+Overwrite the saved settings with the current settings.
+Do you want to continue?"</string>
+    <string name="ID500527">"This will restore Sound adjustment to its initial state. Saved sound settings will not be changed.
+Proceed?"</string>
+    <string name="ID500528">Sound adjustment has been reset.</string>
+    <string name="ID500540">No matching items found.</string>
+    <string name="ID500541">Add your favorite albums from the context menu.</string>
+    <string name="ID500542">Add your favorite playlists from the context menu.</string>
+    <string name="ID500543">Double-tap to move to Music player.</string>
+    <string name="ID500544">"Loading completed.
+
+%s"</string>
+    <string name="ID500547">"This will restore Sound adjustment to its initial state.
+Proceed?"</string>
+    <string name="ID510000">Play</string>
+    <string name="ID510001">Pause</string>
+    <string name="ID510002">Playback screen</string>
+    <string name="ID510005">Display tape playback screen</string>
+    <string name="ID510006">Previous</string>
+    <string name="ID510007">Next</string>
+    <string name="ID510008">Playback</string>
+    <string name="ID510009">Shuffle</string>
+    <string name="ID510010">Repeat</string>
+    <string name="ID510011">Repeat off</string>
+    <string name="ID510012">Repeat 1 song</string>
+    <string name="ID510013">Repeat all</string>
+    <string name="ID510014">Playback range</string>
+    <string name="ID510015">All range</string>
+    <string name="ID510016">Selected range</string>
+    <string name="ID510017">Play on cassette tape screen</string>
+    <string name="ID510019">USB output for DSD</string>
+    <string name="ID510020">DoP</string>
+    <string name="ID510021">Filtering during DSD playback</string>
+    <string name="ID510022">Slow roll-off</string>
+    <string name="ID510023">Sharp roll-off</string>
+    <string name="ID510024">Gain during DSD playback</string>
+    <string name="ID510025">0 dB</string>
+    <string name="ID510026">-3 dB</string>
+    <string name="ID510029">USB audio output</string>
+    <string name="ID510030">Bluetooth audio output</string>
+    <string name="ID510031">"On
+Shuffle"</string>
+    <string name="ID510032">"Off
+Shuffle"</string>
+    <string name="ID510033">"Operation guide
+Playback screen"</string>
+    <string name="ID510039">Stereo mini:</string>
+    <string name="ID510040">Balanced standard:</string>
+    <string name="ID510043">Play this list in shuffle mode</string>
+    <string name="ID510044">Play next</string>
+    <string name="ID510045">Audio played</string>
+    <string name="ID510047">USB DAC</string>
+    <string name="ID510050">INPUT</string>
+    <string name="ID510051">No signal</string>
+    <string name="ID510052">No input</string>
+    <string name="ID510500">Double-tap the mini player to move to the playback screen.</string>
+    <string name="ID510502">Swipe to move between screens.</string>
+    <string name="ID510503">Continue with the next list after finishing the list that includes the selected song.</string>
+    <string name="ID510504">Only the list that includes the selected song is played.</string>
+    <string name="ID510505">Display the cassette tape after a certain period of time when displaying the playback screen.</string>
+    <string name="ID510507">Automatically selects DSD-RAW or PCM based on output device.</string>
+    <string name="ID510508">Cannot output a DSD-format song with a 11.2 MHz sample rate.</string>
+    <string name="ID510511">Good for highly expressive music, such as breathy vocals or strings, to get the uniquely warm DSD sound.</string>
+    <string name="ID510512">Good for more energetic music, regardless of genre, to hear full sound with sharp attack.</string>
+    <string name="ID510513">Set to the same level as PCM. This may cause distortion on some songs.</string>
+    <string name="ID510514">Recommended gain setting</string>
+    <string name="ID510515">Cannot play.</string>
+    <string name="ID510516">Cannot play; file format is not supported.</string>
+    <string name="ID510517">Cannot play; the file does not exist.</string>
+    <string name="ID510518">The cassette tape is displayed. Double-tap to go back to the playback screen.</string>
+    <string name="ID510519">Swipe left or right to move between screens.</string>
+    <string name="ID510520">Are you sure you want to delete the song currently playing?</string>
+    <string name="ID510522">"Swipe up to move to the Sound adjustment screen.
+Swipe down to move to the Library top screen.
+Swipe left to move to the Favorites screen.
+Swipe right to move to the Play queue screen."</string>
+    <string name="ID510523">"This will be played after the song currently playing.
+
+%s"</string>
+    <string name="ID510524">Cannot perform this operation during CUE sheet playback.</string>
+    <string name="ID510527">"Connection with playback device could not be confirmed.
+Select USB DAC in the USB settings displayed while trying to connect."</string>
+    <string name="ID510528">"Cannot output the USB DAC audio to headphones jack.
+Check the output destination."</string>
+    <string name="ID510529">Do you want to turn on the USB DAC function?</string>
+    <string name="ID510530">Do you want to turn off the USB DAC function?</string>
+    <string name="ID510531">Swipe left or right on playback-button area to go to previous or next song.</string>
+    <string name="ID510532">"Swipe up on the screen to move to the Sound adjustment screen.
+Swipe down on the screen to move to the Library top screen.
+Swipe left outside of the playback-button area to move to the Favorites screen.
+Swipe right outside of the playback-button area to move to the Play queue screen.
+Swipe left on the playback-button area to play the next song.
+Swipe right on the playback-button area to play the previous song."</string>
+    <string name="ID520000">Library top</string>
+    <string name="ID520001">All</string>
+    <string name="ID520002">All</string>
+    <string name="ID520003">etc.</string>
+    <string name="ID520004">All songs</string>
+    <string name="ID520005">Newest to oldest</string>
+    <string name="ID520006">Folder</string>
+    <string name="ID520007">CUE sheets</string>
+    <string name="ID520008">Library</string>
+    <string name="ID520009">Playlists</string>
+    <string name="ID520010">Play queue</string>
+    <string name="ID520022">★ Favorites</string>
+    <string name="ID520024">Add to playlist</string>
+    <string name="ID520028">Add to another playlist</string>
+    <string name="ID520030">Remove from this list</string>
+    <string name="ID520031">Remove all</string>
+    <string name="ID520033">Edit song order</string>
+    <string name="ID520034">Select items to display</string>
+    <string name="ID520035">Reset display item settings</string>
+    <string name="ID520036">Update database</string>
+    <string name="ID520037">Rebuild database</string>
+    <string name="ID520038">Database</string>
+    <string name="ID520039">Creating database</string>
+    <string name="ID520040">Context menu</string>
+    <string name="ID520041">Artist list display</string>
+    <string name="ID520043">Option menu</string>
+    <string name="ID520044">Select list to add to</string>
+    <string name="ID520045">"Added
+Favorites"</string>
+    <string name="ID520046">"Not added
+Favorites"</string>
+    <string name="ID520047">"Operation guide
+Library top"</string>
+    <string name="ID520048">Favorites</string>
+    <string name="ID520050">New playlist</string>
+    <string name="ID520051">Create new playlist</string>
+    <string name="ID520052">Delete all playlists</string>
+    <string name="ID520053">Playlist name</string>
+    <string name="ID520054">Rename playlist</string>
+    <string name="ID520055">Song</string>
+    <string name="ID520056">Edit album order</string>
+    <string name="ID520057">Edit playlist order</string>
+    <string name="ID520058">Edit Favorites order</string>
+    <string name="ID520059">Add to Favorites</string>
+    <string name="ID520060">Add to the end of Play queue</string>
+    <string name="ID520061">Empty Play queue and add</string>
+    <string name="ID520062">Edited Play queue</string>
+    <string name="ID520063">"Songs in Favorites
+%s"</string>
+    <string name="ID520064">"Albums in Favorites
+%s"</string>
+    <string name="ID520065">"Playlists in Favorites
+%s"</string>
+    <string name="ID520066">Add folder</string>
+    <string name="ID520067">Add this folder</string>
+    <string name="ID520068">Remove this folder</string>
+    <string name="ID520500">No songs available.</string>
+    <string name="ID520501">No songs available. Transfer songs from the connected device or download songs.</string>
+    <string name="ID520504">No CUE sheets available.</string>
+    <string name="ID520505">The Play queue is empty.</string>
+    <string name="ID520506">"To enable this setting, do you want to update the database?
+
+Tip: You can update from the Update database button on the Library top screen at any time."</string>
+    <string name="ID520507">Database error encountered. Please rebuild database from Settings on the Option menu.</string>
+    <string name="ID520508">Cannot hide all items. Select one or more items.</string>
+    <string name="ID520509">Do you want to restore the display item settings to their initial state?</string>
+    <string name="ID520510">"To change the order of items, tap and hold an item.
+Tap USB DAC to use the USB DAC feature."</string>
+    <string name="ID520511">Tap the Update database button to update the database.</string>
+    <string name="ID520512">Are you sure you want to update the database?</string>
+    <string name="ID520513">Database updated.</string>
+    <string name="ID520514">Database rebuilt.</string>
+    <string name="ID520515">Database error encountered.</string>
+    <string name="ID520516">"Rebuild the database of songs. This may take a long time.
+Proceed?"</string>
+    <string name="ID520517">Add songs with the Favorites button on the playback screen or the via context menu for each song.</string>
+    <string name="ID520518">Add songs from the Option menu or from the context menu.</string>
+    <string name="ID520519">Sort by song artist.</string>
+    <string name="ID520520">Sort by album artist.</string>
+    <string name="ID520526">"Could not update.
+
+%s"</string>
+    <string name="ID520528">This song has already been added to the list. Do you want to add it again?</string>
+    <string name="ID520529">Some of these songs have already been added to the list. Do you want to add only the songs that are not on the list?</string>
+    <string name="ID520530">Do you want to add all songs, including the ones that have already been added to the list?</string>
+    <string name="ID520531">"Removed.
+
+%s"</string>
+    <string name="ID520532">"Are you sure you want to remove all songs from the list?
+
+%s"</string>
+    <string name="ID520533">"All songs have been removed from the list.
+
+%s"</string>
+    <string name="ID520534">Cannot perform this operation to the songs on CUE sheets.</string>
+    <string name="ID520535">Rebuild the database of songs.</string>
+    <string name="ID520536">Update the database.</string>
+    <string name="ID520537">"All the songs you are attempting to add are already on the list.
+Do you want to add them again?"</string>
+    <string name="ID520538">Double-tap the Update database button to update the database.</string>
+    <string name="ID520539">"Each feature can be accessed from the Library top screen.
+To change the order of items, tap and hold an item.
+Double-tap USB DAC to activate the USB DAC feature."</string>
+    <string name="ID520540">"Playlist created.
+
+%s"</string>
+    <string name="ID520541">Cannot add additional playlists.</string>
+    <string name="ID520542">Are you sure you want to delete all playlists?</string>
+    <string name="ID520543">All playlists have been deleted.</string>
+    <string name="ID520544">The Playlist has been renamed.</string>
+    <string name="ID520545">Add playlists from the Option menu.</string>
+    <string name="ID520546">"This has already been added to Favorites.
+
+%s"</string>
+    <string name="ID520547">"Cannot edit playlists transferred from a computer.
+
+Tip:
+You can edit this playlist by adding the songs to a playlist created in the Music player app. Refer to the Help Guide for details."</string>
+    <string name="ID520548">"Added to the end of the Play queue.
+
+%s"</string>
+    <string name="ID520549">"Removed all items from the Play queue and added the selected item.
+
+%s"</string>
+    <string name="ID520550">Are you sure you want to remove all from the songs list in Favorites?</string>
+    <string name="ID520551">Are you sure you want to remove all from the albums list in Favorites?</string>
+    <string name="ID520552">Are you sure you want to remove all from the playlists list in Favorites?</string>
+    <string name="ID520553">All items in the song list of Favorites have been removed.</string>
+    <string name="ID520554">All items in the album list of Favorites have been removed.</string>
+    <string name="ID520555">All items in the playlist list of Favorites have been removed.</string>
+    <string name="ID520556">"Do you want to add to the folders to be imported?
+
+Internal storage
+
+%s"</string>
+    <string name="ID520557">Cannot add additional folders.</string>
+    <string name="ID520558">Cannot import beyond the 8th folder level.</string>
+    <string name="ID520559">"Do you want to remove from the folders to be imported?
+
+%s"</string>
+    <string name="ID520560">To change the order of items, tap and hold an item.</string>
+    <string name="ID520561">"Each feature can be accessed from the Library top screen.
+To change the order of items, tap and hold an item."</string>
+    <string name="ID520562">Select folders to be imported to the database.</string>
+    <string name="ID520563">"This has already been added.
+
+%s"</string>
+    <string name="ID520564">"Do you want to add to the folders to be imported?
+
+SD card
+
+%s"</string>
+    <string name="ID540505">To use Music player, allow Music player to access the files on the device.</string>
+    <string name="ID550001">Sound adjustment</string>
+    <string name="ID550002">About Sound adjustment</string>
+    <string name="ID550003">Reset Sound adjustment settings</string>
+    <string name="ID550004">"Operation guide
+Sound adjustment settings"</string>
+    <string name="ID550005">Saved sound settings</string>
+    <string name="ID550006">Saved sound settings 1</string>
+    <string name="ID550007">Saved sound settings 2</string>
+    <string name="ID550008">Saved sound settings 3</string>
+    <string name="ID550009">Direct Source</string>
+    <string name="ID550011">Direct Source: On</string>
+    <string name="ID550013">ClearAudio+</string>
+    <string name="ID550015">Equalizer</string>
+    <string name="ID550016">Adjust equalizer</string>
+    <string name="ID550017">Preset</string>
+    <string name="ID550018">Select preset</string>
+    <string name="ID550019">Off</string>
+    <string name="ID550020">Flat</string>
+    <string name="ID550021">Vocal</string>
+    <string name="ID550022">Mellow</string>
+    <string name="ID550023">Excited</string>
+    <string name="ID550024">Bright</string>
+    <string name="ID550025">Relaxed</string>
+    <string name="ID550026">Custom 1</string>
+    <string name="ID550027">Custom 2</string>
+    <string name="ID550028">DC Phase Linearizer</string>
+    <string name="ID550029">Type</string>
+    <string name="ID550030">Select type</string>
+    <string name="ID550031">Type A LOW</string>
+    <string name="ID550032">Type A STANDARD</string>
+    <string name="ID550033">Type A HIGH</string>
+    <string name="ID550034">Type B LOW</string>
+    <string name="ID550035">Type B STANDARD</string>
+    <string name="ID550036">Type B HIGH</string>
+    <string name="ID550037">Dynamic Normalizer</string>
+    <string name="ID550038">DSEE Ultimate™</string>
+    <string name="ID550039">Vinyl Processor</string>
+    <string name="ID550040">Standard</string>
+    <string name="ID550041">Turntable</string>
+    <string name="ID550042">Arm resonance</string>
+    <string name="ID550043">Surface noise</string>
+    <string name="ID550044">DIRECT</string>
+    <string name="ID550046">DSD Remastering</string>
+    <string name="ID550049">Load Saved sound settings</string>
+    <string name="ID550050">Save Saved sound settings</string>
+    <string name="ID550051">Save new Saved sound settings</string>
+    <string name="ID550052">New Saved sound settings</string>
+    <string name="ID550053">Saved sound settings name</string>
+    <string name="ID550054">Rename Saved sound settings</string>
+    <string name="ID550055">Saved sound settings details</string>
+    <string name="ID550056">normal</string>
+    <string name="ID550057">light</string>
+    <string name="ID550058">balance</string>
+    <string name="ID550059">deep</string>
+    <string name="ID550060" />
+    <string name="ID550061">This is light mode</string>
+    <string name="ID550062">This is balance mode</string>
+    <string name="ID550063">This is deep mode</string>
+    <string name="ID550064">Create new saved sound settings</string>
+    <string name="ID550065">DIRECT</string>
+    <string name="ID550066">NOISE SHAPER</string>
+    <string name="ID550067">ANS</string>
+    <string name="ID550500">Apply advanced digital signal processing in a single step operation.</string>
+    <string name="ID550501">Makes low-frequency phase characteristics more similar to a traditional analog amplifier.</string>
+    <string name="ID550502">Makes low-frequency response more like an analog amplifier.</string>
+    <string name="ID550503">Minimize volume differences between songs.</string>
+    <string name="ID550504">Reproduce the frequency responses and the dynamic range of the original sound source accurately using AI technology.</string>
+    <string name="ID550505">Recreate the warm, rich playback of a record on a turntable.</string>
+    <string name="ID550506">Sound adjustment is disabled. To enable it, turn off Direct Source.</string>
+    <string name="ID550507">Other Sound adjustments do not apply when ClearAudio+ is on.</string>
+    <string name="ID550508">Sound adjustment does not apply to USB audio output.</string>
+    <string name="ID550510">Tap to enable or disable all Sound adjustment settings.</string>
+    <string name="ID550513">The setting values of all frequency bands will return to 0. Do you want to continue?</string>
+    <string name="ID550514">Double-tap the Direct Source switch to enable or disable all Sound adjustment settings.</string>
+    <string name="ID550516">This setting does not apply to Bluetooth audio output.</string>
+    <string name="ID550517">"Bluetooth audio is outputting.
+Changing the Direct Source setting will change the volume."</string>
+    <string name="ID550518">All PCM signals are converted to DSD signals.</string>
+    <string name="ID550519">Other Sound adjustments do not apply when DSD Remastering is on.</string>
+    <string name="ID550520">Save current Sound adjustment settings.</string>
+    <string name="ID550521">Save current Sound adjustment settings via the Saved sound settings button.</string>
+    <string name="ID550522">Save current Sound adjustment settings as Saved sound settings.</string>
+    <string name="ID550523">"The Saved sound settings name has been changed.
+
+%s"</string>
+    <string name="ID550524">Cannot save additional Saved sound settings.</string>
+    <string name="ID550525">"Other Sound adjustments do not apply when DSD Remastering is on.
+This setting does not apply to Bluetooth audio output."</string>
+    <string name="ID560000">Search</string>
+    <string name="ID560001">Library search</string>
+    <string name="ID560002">"Search history
+%s"</string>
+    <string name="ID560003">Delete this search history</string>
+    <string name="ID560004">Delete all search histories</string>
+    <string name="ID560005">"Search results by song titles
+%s"</string>
+    <string name="ID560006">"Search results by album titles
+%s"</string>
+    <string name="ID560007">"Search results by artist names
+%s"</string>
+    <string name="ID560008">Search related</string>
+    <string name="ID560501">Search by song titles, album titles or artist names.</string>
+    <string name="ID560502">Are you sure you want to delete all search histories?</string>
+    <string name="ID560503">All search histories have been deleted.</string>
+    <string name="abc_action_bar_home_description">Navigate home</string>
+    <string name="abc_action_bar_up_description">Navigate up</string>
+    <string name="abc_action_menu_overflow_description">More options</string>
+    <string name="abc_action_mode_done">Done</string>
+    <string name="abc_activity_chooser_view_see_all">See all</string>
+    <string name="abc_activitychooserview_choose_application">Choose an app</string>
+    <string name="abc_capital_off">OFF</string>
+    <string name="abc_capital_on">ON</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">space</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Search…</string>
+    <string name="abc_searchview_description_clear">Clear query</string>
+    <string name="abc_searchview_description_query">Search query</string>
+    <string name="abc_searchview_description_search">Search</string>
+    <string name="abc_searchview_description_submit">Submit query</string>
+    <string name="abc_searchview_description_voice">Voice search</string>
+    <string name="abc_shareactionprovider_share_with">Share with</string>
+    <string name="abc_shareactionprovider_share_with_application">Share with %s</string>
+    <string name="abc_toolbar_collapse_description">Collapse</string>
+    <string name="androidx_startup">androidx.startup</string>
+    <string name="app_name">PlaybackService</string>
+    <string name="appbar_scrolling_view_behavior">com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior</string>
+    <string name="bottom_sheet_behavior">com.google.android.material.bottomsheet.BottomSheetBehavior</string>
+    <string name="bottomsheet_action_collapse">Collapse the bottom sheet</string>
+    <string name="bottomsheet_action_expand">Expand the bottom sheet</string>
+    <string name="bottomsheet_action_expand_halfway">Expand halfway</string>
+    <string name="bottomsheet_drag_handle_clicked">Drag handle double-tapped</string>
+    <string name="bottomsheet_drag_handle_content_description">Drag handle</string>
+    <string name="call_notification_answer_action">Answer</string>
+    <string name="call_notification_answer_video_action">Video</string>
+    <string name="call_notification_decline_action">Decline</string>
+    <string name="call_notification_hang_up_action">Hang Up</string>
+    <string name="call_notification_incoming_text">Incoming call</string>
+    <string name="call_notification_ongoing_text">Ongoing call</string>
+    <string name="call_notification_screening_text">Screening an incoming call</string>
+    <string name="character_counter_content_description">Characters entered %1$d of %2$d</string>
+    <string name="character_counter_overflowed_content_description">Character limit exceeded %1$d of %2$d</string>
+    <string name="character_counter_pattern">%1$d/%2$d</string>
+    <string name="clear_text_end_icon_content_description">Clear text</string>
+    <string name="error_a11y_label">Error: invalid</string>
+    <string name="error_icon_content_description">Error</string>
+    <string name="exposed_dropdown_menu_content_description">Show dropdown menu</string>
+    <string name="fab_transformation_scrim_behavior">com.google.android.material.transformation.FabTransformationScrimBehavior</string>
+    <string name="fab_transformation_sheet_behavior">com.google.android.material.transformation.FabTransformationSheetBehavior</string>
+    <string name="hide_bottom_view_on_scroll_behavior">com.google.android.material.behavior.HideBottomViewOnScrollBehavior</string>
+    <string name="icon_content_description">Dialog Icon</string>
+    <string name="item_view_role_description">Tab</string>
+    <string name="m3_exceed_max_badge_text_suffix">%1$s%2$s</string>
+    <string name="m3_loading_indicator_content_description">Loading</string>
+    <string name="m3_ref_typeface_brand_medium">sans-serif-medium</string>
+    <string name="m3_ref_typeface_brand_regular">sans-serif</string>
+    <string name="m3_ref_typeface_plain_medium">sans-serif-medium</string>
+    <string name="m3_ref_typeface_plain_regular">sans-serif</string>
+    <string name="m3_sys_motion_easing_emphasized">path(M 0,0 C 0.05, 0, 0.133333, 0.06, 0.166666, 0.4 C 0.208333, 0.82, 0.25, 1, 1, 1)</string>
+    <string name="m3_sys_motion_easing_emphasized_accelerate">cubic-bezier(0.3, 0, 0.8, 0.2)</string>
+    <string name="m3_sys_motion_easing_emphasized_decelerate">cubic-bezier(0.1, 0.7, 0.1, 1)</string>
+    <string name="m3_sys_motion_easing_emphasized_path_data">M 0,0 C 0.05, 0, 0.133333, 0.06, 0.166666, 0.4 C 0.208333, 0.82, 0.25, 1, 1, 1</string>
+    <string name="m3_sys_motion_easing_legacy">cubic-bezier(0.4, 0, 0.2, 1)</string>
+    <string name="m3_sys_motion_easing_legacy_accelerate">cubic-bezier(0.4, 0, 1, 1)</string>
+    <string name="m3_sys_motion_easing_legacy_decelerate">cubic-bezier(0, 0, 0.2, 1)</string>
+    <string name="m3_sys_motion_easing_linear">cubic-bezier(0, 0, 1, 1)</string>
+    <string name="m3_sys_motion_easing_standard">cubic-bezier(0.2, 0, 0, 1)</string>
+    <string name="m3_sys_motion_easing_standard_accelerate">cubic-bezier(0.3, 0, 1, 1)</string>
+    <string name="m3_sys_motion_easing_standard_decelerate">cubic-bezier(0, 0, 0, 1)</string>
+    <string name="material_clock_display_divider">:</string>
+    <string name="material_clock_toggle_content_description">Select AM or PM</string>
+    <string name="material_hour_24h_suffix">%1$s hours</string>
+    <string name="material_hour_selection">Select hour</string>
+    <string name="material_hour_suffix">"%1$s o'clock"</string>
+    <string name="material_minute_selection">Select minutes</string>
+    <string name="material_minute_suffix">%1$s minutes</string>
+    <string name="material_motion_easing_accelerated">cubic-bezier(0.4, 0.0, 1.0, 1.0)</string>
+    <string name="material_motion_easing_decelerated">cubic-bezier(0.0, 0.0, 0.2, 1.0)</string>
+    <string name="material_motion_easing_emphasized">path(M 0,0 C 0.05, 0, 0.133333, 0.06, 0.166666, 0.4 C 0.208333, 0.82, 0.25, 1, 1, 1)</string>
+    <string name="material_motion_easing_linear">cubic-bezier(0.0, 0.0, 1.0, 1.0)</string>
+    <string name="material_motion_easing_standard">cubic-bezier(0.4, 0.0, 0.2, 1.0)</string>
+    <string name="material_slider_range_end">Range end</string>
+    <string name="material_slider_range_start">Range start</string>
+    <string name="material_slider_value">Value</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Switch to clock mode for the time input.</string>
+    <string name="material_timepicker_hour">Hour</string>
+    <string name="material_timepicker_minute">Minute</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">Select time</string>
+    <string name="material_timepicker_text_input_mode_description">Switch to text input mode for the time input.</string>
+    <string name="mtrl_badge_numberless_content_description">New notification</string>
+    <string name="mtrl_checkbox_button_icon_path_checked">M14,18.2 11.4,15.6 10,17 14,21 22,13 20.6,11.6z</string>
+    <string name="mtrl_checkbox_button_icon_path_group_name">icon</string>
+    <string name="mtrl_checkbox_button_icon_path_indeterminate">M13.4,15 11,15 11,17 13.4,17 21,17 21,15z</string>
+    <string name="mtrl_checkbox_button_icon_path_name">icon path</string>
+    <string name="mtrl_checkbox_button_path_checked">M23,7H9C7.9,7,7,7.9,7,9v14c0,1.1,0.9,2,2,2h14c1.1,0,2-0.9,2-2V9C25,7.9,24.1,7,23,7z</string>
+    <string name="mtrl_checkbox_button_path_group_name">button</string>
+    <string name="mtrl_checkbox_button_path_name">button path</string>
+    <string name="mtrl_checkbox_button_path_unchecked">M23,7H9C7.9,7,7,7.9,7,9v14c0,1.1,0.9,2,2,2h14c1.1,0,2-0.9,2-2V9C25,7.9,24.1,7,23,7z M23,23H9V9h14V23z</string>
+    <string name="mtrl_checkbox_state_description_checked">Checked</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Partially checked</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Not checked</string>
+    <string name="mtrl_chip_close_icon_content_description">Remove %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">More than %1$d new notifications</string>
+    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
+    <string name="mtrl_picker_a11y_next_month">Change to next month</string>
+    <string name="mtrl_picker_a11y_prev_month">Change to previous month</string>
+    <string name="mtrl_picker_announce_current_range_selection">Start date selection: %1$s – End date selection: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Current selection: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">none</string>
+    <string name="mtrl_picker_cancel">Cancel</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Select Date</string>
+    <string name="mtrl_picker_date_header_unselected">Selected date</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">End date %1$s</string>
+    <string name="mtrl_picker_invalid_format">Invalid format.</string>
+    <string name="mtrl_picker_invalid_format_example">Example: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Use: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Invalid range.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Navigate to current year %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Navigate to year %1$d</string>
+    <string name="mtrl_picker_out_of_range">Out of range: %1$s</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Start date – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – End date</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Select Range</string>
+    <string name="mtrl_picker_range_header_unselected">Start date – End date</string>
+    <string name="mtrl_picker_save">Save</string>
+    <string name="mtrl_picker_start_date_description">Start date %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Date</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">End date</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Start date</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">y</string>
+    <string name="mtrl_picker_today_description">Today %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Switch to calendar input mode</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Tap to switch to Calendar view</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Switch to text input mode</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Tap to switch to year view</string>
+    <string name="mtrl_picker_toggled_to_day_selection">Switched to Calendar view</string>
+    <string name="mtrl_picker_toggled_to_year_selection">Switched to year view</string>
+    <string name="mtrl_switch_thumb_group_name">circle_group</string>
+    <string name="mtrl_switch_thumb_path_checked">M4,16 A12,12 0 0,1 16,4 H16 A12,12 0 0,1 16,28 H16 A12,12 0 0,1 4,16</string>
+    <string name="mtrl_switch_thumb_path_morphing">M0,16 A11,11 0 0,1 11,5 H21 A11,11 0 0,1 21,27 H11 A11,11 0 0,1 0,16</string>
+    <string name="mtrl_switch_thumb_path_name">circle</string>
+    <string name="mtrl_switch_thumb_path_pressed">M2,16 A14,14 0 0,1 16,2 H16 A14,14 0 0,1 16,30 H16 A14,14 0 0,1 2,16</string>
+    <string name="mtrl_switch_thumb_path_unchecked">M8,16 A8,8 0 0,1 16,8 H16 A8,8 0 0,1 16,24 H16 A8,8 0 0,1 8,16</string>
+    <string name="mtrl_switch_track_decoration_path">M1,16 A15,15 0 0,1 16,1 H36 A15,15 0 0,1 36,31 H16 A15,15 0 0,1 1,16</string>
+    <string name="mtrl_switch_track_path">M0,16 A16,16 0 0,1 16,0 H36 A16,16 0 0,1 36,32 H16 A16,16 0 0,1 0,16</string>
+    <string name="mtrl_timepicker_cancel">Cancel</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="nav_rail_collapsed_a11y_label">Collapsed</string>
+    <string name="nav_rail_expanded_a11y_label">Expanded</string>
+    <string name="password_toggle_content_description">Show password</string>
+    <string name="path_password_eye">M12,4.5C7,4.5 2.73,7.61 1,12c1.73,4.39 6,7.5 11,7.5s9.27,-3.11 11,-7.5c-1.73,-4.39 -6,-7.5 -11,-7.5zM12,17c-2.76,0 -5,-2.24 -5,-5s2.24,-5 5,-5 5,2.24 5,5 -2.24,5 -5,5zM12,9c-1.66,0 -3,1.34 -3,3s1.34,3 3,3 3,-1.34 3,-3 -1.34,-3 -3,-3z</string>
+    <string name="path_password_eye_mask_strike_through">M2,4.27 L19.73,22 L22.27,19.46 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z</string>
+    <string name="path_password_eye_mask_visible">M2,4.27 L2,4.27 L4.54,1.73 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z</string>
+    <string name="path_password_strike_through">M3.27,4.27 L19.74,20.74</string>
+    <string name="search_menu_title">Search</string>
+    <string name="searchbar_scrolling_view_behavior">com.google.android.material.search.SearchBar$ScrollingViewBehavior</string>
+    <string name="searchview_clear_text_content_description">Clear text</string>
+    <string name="searchview_navigation_content_description">Back</string>
+    <string name="side_sheet_accessibility_pane_title">Side Sheet</string>
+    <string name="side_sheet_behavior">com.google.android.material.sidesheet.SideSheetBehavior</string>
+    <string name="snackbar_accessibility_pane_title">Alert</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+</resources>

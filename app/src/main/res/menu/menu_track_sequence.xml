@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/track_sequence_settings" android:title="@string/ID500019" />
+    <item android:id="@id/track_sequence_edit_order" android:title="@string/ID520033" />
+    <item android:id="@id/track_sequence_add_playlist_all" android:title="@string/ID520024" />
+</menu>

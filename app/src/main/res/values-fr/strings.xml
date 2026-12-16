@@ -1,0 +1,604 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ID500000">OK</string>
+    <string name="ID500001">Annuler</string>
+    <string name="ID500002">Oui</string>
+    <string name="ID500003">Non</string>
+    <string name="ID500004">Activé</string>
+    <string name="ID500005">Désactivé</string>
+    <string name="ID500006">Disponible</string>
+    <string name="ID500007">Aucun(e)</string>
+    <string name="ID500008">Inconnu(e)</string>
+    <string name="ID500009">-</string>
+    <string name="ID500010">--</string>
+    <string name="ID500011">----</string>
+    <string name="ID500013">---:--</string>
+    <string name="ID500014">/</string>
+    <string name="ID500015">:</string>
+    <string name="ID500016">Supprimer</string>
+    <string name="ID500017">OK</string>
+    <string name="ID500018">Fermer</string>
+    <string name="ID500019">Paramètres</string>
+    <string name="ID500020">Options</string>
+    <string name="ID500021">Infos détaillées de la chanson</string>
+    <string name="ID500022">Titre</string>
+    <string name="ID500023">Artiste</string>
+    <string name="ID500024">"Artiste de l'album"</string>
+    <string name="ID500025">Album</string>
+    <string name="ID500026">Genre</string>
+    <string name="ID500027">Année de sortie</string>
+    <string name="ID500028">Compositeur</string>
+    <string name="ID500029">Piste</string>
+    <string name="ID500030">Disque</string>
+    <string name="ID500031">Nom du fichier</string>
+    <string name="ID500032">Emplacement du fichier</string>
+    <string name="ID500033">Durée</string>
+    <string name="ID500034">Paroles</string>
+    <string name="ID500035">Codec</string>
+    <string name="ID500036">Débit binaire</string>
+    <string name="ID500037">"Taux d'échantillonnage"</string>
+    <string name="ID500038">Résolution</string>
+    <string name="ID500039">kb/s</string>
+    <string name="ID500040">kHz</string>
+    <string name="ID500041">MHz</string>
+    <string name="ID500042">bit</string>
+    <string name="ID500043">VBR</string>
+    <string name="ID500044">MP3</string>
+    <string name="ID500045">AAC</string>
+    <string name="ID500046">WMA</string>
+    <string name="ID500047">LinearPCM</string>
+    <string name="ID500048">PCM</string>
+    <string name="ID500049">AIFF</string>
+    <string name="ID500050">FLAC</string>
+    <string name="ID500051">ALAC</string>
+    <string name="ID500052">Apple Lossless</string>
+    <string name="ID500053">DSD</string>
+    <string name="ID500054">APE</string>
+    <string name="ID500055">MQA</string>
+    <string name="ID500056">Haute rés.</string>
+    <string name="ID500057">Emplacement de stockage</string>
+    <string name="ID500058">Stockage interne</string>
+    <string name="ID500059">Carte SD</string>
+    <string name="ID500060">"Guide d'utilisation"</string>
+    <string name="ID500061">%1$s kHz / %2$s bit</string>
+    <string name="ID500062">Afficher paroles</string>
+    <string name="ID500064">Réinitialiser les paramètres</string>
+    <string name="ID500065">A propos du Lecteur de musique</string>
+    <string name="ID500066">"Version %1$s
+©%2$s
+Sony Corporation"</string>
+    <string name="ID500067">Autres</string>
+    <string name="ID500068">Auto</string>
+    <string name="ID500069">Lecteur de musique</string>
+    <string name="ID500072">Régler</string>
+    <string name="ID500073">Enregistrer les paramètres actuels</string>
+    <string name="ID500074">Choisir où enregistrer</string>
+    <string name="ID500077">Qualité haute résolution</string>
+    <string name="ID500082">TRACK %02d</string>
+    <string name="ID500098">%s</string>
+    <string name="ID500100">Effacer la saisie</string>
+    <string name="ID500104">999+</string>
+    <string name="ID500105">Ne plus afficher</string>
+    <string name="ID500106">Chansons de cet album</string>
+    <string name="ID500107">Albums de cet artiste</string>
+    <string name="ID500108">ON</string>
+    <string name="ID500109">OFF</string>
+    <string name="ID500110">Chansons</string>
+    <string name="ID500111">Albums</string>
+    <string name="ID500112">Artistes</string>
+    <string name="ID500116">-----:--</string>
+    <string name="ID500117">Haute rés.</string>
+    <string name="ID500118">Qualité CD</string>
+    <string name="ID500119">Compressé</string>
+    <string name="ID500120">Chargement…</string>
+    <string name="ID500121">31</string>
+    <string name="ID500122">62</string>
+    <string name="ID500123">125</string>
+    <string name="ID500124">250</string>
+    <string name="ID500125">500</string>
+    <string name="ID500126">1K</string>
+    <string name="ID500127">2K</string>
+    <string name="ID500128">4K</string>
+    <string name="ID500129">8K</string>
+    <string name="ID500130">16K</string>
+    <string name="ID500131">Activé</string>
+    <string name="ID500132">Désactivé</string>
+    <string name="ID500133">Hz</string>
+    <string name="ID500134">dB</string>
+    <string name="ID500135">Augmenter</string>
+    <string name="ID500136">Diminuer</string>
+    <string name="ID500137">Sélectionner le stockage</string>
+    <string name="ID500138">Dossiers à importer</string>
+    <string name="ID500139">Emplacement du dossier</string>
+    <string name="ID500140">Informations détaillées du dossier</string>
+    <string name="ID500500">"Supprimer ?
+
+%s"</string>
+    <string name="ID500501">"Supprimé.
+
+%s"</string>
+    <string name="ID500502">Suppression impossible.</string>
+    <string name="ID500503">"Voulez-vous vraiment supprimer l'élément ci-dessous ?
+Remarque :
+Ne retirez pas la carte SD pendant la suppression.
+
+%s"</string>
+    <string name="ID500504">Aucune carte SD. Insérez une carte SD.</string>
+    <string name="ID500505">"Veuillez patienter.
+
+Remarque :
+Ne mettez pas hors tension pendant le processus."</string>
+    <string name="ID500506">Paroles non disponibles.</string>
+    <string name="ID500507">Paroles illisibles.</string>
+    <string name="ID500508">Non modifiable</string>
+    <string name="ID500511">"Ajouté.
+
+%s"</string>
+    <string name="ID500515">"Enregistré.
+
+%s"</string>
+    <string name="ID500516">"Vos modifications ne seront pas enregistrées.
+Continuer ?"</string>
+    <string name="ID500517">"Cela rétablira les paramètres initiaux du lecteur de musique. Bibliothèque et Réglage du son resteront inchangés.
+Continuer ?"</string>
+    <string name="ID500518">Les paramètres du lecteur de musique ont été réinitialisés.</string>
+    <string name="ID500524">"Remplacer ?
+
+%s"</string>
+    <string name="ID500525">"%s
+
+Écrasez les paramètres enregistrés avec les paramètres en cours.
+Voulez-vous continuer ?"</string>
+    <string name="ID500527">"Cela rétablira les paramètres initiaux de Réglage du son. Les paramètres sonores enregistrés resteront inchangés.
+Continuer ?"</string>
+    <string name="ID500528">Le réglage du son a été réinitialisé.</string>
+    <string name="ID500540">Aucun élément correspondant trouvé.</string>
+    <string name="ID500541">Ajoutez vos albums favoris à partir du menu contextuel.</string>
+    <string name="ID500542">Ajoutez vos listes de lecture favorites à partir du menu contextuel.</string>
+    <string name="ID500543">Appuyez deux fois pour passer au lecteur de musique.</string>
+    <string name="ID500544">"Chargement terminé.
+
+%s"</string>
+    <string name="ID500547">"Cela rétablira les paramètres initiaux de Réglage du son.
+Continuer ?"</string>
+    <string name="ID510000">Lecture</string>
+    <string name="ID510001">Pause</string>
+    <string name="ID510002">Écran de lecture</string>
+    <string name="ID510005">Afficher écran de lecture cassette</string>
+    <string name="ID510006">Précédent</string>
+    <string name="ID510007">Suivant</string>
+    <string name="ID510008">Lecture</string>
+    <string name="ID510009">Lecture aléatoire</string>
+    <string name="ID510010">Répéter</string>
+    <string name="ID510011">Répéter désactivé</string>
+    <string name="ID510012">Répéter 1 chanson</string>
+    <string name="ID510013">Répéter tout</string>
+    <string name="ID510014">Lecture de la bibliothèque en continu</string>
+    <string name="ID510015">Oui</string>
+    <string name="ID510016">Non</string>
+    <string name="ID510017">Lecture sur écran de cassette</string>
+    <string name="ID510019">Sortie USB pour DSD</string>
+    <string name="ID510020">DoP</string>
+    <string name="ID510021">Filtrage pendant la lecture DSD</string>
+    <string name="ID510022">Affaiblissement lent</string>
+    <string name="ID510023">Affaiblissement brusque</string>
+    <string name="ID510024">Gain pendant la lecture DSD</string>
+    <string name="ID510025">0 dB</string>
+    <string name="ID510026">-3 dB</string>
+    <string name="ID510029">Sortie audio USB</string>
+    <string name="ID510030">Sortie audio Bluetooth</string>
+    <string name="ID510031">"Activé
+Lecture aléatoire"</string>
+    <string name="ID510032">"Désactivé
+Lecture aléatoire"</string>
+    <string name="ID510033">"Guide d'utilisation
+Écran de lecture"</string>
+    <string name="ID510039">Mini stéréo :</string>
+    <string name="ID510040">Standard symétrique :</string>
+    <string name="ID510043">Lecture de cette liste en mode aléatoire</string>
+    <string name="ID510044">Lire chanson suivante</string>
+    <string name="ID510045">Audio lu</string>
+    <string name="ID510047">USB DAC</string>
+    <string name="ID510050">INPUT</string>
+    <string name="ID510051">No signal</string>
+    <string name="ID510052">Aucun signal</string>
+    <string name="ID510500">"Appuyez deux fois sur le mini lecteur pour passer à l'écran de lecture."</string>
+    <string name="ID510502">"Balayez l'écran pour changer d'écran."</string>
+    <string name="ID510503">Continuez avec la liste suivante à la fin de la liste comprenant la chanson sélectionnée.</string>
+    <string name="ID510504">Seule la liste comprenant la chanson sélectionnée est lue.</string>
+    <string name="ID510505">"Afficher la cassette au bout d'un certain temps pendant l'affichage de l'écran de lecture."</string>
+    <string name="ID510507">"Sélection auto de DSD-RAW ou PCM selon la méthode utilisée par l'appareil de sortie."</string>
+    <string name="ID510508">"Impos. de produire une chanson DSD avec la fréq. d'échant. 11,2 MHz."</string>
+    <string name="ID510511">Pour musiques très expressives (voix vaporeuses ou cordes) pour un son DSD chaleureux unique.</string>
+    <string name="ID510512">Pour des musiques plus énergiques, en tous genres, pour entendre le son entier avec une attaque franche.</string>
+    <string name="ID510513">Réglé sur même niveau que PCM. Distorsion possible sur des chansons.</string>
+    <string name="ID510514">Paramètre de gain recommandé</string>
+    <string name="ID510515">Lecture impossible.</string>
+    <string name="ID510516">"Lecture impossible; le format de fichier n'est pas pris en charge."</string>
+    <string name="ID510517">"Lecture impossible ; Le fichier n'existe pas."</string>
+    <string name="ID510518">"La cassette est affichée. Appuyer deux fois pour revenir à l'écran de lecture."</string>
+    <string name="ID510519">"Balayez l'écran à gauche/droite pour changer d'écran."</string>
+    <string name="ID510520">Voulez-vous vraiment supprimer la chanson en cours de lecture ?</string>
+    <string name="ID510522">"Balayez l'écran vers le haut pour passer à l'écran Réglage du son.
+Balayez l'écran vers le bas pour passer à l'écran Haut de la bibliothèque.
+Balayez l'écran vers la gauche pour passer à l'écran Favoris.
+Balayez l'écran vers la droite pour passer à l'écran File d'attente pour lecture."</string>
+    <string name="ID510523">"Cet élément sera lu après la chanson en cours de lecture.
+
+%s"</string>
+    <string name="ID510524">"Impossible d'effectuer cette opération pendant la lecture des feuilles CUE."</string>
+    <string name="ID510527">"La connexion avec l'appareil de lecture n'a pas pu être confirmée.
+Sélectionnez USB DAC dans les paramètres USB affichés."</string>
+    <string name="ID510528">"Impossible de délivrer l'audio USB DAC à la prise casque.
+Vérifiez la destination de sortie."</string>
+    <string name="ID510529">Voulez-vous activer la fonction USB DAC ?</string>
+    <string name="ID510530">Voulez-vous désactiver la fonction USB DAC ?</string>
+    <string name="ID510531">Balayez la zone du bouton de lect. à gauche/droite pr la chanson préc./suiv.</string>
+    <string name="ID510532">"Balayez l'écran vers le haut pour passer à l'écran Réglage du son.
+Balayez l'écran vers le bas pour passer à l'écran Haut de la bibliothèque.
+Balayez vers la gauche en dehors de la zone du bouton de lecture pour passer à l'écran Favoris.
+Balayez vers la droite en dehors de la zone du bouton de lecture pour passer à l'écran File d'attente pour lecture.
+Balayez la zone du bouton de lecture vers la gauche pour lire la chanson suivante.
+Balayez la zone du bouton de lecture vers la droite pour lire la chanson précédente."</string>
+    <string name="ID520000">Haut de la bibliothèque</string>
+    <string name="ID520001">Toutes</string>
+    <string name="ID520002">To</string>
+    <string name="ID520003">etc.</string>
+    <string name="ID520004">Toutes les chansons</string>
+    <string name="ID520005">"Plus récent d'abord"</string>
+    <string name="ID520006">Dossier</string>
+    <string name="ID520007">Feuilles CUE</string>
+    <string name="ID520008">Bibliothèque</string>
+    <string name="ID520009">Listes de lecture</string>
+    <string name="ID520010">"File d'attente pour lecture"</string>
+    <string name="ID520022">★ Favoris</string>
+    <string name="ID520024">Ajouter à la liste de lecture</string>
+    <string name="ID520028">Ajouter à une autre liste de lecture</string>
+    <string name="ID520030">Retirer de cette liste</string>
+    <string name="ID520031">Retirer tout</string>
+    <string name="ID520033">Réord. chansons</string>
+    <string name="ID520034">Sélect. élém. à afficher</string>
+    <string name="ID520035">"Réinit. param. d'affich. éléments"</string>
+    <string name="ID520036">Mettre à jour la base de données</string>
+    <string name="ID520037">Recréer la base de données</string>
+    <string name="ID520038">Base de données</string>
+    <string name="ID520039">Création base de données</string>
+    <string name="ID520040">Menu contextuel</string>
+    <string name="ID520041">"Affichage de la liste d'artistes"</string>
+    <string name="ID520043">Menu Options</string>
+    <string name="ID520044">"Sélectionner liste d'ajout"</string>
+    <string name="ID520045">"Ajouté
+Favoris"</string>
+    <string name="ID520046">"Pas ajouté
+Favoris"</string>
+    <string name="ID520047">"Guide d'utilisation
+Haut de la bibliothèque"</string>
+    <string name="ID520048">Favoris</string>
+    <string name="ID520050">Nouvelle liste de lecture</string>
+    <string name="ID520051">Créer une nouvelle liste de lecture</string>
+    <string name="ID520052">Suppr. toutes les listes de lecture</string>
+    <string name="ID520053">Nom de la liste de lecture</string>
+    <string name="ID520054">Renommer la liste de lecture</string>
+    <string name="ID520055">Chanson</string>
+    <string name="ID520056">Réordonner les albums</string>
+    <string name="ID520057">Réord. listes de lecture</string>
+    <string name="ID520058">Réordonner les Favoris</string>
+    <string name="ID520059">Ajouter aux Favoris</string>
+    <string name="ID520060">"Ajouter à la fin de la file d'attente pour lecture"</string>
+    <string name="ID520061">"Vider la file d'attente pour lecture et ajouter"</string>
+    <string name="ID520062">"File d'att. pour lecture réordonnée"</string>
+    <string name="ID520063">"Chansons dans les Favoris
+%s"</string>
+    <string name="ID520064">"Albums dans les Favoris
+%s"</string>
+    <string name="ID520065">"Listes de lecture dans les Favoris
+%s"</string>
+    <string name="ID520066">Ajouter un dossier</string>
+    <string name="ID520067">Ajouter ce dossier</string>
+    <string name="ID520068">Retirer ce dossier</string>
+    <string name="ID520500">Pas de chanson disponible.</string>
+    <string name="ID520501">"Pas de chanson disponible. Transférez les chansons à partir de l'appareil connecté ou téléchargez des chansons."</string>
+    <string name="ID520504">Aucune feuille CUE disponible.</string>
+    <string name="ID520505">"La file d'attente pour lecture est vide."</string>
+    <string name="ID520506">"Pour activer ce paramètre, voulez-vous mettre à jour la base de données ?
+
+Astuce : vous pouvez la mettre à jour à tout moment à partir du bouton Mettre à jour la base de données sur l'écran Haut de la bibliothèque."</string>
+    <string name="ID520507">Erreur de base de données rencontrée. Recréez la base de données dans les paramètres du menu Options.</string>
+    <string name="ID520508">Impossible de masquer tous les éléments. Sélectionnez un ou plusieurs éléments.</string>
+    <string name="ID520509">"Voulez-vous rétablir les paramètres d'affichage des éléments sur leur état initial ?"</string>
+    <string name="ID520510">"Pour modifier l'ordre, appuyez lgmt sur un élément.
+Appuyez sur USB DAC pour utiliser cette fonction."</string>
+    <string name="ID520511">Appuyez pour mettre à jour la base de données.</string>
+    <string name="ID520512">Voulez-vous vraiment mettre à jour la base de données ?</string>
+    <string name="ID520513">Base de données mise à jour.</string>
+    <string name="ID520514">Base de données recréée.</string>
+    <string name="ID520515">Erreur de base de données rencontrée.</string>
+    <string name="ID520516">"Recréez la base de données de chansons. L'opération peut prendre un certain temps.
+Continuer ?"</string>
+    <string name="ID520517">"Ajoutez des chansons avec le bouton Favoris dans l'écran de lecture ou via le menu contextuel des chansons."</string>
+    <string name="ID520518">Ajoutez des chansons à partir du menu Options ou du menu contextuel.</string>
+    <string name="ID520519">Triez par artiste de chanson.</string>
+    <string name="ID520520">"Triez par artiste d'album."</string>
+    <string name="ID520526">"Impossible de mettre à jour.
+
+%s"</string>
+    <string name="ID520528">"Cette chanson a déjà été ajoutée à la liste. Voulez-vous l'ajouter à nouveau ?"</string>
+    <string name="ID520529">Certaines chansons ont déjà été ajoutées à la liste. Voulez-vous ajouter uniquement les chansons qui ne figurent pas sur la liste ?</string>
+    <string name="ID520530">Voulez-vous ajouter toutes les chansons, y compris celles qui ont déjà été ajoutées à la liste ?</string>
+    <string name="ID520531">"Retirée.
+
+%s"</string>
+    <string name="ID520532">"Voulez-vous vraiment retirer toutes les chansons de la liste ?
+
+%s"</string>
+    <string name="ID520533">"Toutes les chansons ont été retirées de la liste.
+
+%s"</string>
+    <string name="ID520534">"Impossible d'effectuer cette opération sur les chansons des feuilles CUE."</string>
+    <string name="ID520535">Recréez la base de données de chansons.</string>
+    <string name="ID520536">Mettez à jour la base de données.</string>
+    <string name="ID520537">"Toutes les chansons que vous tentez d'ajouter figurent déjà sur la liste.
+Voulez-vous les ajouter à nouveau ?"</string>
+    <string name="ID520538">Appuyez deux fois sur le bouton Mettre à jour la base de données pour mettre à jour la base de données.</string>
+    <string name="ID520539">"Vous pouvez accéder à chaque fonction depuis l'écran Haut de la bibliothèque.
+Pour modifier l'ordre, appuyez lgmt sur un élément.
+Appuyez deux fois sur USB DAC pour activer la fonction."</string>
+    <string name="ID520540">"Liste de lecture créée.
+
+%s"</string>
+    <string name="ID520541">"Impossible d'ajouter d'autres listes de lecture."</string>
+    <string name="ID520542">Voulez-vous vraiment supprimer toutes les listes de lecture ?</string>
+    <string name="ID520543">Toutes les listes de lecture ont été supprimées.</string>
+    <string name="ID520544">La liste de lecture a été renommée.</string>
+    <string name="ID520545">Ajoutez des listes de lecture à partir du menu Options.</string>
+    <string name="ID520546">"Cet élément a déjà été ajouté aux Favoris.
+
+%s"</string>
+    <string name="ID520547">"Impossible de modifier les listes de lecture transférées depuis un ordinateur.
+
+Astuce :
+Vous pouvez modifier cette liste de lecture en ajoutant les chansons à une liste de lecture créée dans l'application Lecteur de musique. Reportez-vous au Guide d'aide pour plus de détails."</string>
+    <string name="ID520548">"Ajouté à la fin de la file d'attente pour lecture.
+
+%s"</string>
+    <string name="ID520549">"Tous les éléments de la file d'attente pour lecture ont été retirés et les éléments sélectionnés ont été ajoutés.
+
+%s"</string>
+    <string name="ID520550">Voulez-vous vraiment retirer tous les éléments de la liste de chansons des Favoris ?</string>
+    <string name="ID520551">"Voulez-vous vraiment retirer tous les éléments de la liste d'albums des Favoris ?"</string>
+    <string name="ID520552">Voulez-vous vraiment retirer tous les éléments de la liste des listes de lecture des Favoris ?</string>
+    <string name="ID520553">Tous les éléments de la liste des chansons des Favoris ont été retirés.</string>
+    <string name="ID520554">Tous les éléments de la liste des albums des Favoris ont été retirés.</string>
+    <string name="ID520555">Tous les éléments de la liste des listes de lecture des Favoris ont été retirés.</string>
+    <string name="ID520556">"Voulez-vous l'ajouter aux dossiers à importer ?
+
+Stockage interne
+
+%s"</string>
+    <string name="ID520557">"Impossible d'ajouter d'autres dossiers."</string>
+    <string name="ID520558">"Impossible d'importer au-delà du 8e niveau de dossier."</string>
+    <string name="ID520559">"Voulez-vous le retirer des dossiers à importer ?
+
+%s"</string>
+    <string name="ID520560">"Pour modifier l'ordre, appuyez longuement sur un élément."</string>
+    <string name="ID520561">"Vous pouvez accéder à chaque fonction depuis l'écran Haut de la bibliothèque.
+Pour modifier l'ordre, appuyez lgmt sur un élément."</string>
+    <string name="ID520562">Sélectionner des dossiers à importer dans la base de données.</string>
+    <string name="ID520563">"Ce dossier a déjà été ajouté.
+
+%s"</string>
+    <string name="ID520564">"Voulez-vous l'ajouter aux dossiers à importer ?
+
+Carte SD
+
+%s"</string>
+    <string name="ID540505">"Pour utiliser le lecteur de musique, autorisez-le à accéder aux fichiers sur l'appareil."</string>
+    <string name="ID550001">Réglage du son</string>
+    <string name="ID550002">À propos du réglage du son</string>
+    <string name="ID550003">Réinit. paramètres de réglage du son</string>
+    <string name="ID550004">"Guide d'utilisation
+Paramètres de réglage du son"</string>
+    <string name="ID550005">Paramètres sonores enreg.</string>
+    <string name="ID550006">Param. sonores enregistrés 1</string>
+    <string name="ID550007">Param. sonores enregistrés 2</string>
+    <string name="ID550008">Param. sonores enregistrés 3</string>
+    <string name="ID550009">Source directe</string>
+    <string name="ID550011">Source directe : activée</string>
+    <string name="ID550013">AudioClair+</string>
+    <string name="ID550015">Égaliseur</string>
+    <string name="ID550016">Régler égaliseur</string>
+    <string name="ID550017">Préréglage</string>
+    <string name="ID550018">Sélectionner un préréglage</string>
+    <string name="ID550019">Désactivé</string>
+    <string name="ID550020">Plat</string>
+    <string name="ID550021">Chant</string>
+    <string name="ID550022">Calme</string>
+    <string name="ID550023">Enthousiaste</string>
+    <string name="ID550024">Vif</string>
+    <string name="ID550025">Décontracté</string>
+    <string name="ID550026">Personnalisé 1</string>
+    <string name="ID550027">Personnalisé 2</string>
+    <string name="ID550028">Linéarisat. phase CC</string>
+    <string name="ID550029">Type</string>
+    <string name="ID550030">Sélectionner un type</string>
+    <string name="ID550031">Type A LOW</string>
+    <string name="ID550032">Type A STANDARD</string>
+    <string name="ID550033">Type A HIGH</string>
+    <string name="ID550034">Type B LOW</string>
+    <string name="ID550035">Type B STANDARD</string>
+    <string name="ID550036">Type B HIGH</string>
+    <string name="ID550037">Normaliseur dynam.</string>
+    <string name="ID550038">DSEE Ultimate™</string>
+    <string name="ID550039">Processeur vinyle</string>
+    <string name="ID550040">Standard</string>
+    <string name="ID550041">Tourne-disque</string>
+    <string name="ID550042">Résonance du bras</string>
+    <string name="ID550043">Bruit de surface</string>
+    <string name="ID550044">DIRECT</string>
+    <string name="ID550046">DSD Remastering</string>
+    <string name="ID550049">Charger les paramètres sonores enregistrés</string>
+    <string name="ID550050">Enregistrer les paramètres sonores enregistrés</string>
+    <string name="ID550051">Enreg. nouveaux paramètres sonores enregistrés</string>
+    <string name="ID550052">Nv param. son. enregistrés</string>
+    <string name="ID550053">Nom des paramètres sonores enreg.</string>
+    <string name="ID550054">Renommer les paramètres sonores enregistrés</string>
+    <string name="ID550055">Détails des paramètres sonores enregistrés</string>
+    <string name="ID550500">Appliquez le traitement de signaux numériques avancé en une seule opération.</string>
+    <string name="ID550501">"Rapproche les caractéristiques de la phase de basse fréquence d'un ampli analogique."</string>
+    <string name="ID550502">La réponse basse fréquence ressemble davantage à un amplificateur analogique.</string>
+    <string name="ID550503">Minimiser les différences de volume entre les morceaux.</string>
+    <string name="ID550504">"Reproduisez les réponses en fréquence et la plage dynamique du son original grâce à l'IA."</string>
+    <string name="ID550505">"Recréez la lecture riche et chaude d'un enregistrement sur tourne-disque."</string>
+    <string name="ID550506">Régl. son désactivé. Pour activer, désactiv. Source dir.</string>
+    <string name="ID550507">Autres param. du son pas appliqués si AudioClair+ activ.</string>
+    <string name="ID550508">"Param. audio ne s'appliquent pas à la sortie audio USB."</string>
+    <string name="ID550510">Appuyez pour activer/désact. tous les param. de réglage du son.</string>
+    <string name="ID550513">Les valeurs de paramètre de toutes les bandes de fréquence renvoient 0. Voulez-vous continuer ?</string>
+    <string name="ID550514">Appuyez deux fois sur le commutateur Source directe pour activer ou désactiver tous les paramètres de réglage du son.</string>
+    <string name="ID550516">"Ce paramètre ne s'applique pas à la sortie audio Bluetooth."</string>
+    <string name="ID550517">"Sortie audio Bluetooth en cours d'utilisation.
+Si vous changez le paramètre Source directe, le volume sera modifié."</string>
+    <string name="ID550518">Tous les signaux PCM sont convertis en signaux DSD.</string>
+    <string name="ID550519">"Les autres paramètres de réglage du son ne s'appliquent pas si DSD Remastering est activé."</string>
+    <string name="ID550520">Enregistrer les paramètres actuels de réglage du son.</string>
+    <string name="ID550521">Enregistrer les paramètres actuels de réglage du son via le bouton des paramètres sonores enregistrés.</string>
+    <string name="ID550522">Enregistrer les paramètres actuels de réglage du son en tant que paramètres sonores enregistrés.</string>
+    <string name="ID550523">"Le nom des paramètres sonores enregistrés a été modifié.
+
+%s"</string>
+    <string name="ID550524">"Impossible d'enregistrer d'autres paramètres sonores enregistrés."</string>
+    <string name="ID550525">"Les autres paramètres de réglage du son ne s'appliquent pas si DSD Remastering est activé. Ce paramètre ne s'applique pas à la sortie audio Bluetooth."</string>
+    <string name="ID560000">Rechercher</string>
+    <string name="ID560001">Rech. dans la bibl.</string>
+    <string name="ID560002">"Historique de recherche
+%s"</string>
+    <string name="ID560003">Supprimer cet historique de recherche</string>
+    <string name="ID560004">Supprimer tous les hist. de rech.</string>
+    <string name="ID560005">"Résultats de recherche par titres de chanson
+%s"</string>
+    <string name="ID560006">"Résultats de recherche par titres d'album
+%s"</string>
+    <string name="ID560007">"Résultats de recherche par noms d'artiste
+%s"</string>
+    <string name="ID560008">Recherche associée</string>
+    <string name="ID560501">"Rechercher par titres de chanson, titres d'album ou noms d'artiste."</string>
+    <string name="ID560502">Voulez-vous vraiment supprimer tous les historiques de recherche ?</string>
+    <string name="ID560503">Tous les historiques de recherche ont été supprimés.</string>
+    <string name="abc_action_bar_home_description">"Revenir à l'accueil"</string>
+    <string name="abc_action_bar_up_description">Revenir en haut de la page</string>
+    <string name="abc_action_menu_overflow_description">Autres options</string>
+    <string name="abc_action_mode_done">OK</string>
+    <string name="abc_activity_chooser_view_see_all">Tout afficher</string>
+    <string name="abc_activitychooserview_choose_application">Sélectionner une application</string>
+    <string name="abc_capital_off">NON</string>
+    <string name="abc_capital_on">OUI</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">supprimer</string>
+    <string name="abc_menu_enter_shortcut_label">entrée</string>
+    <string name="abc_menu_function_shortcut_label">Fonction+</string>
+    <string name="abc_menu_meta_shortcut_label">Méta+</string>
+    <string name="abc_menu_shift_shortcut_label">Maj+</string>
+    <string name="abc_menu_space_shortcut_label">espace</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Rechercher…</string>
+    <string name="abc_searchview_description_clear">Effacer la requête</string>
+    <string name="abc_searchview_description_query">Requête de recherche</string>
+    <string name="abc_searchview_description_search">Rechercher</string>
+    <string name="abc_searchview_description_submit">Envoyer la requête</string>
+    <string name="abc_searchview_description_voice">Recherche vocale</string>
+    <string name="abc_shareactionprovider_share_with">Partager avec</string>
+    <string name="abc_shareactionprovider_share_with_application">Partager avec %s</string>
+    <string name="abc_toolbar_collapse_description">Réduire</string>
+    <string name="bottomsheet_action_collapse">Réduire la bottom sheet</string>
+    <string name="bottomsheet_action_expand">Développer la bottom sheet</string>
+    <string name="bottomsheet_action_expand_halfway">Développer en entier</string>
+    <string name="bottomsheet_drag_handle_clicked">A appuyé deux fois sur la poignée de déplacement</string>
+    <string name="bottomsheet_drag_handle_content_description">Poignée de déplacement</string>
+    <string name="call_notification_answer_action">Répondre</string>
+    <string name="call_notification_answer_video_action">Vidéo</string>
+    <string name="call_notification_decline_action">Refuser</string>
+    <string name="call_notification_hang_up_action">Raccrocher</string>
+    <string name="call_notification_incoming_text">Appel entrant</string>
+    <string name="call_notification_ongoing_text">Appel en cours</string>
+    <string name="call_notification_screening_text">"Filtrage d'un appel entrant"</string>
+    <string name="character_counter_content_description">Caractères saisis %1$d sur %2$d</string>
+    <string name="character_counter_overflowed_content_description">Nombre maximal de caractères dépassé : %1$d sur %2$d</string>
+    <string name="clear_text_end_icon_content_description">Effacer le texte</string>
+    <string name="error_a11y_label">Erreur : Non valide</string>
+    <string name="error_icon_content_description">Erreur</string>
+    <string name="exposed_dropdown_menu_content_description">Afficher le menu déroulant</string>
+    <string name="icon_content_description">Icône de la boîte de dialogue</string>
+    <string name="item_view_role_description">Onglet</string>
+    <string name="m3_loading_indicator_content_description">Chargement…</string>
+    <string name="material_clock_toggle_content_description">Sélectionner le format AM ou PM</string>
+    <string name="material_hour_24h_suffix">%1$s heures</string>
+    <string name="material_hour_selection">Sélectionnez une heure</string>
+    <string name="material_hour_suffix">%1$s h</string>
+    <string name="material_minute_selection">Sélectionner des minutes</string>
+    <string name="material_minute_suffix">%1$s min</string>
+    <string name="material_slider_range_end">Fin de plage</string>
+    <string name="material_slider_range_start">Début de plage</string>
+    <string name="material_slider_value">Valeur</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">"Passer en mode horloge pour la saisie de l'heure."</string>
+    <string name="material_timepicker_hour">Heure</string>
+    <string name="material_timepicker_minute">Minute</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">"Sélectionner l'heure"</string>
+    <string name="material_timepicker_text_input_mode_description">"Passer en mode saisie de texte pour la saisie de l'heure."</string>
+    <string name="mtrl_badge_numberless_content_description">Nouvelle notification</string>
+    <string name="mtrl_checkbox_state_description_checked">Cochée</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Partiellement cochée</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Non cochée</string>
+    <string name="mtrl_chip_close_icon_content_description">Supprimer %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Plus de %1$d nouvelles notifications</string>
+    <string name="mtrl_picker_a11y_next_month">Passer au mois suivant</string>
+    <string name="mtrl_picker_a11y_prev_month">Passer au mois précédent</string>
+    <string name="mtrl_picker_announce_current_range_selection">Date de début sélectionnée : %1$s – Date de fin sélectionnée : %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Sélection actuelle : %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">aucune</string>
+    <string name="mtrl_picker_cancel">Annuler</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Sélectionnez une date</string>
+    <string name="mtrl_picker_date_header_unselected">Date sélectionnée</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Date de fin : %1$s</string>
+    <string name="mtrl_picker_invalid_format">Format incorrect.</string>
+    <string name="mtrl_picker_invalid_format_example">Exemple : %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Utiliser %1$s</string>
+    <string name="mtrl_picker_invalid_range">Plage non valide.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">"Accéder à l'année en cours : %1$d"</string>
+    <string name="mtrl_picker_navigate_to_year_description">"Accéder à l'année %1$d"</string>
+    <string name="mtrl_picker_out_of_range">Hors limite : %1$s</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Date de début – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Date de fin</string>
+    <string name="mtrl_picker_range_header_selected">%1$s - %2$s</string>
+    <string name="mtrl_picker_range_header_title">Sélectionnez une période</string>
+    <string name="mtrl_picker_range_header_unselected">Date de début – Date de fin</string>
+    <string name="mtrl_picker_save">Enregistrer</string>
+    <string name="mtrl_picker_start_date_description">Date de début : %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Date</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Date de fin</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Date de début</string>
+    <string name="mtrl_picker_text_input_day_abbr">j</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">a</string>
+    <string name="mtrl_picker_today_description">"Aujourd'hui : %1$s"</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Passer au mode de saisie Agenda</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Appuyer pour passer à la vue \"Agenda\"</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Passer au mode de saisie Texte</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Appuyer pour passer à la vue \"Année\"</string>
+    <string name="mtrl_picker_toggled_to_day_selection">Vue \"Agenda\" activée</string>
+    <string name="mtrl_picker_toggled_to_year_selection">Vue \"Année\" activée</string>
+    <string name="mtrl_timepicker_cancel">Annuler</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="password_toggle_content_description">Afficher le mot de passe</string>
+    <string name="search_menu_title">Rechercher</string>
+    <string name="searchview_clear_text_content_description">Effacer le texte</string>
+    <string name="searchview_navigation_content_description">Retour</string>
+    <string name="side_sheet_accessibility_pane_title">Feuille latérale</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+</resources>

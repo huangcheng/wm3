@@ -1,0 +1,604 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ID500000">확인</string>
+    <string name="ID500001">취소</string>
+    <string name="ID500002">예</string>
+    <string name="ID500003">아니요</string>
+    <string name="ID500004">켬</string>
+    <string name="ID500005">끔</string>
+    <string name="ID500006">사용 가능</string>
+    <string name="ID500007">없음</string>
+    <string name="ID500008">알 수 없음</string>
+    <string name="ID500009">-</string>
+    <string name="ID500010">--</string>
+    <string name="ID500011">----</string>
+    <string name="ID500013">---:--</string>
+    <string name="ID500014">/</string>
+    <string name="ID500015">:</string>
+    <string name="ID500016">삭제</string>
+    <string name="ID500017">완료</string>
+    <string name="ID500018">닫기</string>
+    <string name="ID500019">설정</string>
+    <string name="ID500020">옵션</string>
+    <string name="ID500021">상세 곡 정보</string>
+    <string name="ID500022">제목</string>
+    <string name="ID500023">아티스트</string>
+    <string name="ID500024">앨범 아티스트</string>
+    <string name="ID500025">앨범</string>
+    <string name="ID500026">장르</string>
+    <string name="ID500027">출시 연도</string>
+    <string name="ID500028">작곡가</string>
+    <string name="ID500029">트랙</string>
+    <string name="ID500030">디스크</string>
+    <string name="ID500031">파일 이름</string>
+    <string name="ID500032">파일 위치</string>
+    <string name="ID500033">노래 길이</string>
+    <string name="ID500034">가사 데이터</string>
+    <string name="ID500035">코덱</string>
+    <string name="ID500036">비트율</string>
+    <string name="ID500037">샘플 속도</string>
+    <string name="ID500038">비트 수준</string>
+    <string name="ID500039">kbps</string>
+    <string name="ID500040">kHz</string>
+    <string name="ID500041">MHz</string>
+    <string name="ID500042">bit</string>
+    <string name="ID500043">VBR</string>
+    <string name="ID500044">MP3</string>
+    <string name="ID500045">AAC</string>
+    <string name="ID500046">WMA</string>
+    <string name="ID500047">LinearPCM</string>
+    <string name="ID500048">PCM</string>
+    <string name="ID500049">AIFF</string>
+    <string name="ID500050">FLAC</string>
+    <string name="ID500051">ALAC</string>
+    <string name="ID500052">Apple Lossless</string>
+    <string name="ID500053">DSD</string>
+    <string name="ID500054">APE</string>
+    <string name="ID500055">MQA</string>
+    <string name="ID500056">하이 레졸루션</string>
+    <string name="ID500057">저장 위치</string>
+    <string name="ID500058">내부 저장소</string>
+    <string name="ID500059">SD 카드</string>
+    <string name="ID500060">작업 설명서</string>
+    <string name="ID500061">%1$s kHz / %2$s bit</string>
+    <string name="ID500062">가사 표시</string>
+    <string name="ID500064">설정 초기화</string>
+    <string name="ID500065">음악 플레이어 정보</string>
+    <string name="ID500066">"Version %1$s
+©%2$s
+Sony Corporation"</string>
+    <string name="ID500067">기타</string>
+    <string name="ID500068">자동</string>
+    <string name="ID500069">음악 플레이어</string>
+    <string name="ID500072">조정</string>
+    <string name="ID500073">현재 설정 저장</string>
+    <string name="ID500074">저장 위치 선택</string>
+    <string name="ID500077">하이 레졸루션 품질</string>
+    <string name="ID500082">TRACK %02d</string>
+    <string name="ID500098">%s</string>
+    <string name="ID500100">입력 지우기</string>
+    <string name="ID500104">999+</string>
+    <string name="ID500105">다시 표시 안함</string>
+    <string name="ID500106">앨범의 모든 곡</string>
+    <string name="ID500107">이 아티스트의 앨범</string>
+    <string name="ID500108">ON</string>
+    <string name="ID500109">OFF</string>
+    <string name="ID500110">곡</string>
+    <string name="ID500111">앨범</string>
+    <string name="ID500112">아티스트</string>
+    <string name="ID500116">-----:--</string>
+    <string name="ID500117">하이 레졸루션</string>
+    <string name="ID500118">CD 품질</string>
+    <string name="ID500119">압축</string>
+    <string name="ID500120">로드 중…</string>
+    <string name="ID500121">31</string>
+    <string name="ID500122">62</string>
+    <string name="ID500123">125</string>
+    <string name="ID500124">250</string>
+    <string name="ID500125">500</string>
+    <string name="ID500126">1K</string>
+    <string name="ID500127">2K</string>
+    <string name="ID500128">4K</string>
+    <string name="ID500129">8K</string>
+    <string name="ID500130">16K</string>
+    <string name="ID500131">ON</string>
+    <string name="ID500132">OFF</string>
+    <string name="ID500133">Hz</string>
+    <string name="ID500134">dB</string>
+    <string name="ID500135">증가</string>
+    <string name="ID500136">감소</string>
+    <string name="ID500137">저장소 선택</string>
+    <string name="ID500138">가져올 폴더</string>
+    <string name="ID500139">폴더 위치</string>
+    <string name="ID500140">상세 폴더 정보</string>
+    <string name="ID500500">"삭제하시겠습니까?
+
+%s"</string>
+    <string name="ID500501">"삭제되었습니다.
+
+%s"</string>
+    <string name="ID500502">삭제할 수 없음.</string>
+    <string name="ID500503">"아래 항목을 삭제하시겠습니까?
+참고:
+삭제하는 중에 SD 카드를 제거하지 마십시오.
+
+%s"</string>
+    <string name="ID500504">SD 카드가 없습니다. SD 카드를 넣으십시오.</string>
+    <string name="ID500505">"기다려주십시오.
+
+참고: 프로세스를 처리하는 동안 전원을 끄지 마십시오."</string>
+    <string name="ID500506">사용할 수 있는 가사 데이터가 없습니다.</string>
+    <string name="ID500507">가사 데이터를 읽을 수 없습니다.</string>
+    <string name="ID500508">수정 불가</string>
+    <string name="ID500511">"추가되었습니다.
+
+%s"</string>
+    <string name="ID500515">"저장되었습니다.
+
+%s"</string>
+    <string name="ID500516">"변경사항이 저장되지 않습니다.
+계속하시겠습니까?"</string>
+    <string name="ID500517">"이렇게 하면 음악 플레이어의 설정이 초기 상태로 복원됩니다. 라이브러리 및 사운드 조정은 변경되지 않습니다.
+계속하시겠습니까?"</string>
+    <string name="ID500518">음악 플레이어의 설정이 초기화되었습니다.</string>
+    <string name="ID500524">"바꾸시겠습니까?
+
+%s"</string>
+    <string name="ID500525">"%s
+
+저장된 설정을 현재 설정으로 덮어씁니다.
+계속하시겠습니까?"</string>
+    <string name="ID500527">"그러면 사운드 조정이 초기 상태로 복원됩니다. 저장된 사운드 설정은 변경되지 않습니다.
+계속하시겠습니까?"</string>
+    <string name="ID500528">사운드 조정이 초기화되었습니다.</string>
+    <string name="ID500540">일치하는 항목이 없습니다.</string>
+    <string name="ID500541">컨텍스트 메뉴에서 즐겨찾는 앨범을 추가합니다.</string>
+    <string name="ID500542">컨텍스트 메뉴에서 즐겨찾는 재생 목록을 추가합니다.</string>
+    <string name="ID500543">음악 플레이어로 이동하려면 두 번 탭하십시오.</string>
+    <string name="ID500544">"로딩 완료.
+
+%s"</string>
+    <string name="ID500547">"그러면 사운드 조정이 초기 상태로 복원됩니다.
+계속하시겠습니까?"</string>
+    <string name="ID510000">재생</string>
+    <string name="ID510001">일시 중지</string>
+    <string name="ID510002">재생 화면</string>
+    <string name="ID510005">테이프 재생 화면 표시</string>
+    <string name="ID510006">이전</string>
+    <string name="ID510007">다음</string>
+    <string name="ID510008">재생</string>
+    <string name="ID510009">셔플</string>
+    <string name="ID510010">반복</string>
+    <string name="ID510011">반복 끔</string>
+    <string name="ID510012">1곡 반복</string>
+    <string name="ID510013">모두 반복</string>
+    <string name="ID510014">재생 범위</string>
+    <string name="ID510015">모든 범위</string>
+    <string name="ID510016">선택 범위</string>
+    <string name="ID510017">카세트 테이프 화면으로 재생</string>
+    <string name="ID510019">DSD용 USB 출력</string>
+    <string name="ID510020">DoP</string>
+    <string name="ID510021">DSD 재생 시 필터링</string>
+    <string name="ID510022">느린 롤오프</string>
+    <string name="ID510023">빠른 롤오프</string>
+    <string name="ID510024">DSD 재생 시 게인</string>
+    <string name="ID510025">0 dB</string>
+    <string name="ID510026">-3 dB</string>
+    <string name="ID510029">USB 오디오 출력</string>
+    <string name="ID510030">블루투스 오디오 출력</string>
+    <string name="ID510031">"켠
+셔플"</string>
+    <string name="ID510032">"끈
+셔플"</string>
+    <string name="ID510033">"작업 설명서
+재생 화면"</string>
+    <string name="ID510039">스테레오 미니:</string>
+    <string name="ID510040">밸런싱된 표준:</string>
+    <string name="ID510043">셔플 모드로 이 목록 재생</string>
+    <string name="ID510044">다음 재생</string>
+    <string name="ID510045">오디오 재생 시간</string>
+    <string name="ID510047">USB DAC</string>
+    <string name="ID510050">INPUT</string>
+    <string name="ID510051">No signal</string>
+    <string name="ID510052">입력 없음</string>
+    <string name="ID510500">재생 화면으로 이동하려면 미니 플레이어를 두 번 탭하십시오.</string>
+    <string name="ID510502">스와이프하여 화면 사이를 이동합니다.</string>
+    <string name="ID510503">선택한 곡이 포함된 목록이 끝나면 다음 목록으로 넘어갑니다.</string>
+    <string name="ID510504">선택한 곡이 포함된 목록만 재생합니다.</string>
+    <string name="ID510505">재생 화면을 표시할 때 일정 시간이 지나면 카세트 테이프를 표시합니다.</string>
+    <string name="ID510507">출력 기기에서 자동으로 DSD-RAW 및 PCM 중에 선택합니다.</string>
+    <string name="ID510508">11.2MHz의 샘플 속도로 DSD 형식의 곡을 출력할 수 없습니다.</string>
+    <string name="ID510511">숨소리가 많은 음성, 현악기처럼 표현이 많은 음악에서 DSD 특유의 감미로운 사운드를 얻을 때 좋습니다.</string>
+    <string name="ID510512">장르와 관계없이 힘이 넘치는 음악에서 명쾌하게 울펴퍼지는 사운드를 들을 때 유용합니다.</string>
+    <string name="ID510513">PCM과 같은 수준으로 설정하세요. 일부 노래에서는 왜곡이 발생할 수 있습 니다.</string>
+    <string name="ID510514">권장 게인 설정</string>
+    <string name="ID510515">재생할 수 없습니다.</string>
+    <string name="ID510516">재생할 수 없습니다. 지원되지 않는 파일 형식입니다.</string>
+    <string name="ID510517">재생할 수 없음: 파일이 존재하지 않습니다.</string>
+    <string name="ID510518">카세트 테이프가 표시됩니다. 재생 화면으로 돌아려면 두 번 탭하십시오.</string>
+    <string name="ID510519">다음 화면으로 이동하려면 왼쪽 또는 오른쪽으로 스와이프하십시오.</string>
+    <string name="ID510520">현재 재생중인 곡을 삭제하시겠습니까?</string>
+    <string name="ID510522">"사운드 조정 화면으로 이동하려면 화면을 위로 스와이프하세요.
+라이브러리 맨 위 화면으로 이동하려면 화면을 아래쪽으로 스와이프하세요.
+즐겨찾기 화면으로 이동하려면 화면을 왼쪽으로 스와이프하세요.
+대기열 재생 화면으로 이동하려면 화면을 오른쪽으로 스와이프하세요."</string>
+    <string name="ID510523">"현재 재생 중인 곡이 끝나면 재생됩니다.
+
+%s"</string>
+    <string name="ID510524">CUE 시트 재생 중에는 이 작업을 수행할 수 없습니다.</string>
+    <string name="ID510527">"재생 기기 연결이 확인되지 않습니다.
+연결 시도 중에 표시되는 USB 설정에서 USB DAC를 선택하십시오."</string>
+    <string name="ID510528">"헤드폰 잭으로 USB DAC 오디오를 출력할 수 없습니다.
+출력 위치를 확인하십시오."</string>
+    <string name="ID510529">USB DAC 기능을 켜시겠습니까?</string>
+    <string name="ID510530">USB DAC 기능을 끄시겠습니까?</string>
+    <string name="ID510531">이전/다음 곡의 경우 재생버튼 영역에서 왼쪽/오른쪽으로 스와이프하십시오.</string>
+    <string name="ID510532">"사운드 조정 화면으로 이동하려면 화면에서 위로 스와이프하세요.
+라이브러리 맨 위 화면으로 이동하려면 화면에서 아래쪽으로 스와이프하세요.
+즐겨찾기 화면으로 이동하려면 재생 버튼 영역 밖에서 왼쪽으로 스와이프하세요.
+대기열 재생 화면으로 이동하려면 재생 버튼 영역 밖에서 오른쪽으로 스와이프하세요.
+다음 곡을 재생하려면 재생 버튼 영역에서 왼쪽으로 스와이프하세요.
+이전 곡을 재생하려면 재생 버튼 영역에서 오른쪽으로 스와이프하세요."</string>
+    <string name="ID520000">라이브러리 맨 위</string>
+    <string name="ID520001">전체</string>
+    <string name="ID520002">전</string>
+    <string name="ID520003">etc.</string>
+    <string name="ID520004">모든 곡</string>
+    <string name="ID520005">최신순</string>
+    <string name="ID520006">폴더</string>
+    <string name="ID520007">CUE 시트</string>
+    <string name="ID520008">라이브러리</string>
+    <string name="ID520009">재생 목록</string>
+    <string name="ID520010">재생 대기열</string>
+    <string name="ID520022">★ 즐겨찾기</string>
+    <string name="ID520024">재생 목록에 추가</string>
+    <string name="ID520028">다른 재생 목록에 추가</string>
+    <string name="ID520030">이 목록에서 삭제</string>
+    <string name="ID520031">모두 삭제</string>
+    <string name="ID520033">곡 순서 편집</string>
+    <string name="ID520034">표시할 항목 선택</string>
+    <string name="ID520035">표시 항목 설정 초기화</string>
+    <string name="ID520036">데이터베이스 업데이트</string>
+    <string name="ID520037">데이터베이스 재구축</string>
+    <string name="ID520038">데이터베이스</string>
+    <string name="ID520039">데이터베이스 만드는 중</string>
+    <string name="ID520040">컨텍스트 메뉴</string>
+    <string name="ID520041">아티스트 목록 표시</string>
+    <string name="ID520043">옵션 메뉴</string>
+    <string name="ID520044">추가할 목록 선택</string>
+    <string name="ID520045">"추가된
+즐겨찾기"</string>
+    <string name="ID520046">"추가 안 된
+즐겨찾기"</string>
+    <string name="ID520047">"작업 설명서
+라이브러리 맨 위"</string>
+    <string name="ID520048">즐겨찾기</string>
+    <string name="ID520050">새 재생 목록</string>
+    <string name="ID520051">새 재생 목록 만들기</string>
+    <string name="ID520052">모든 재생 목록 삭제</string>
+    <string name="ID520053">재생 목록 이름</string>
+    <string name="ID520054">재생 목록 이름 바꾸기</string>
+    <string name="ID520055">곡</string>
+    <string name="ID520056">앨범 순서 편집</string>
+    <string name="ID520057">재생 목록 순서 편집</string>
+    <string name="ID520058">즐겨찾기 순서 편집</string>
+    <string name="ID520059">즐겨찾기에 추가</string>
+    <string name="ID520060">재생 대기열 끝에 추가</string>
+    <string name="ID520061">재생 대기열을 비우고 추가</string>
+    <string name="ID520062">편집된 재생 대기열</string>
+    <string name="ID520063">"즐겨찾기 내 곡
+%s"</string>
+    <string name="ID520064">"즐겨찾기 내 앨범
+%s"</string>
+    <string name="ID520065">"즐겨찾기 내 재생 목록
+%s"</string>
+    <string name="ID520066">폴더 추가</string>
+    <string name="ID520067">이 폴더 추가</string>
+    <string name="ID520068">이 폴더 삭제</string>
+    <string name="ID520500">재생할 곡 없음.</string>
+    <string name="ID520501">재생할 곡 없음. 연결된 기기에서 곡을 전송하거나 곡을 다운로드합니다.</string>
+    <string name="ID520504">CUE 시트가 없습니다.</string>
+    <string name="ID520505">재생 대기열이 비었습니다.</string>
+    <string name="ID520506">"이 설정을 사용하기 위해 데이터베이스를 업데이트하시겠습니까?
+
+팁: 언제든지 라이브러리 맨 위 화면의 데이터베이스 업데이트 버튼으로 업데이트할 수 있습니다."</string>
+    <string name="ID520507">데이터베이스 오류가 발생했습니다. 옵션 메뉴의 설정에서 데이터베이스 재구축을 선택하십시오.</string>
+    <string name="ID520508">모든 항목을 숨길 수 없습니다. 항목을 하나 이상 선택하십시오.</string>
+    <string name="ID520509">표시 항목 설정을 초기 구성으로 복원하시겠습니까?</string>
+    <string name="ID520510">"항목의 순서를 변경하려면 항목을 길게 누르십시오.
+USB DAC를 탭하여 USB DAC 기능을 사용하십시오."</string>
+    <string name="ID520511">데이터베이스를 업데이트하려면 탭하십시오.</string>
+    <string name="ID520512">데이터베이스를 업데이트하시겠습니까?</string>
+    <string name="ID520513">데이터베이스가 업데이트되었습니다.</string>
+    <string name="ID520514">데이터베이스가 재구축되었습니다.</string>
+    <string name="ID520515">데이터베이스 오류가 발생했습니다.</string>
+    <string name="ID520516">"음악 데이터베이스를 재구축합니다. 시간이 오래 걸릴 수 있습니다.
+계속하시겠습니까?"</string>
+    <string name="ID520517">재생 화면의 즐겨찾기 버튼이나 각 곡의 컨텍스트 메뉴를 통해 곡을 추가합니다.</string>
+    <string name="ID520518">옵션 메뉴나 컨텍스트 메뉴에서 곡을 추가합니다.</string>
+    <string name="ID520519">곡 아티스트로 정렬합니다.</string>
+    <string name="ID520520">앨범 아티스트로 정렬합니다.</string>
+    <string name="ID520526">"업데이트할 수 없습니다.
+
+%s"</string>
+    <string name="ID520528">이 곡은 이미 목록에 추가되었습니다. 다시 추가하시겠습니까?</string>
+    <string name="ID520529">이 곡 중 일부는 이미 목록에 추가되었습니다. 목록에 없는 곡만 추가하시겠습니까?</string>
+    <string name="ID520530">목록에 이미 추가된 곡을 포함하여 모든 곡을 추가하시겠습니까?</string>
+    <string name="ID520531">"삭제되었습니다.
+
+%s"</string>
+    <string name="ID520532">"목록에서 모든 곡을 삭제하시겠습니까?
+
+%s"</string>
+    <string name="ID520533">"모든 곡이 목록에서 삭제되었습니다.
+
+%s"</string>
+    <string name="ID520534">CUE 시트에서는 이 작업을 수행할 수 없습니다.</string>
+    <string name="ID520535">음악 데이터베이스를 재구축합니다.</string>
+    <string name="ID520536">데이터베이스를 업데이트합니다.</string>
+    <string name="ID520537">"모든 곡이 이미 목록에 추가되었습니다.
+다시 추가하시겠습니까?"</string>
+    <string name="ID520538">데이터베이스를 업데이트하려면 데이터베이스 업데이트 버튼을 두 번 탭하십시오.</string>
+    <string name="ID520539">"각 기능은 라이브러리 맨 위 화면에서 이용할 수 있습니다.
+항목의 순서를 변경하려면 항목을 길게 누르십시오.
+USB DAC 기능을 활성화하려면 USB DAC를 두 번 탭하십시오."</string>
+    <string name="ID520540">"재생 목록이 만들어졌습니다.
+
+%s"</string>
+    <string name="ID520541">다른 재생 목록을 추가할 수 없음</string>
+    <string name="ID520542">모든 재생 목록을 삭제하시겠습니까?</string>
+    <string name="ID520543">모든 재생 목록이 삭제되었습니다.</string>
+    <string name="ID520544">재생 목록의 이름이 바뀌었습니다.</string>
+    <string name="ID520545">옵션 메뉴에서 재생 목록을 추가합니다.</string>
+    <string name="ID520546">"이미 즐겨찾기에 추가되었습니다.
+
+%s"</string>
+    <string name="ID520547">"컴퓨터에서 전송된 재생 목록을 편집할 수 없음.
+
+팁:
+음악 플레이어 앱에 생성된 재생 목록에 곡을 추가하면 이 재생 목록을 수정할 수 있습니다. 자세한 내용은 도움말 안내를 참조하십시오."</string>
+    <string name="ID520548">"재생 대기열 끝에 추가되었습니다.
+
+%s"</string>
+    <string name="ID520549">"재생 대기열에서 모든 항목을 삭제한 후 선택한 항목을 추가했습니다.
+
+%s"</string>
+    <string name="ID520550">즐겨찾기의 곡 목록을 모두 삭제하시겠습니까?</string>
+    <string name="ID520551">즐겨찾기의 앨범 목록을 모두 삭제하시겠습니까?</string>
+    <string name="ID520552">즐겨찾기의 재생 목록 목록을 모두 삭제하시겠습니까?</string>
+    <string name="ID520553">즐겨찾기의 곡 목록에서 모든 항목이 삭제되었습니다.</string>
+    <string name="ID520554">즐겨찾기의 앨범 목록에서 모든 항목이 삭제되었습니다.</string>
+    <string name="ID520555">즐겨찾기의 재생 목록 목록에서 모든 항목이 삭제되었습니다.</string>
+    <string name="ID520556">"가져올 폴더를 추가하시겠습니까?
+
+내부 저장소
+
+%s"</string>
+    <string name="ID520557">추가로 폴더를 추가할 수 없습니다.</string>
+    <string name="ID520558">8번째 폴더 수준 이상으로 가져올 수 없습니다.</string>
+    <string name="ID520559">"가져올 폴더에서 삭제하시겠습니까?
+
+%s"</string>
+    <string name="ID520560">항목의 순서를 변경하려면 항목을 길게 누르십시오.</string>
+    <string name="ID520561">"각 기능은 라이브러리 맨 위 화면에서 이용할 수 있습니다.
+항목의 순서를 변경하려면 항목을 길게 누르십시오."</string>
+    <string name="ID520562">데이터베이스에 가져올 폴더를 선택하십시오.</string>
+    <string name="ID520563">"이미 추가되었습니다.
+
+%s"</string>
+    <string name="ID520564">"가져올 폴더를 추가하시겠습니까?
+
+SD 카드
+
+%s"</string>
+    <string name="ID540505">음악 플레이어를 사용하려면, 음악 플레이어가 기기의 파일에 액세스하도록 허용하십시오.</string>
+    <string name="ID550001">사운드 조정</string>
+    <string name="ID550002">사운드 조정 정보</string>
+    <string name="ID550003">사운드 조정 설정 초기화</string>
+    <string name="ID550004">"작업 설명서
+사운드 조정 설정"</string>
+    <string name="ID550005">저장된 사운드 설정</string>
+    <string name="ID550006">저장된 사운드 설정 1</string>
+    <string name="ID550007">저장된 사운드 설정 2</string>
+    <string name="ID550008">저장된 사운드 설정 3</string>
+    <string name="ID550009">다이렉트 소스</string>
+    <string name="ID550011">다이렉트 소스: 켜짐</string>
+    <string name="ID550013">ClearAudio+</string>
+    <string name="ID550015">이퀄라이저</string>
+    <string name="ID550016">이퀄라이저 조정</string>
+    <string name="ID550017">프리셋</string>
+    <string name="ID550018">프리셋 설정</string>
+    <string name="ID550019">끔</string>
+    <string name="ID550020">플랫</string>
+    <string name="ID550021">보컬</string>
+    <string name="ID550022">부드러움</string>
+    <string name="ID550023">신남</string>
+    <string name="ID550024">밝음</string>
+    <string name="ID550025">편안함</string>
+    <string name="ID550026">커스텀 1</string>
+    <string name="ID550027">커스텀 2</string>
+    <string name="ID550028">DC 위상 선형화기</string>
+    <string name="ID550029">유형</string>
+    <string name="ID550030">유형 선택</string>
+    <string name="ID550031">A LOW 유형</string>
+    <string name="ID550032">A STANDARD 유형</string>
+    <string name="ID550033">A HIGH 유형</string>
+    <string name="ID550034">B LOW 유형</string>
+    <string name="ID550035">B STANDARD 유형</string>
+    <string name="ID550036">B HIGH 유형</string>
+    <string name="ID550037">동적 노멀라이저</string>
+    <string name="ID550038">DSEE Ultimate™</string>
+    <string name="ID550039">비닐 프로세서</string>
+    <string name="ID550040">표준</string>
+    <string name="ID550041">턴테이블 공명</string>
+    <string name="ID550042">암 공명</string>
+    <string name="ID550043">표면 노이즈</string>
+    <string name="ID550044">DIRECT</string>
+    <string name="ID550046">DSD 리마스터링</string>
+    <string name="ID550049">저장된 사운드 설정 로드</string>
+    <string name="ID550050">저장된 사운드 설정 저장</string>
+    <string name="ID550051">새로 저장된 사운드 설정 저장</string>
+    <string name="ID550052">새로 저장된 사운드 설정</string>
+    <string name="ID550053">저장된 사운드 설정 이름</string>
+    <string name="ID550054">저장된 사운드 설정 이름 바꾸기</string>
+    <string name="ID550055">저장된 사운드 설정 상세 정보</string>
+    <string name="ID550500">한 단계의 작업으로 고급 디지털 신호 처리를 적용합니다.</string>
+    <string name="ID550501">저주파 위상 특성을 기존 아날로그 앰프와 더 가깝게 만듭니다.</string>
+    <string name="ID550502">저주파 응답을 아날로그 앰프에 더 가깝게 만듭니다.</string>
+    <string name="ID550503">노래 간 볼륨 차이를 최소화합니다.</string>
+    <string name="ID550504">AI 기술을 사용해 원음의 주파수 응답과 다이나믹 레인지를 정확하게 재현합니다.</string>
+    <string name="ID550505">턴테이블에 있는 레코드의 따뜻하고 다양한 재생을 재생성합니다.</string>
+    <string name="ID550506">꺼진 사운드 조정을 켜려면 다이렉트 소스를 끄세요.</string>
+    <string name="ID550507">ClearAudio+가 켜졌을 때 다른 사운드 조정 설정이 적용되지 않습니다.</string>
+    <string name="ID550508">사운드 조정이 USB 오디오 출력에 적용되지 않습니다.</string>
+    <string name="ID550510">탭하여 모든 사운드 조정 활성화 또는 비활성화를 전환하십시오.</string>
+    <string name="ID550513">모든 주파수 대역 설정값은 0으로 되돌아갑니다. 계속하시겠습니까?</string>
+    <string name="ID550514">다이렉트 소스 스위치를 두 번 탭하여 모든 사운드 조정 설정을 활성화 또는 비활성화하십시오.</string>
+    <string name="ID550516">이 설정은 블루투스 오디오 출력에 적용되지 않습니다.</string>
+    <string name="ID550517">"블루투스 오디오가 출력되고 있습니다.
+다이렉트 소스 설정을 바꾸면 볼륨이 변경됩니다."</string>
+    <string name="ID550518">모든 PCM 신호가 DSD 신호로 변환되었습니다.</string>
+    <string name="ID550519">DSD 리마스터링이 실행 중일 때는 다른 사운드 조정 설정이 적용되지 않습니다.</string>
+    <string name="ID550520">현재 사운드 조정 설정을 저장하십시오.</string>
+    <string name="ID550521">현재 사운드 조정 설정을 저장된 사운드 설정 버튼을 통해 저장하십시오.</string>
+    <string name="ID550522">현재 사운드 조정 설정을 저장된 사운드 설정으로 저장하십시오.</string>
+    <string name="ID550523">"저장된 사운드 설정 이름을 변경했습니다.
+
+%s"</string>
+    <string name="ID550524">저장된 사운드 설정을 추가로 저장할 수 없음</string>
+    <string name="ID550525">"DSD 리마스터링이 실행 중일 때는 다른 사운드 조정 설정이 적용되지 않습니다.
+이 설정은 블루투스 오디오 출력에 적용되지 않습니다."</string>
+    <string name="ID560000">검색</string>
+    <string name="ID560001">라이브러리 검색</string>
+    <string name="ID560002">"검색 기록
+%s"</string>
+    <string name="ID560003">이 검색 기록 삭제</string>
+    <string name="ID560004">모든 검색 기록 삭제</string>
+    <string name="ID560005">"곡 제목별 결과 검색
+%s"</string>
+    <string name="ID560006">"앨범 제목별 결과 검색
+%s"</string>
+    <string name="ID560007">"아티스트 이름별 결과 검색
+%s"</string>
+    <string name="ID560008">관련 항목 검색</string>
+    <string name="ID560501">노래 제목, 앨범 제목 또는 아티스트 이름별로 검색합니다.</string>
+    <string name="ID560502">모든 검색 기록을 삭제하시겠습니까?</string>
+    <string name="ID560503">모든 검색 기록이 삭제되었습니다.</string>
+    <string name="abc_action_bar_home_description">홈으로 이동</string>
+    <string name="abc_action_bar_up_description">위로 이동</string>
+    <string name="abc_action_menu_overflow_description">추가 옵션</string>
+    <string name="abc_action_mode_done">완료</string>
+    <string name="abc_activity_chooser_view_see_all">전체 보기</string>
+    <string name="abc_activitychooserview_choose_application">앱 선택</string>
+    <string name="abc_capital_off">사용 중지</string>
+    <string name="abc_capital_on">사용</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">Delete</string>
+    <string name="abc_menu_enter_shortcut_label">Enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">스페이스바</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">검색...</string>
+    <string name="abc_searchview_description_clear">검색어 삭제</string>
+    <string name="abc_searchview_description_query">검색어</string>
+    <string name="abc_searchview_description_search">검색</string>
+    <string name="abc_searchview_description_submit">검색어 보내기</string>
+    <string name="abc_searchview_description_voice">음성 검색</string>
+    <string name="abc_shareactionprovider_share_with">공유 대상:</string>
+    <string name="abc_shareactionprovider_share_with_application">%s과(와) 공유</string>
+    <string name="abc_toolbar_collapse_description">접기</string>
+    <string name="bottomsheet_action_collapse">하단 시트 접기</string>
+    <string name="bottomsheet_action_expand">하단 시트 펼치기</string>
+    <string name="bottomsheet_action_expand_halfway">반만 펼치기</string>
+    <string name="bottomsheet_drag_handle_clicked">두 번 탭한 드래그 핸들</string>
+    <string name="bottomsheet_drag_handle_content_description">드래그 핸들</string>
+    <string name="call_notification_answer_action">통화</string>
+    <string name="call_notification_answer_video_action">동영상</string>
+    <string name="call_notification_decline_action">거절</string>
+    <string name="call_notification_hang_up_action">전화 끊기</string>
+    <string name="call_notification_incoming_text">수신 전화</string>
+    <string name="call_notification_ongoing_text">진행 중인 통화</string>
+    <string name="call_notification_screening_text">수신 전화 검사 중</string>
+    <string name="character_counter_content_description">입력된 글자 %1$d/%2$d</string>
+    <string name="character_counter_overflowed_content_description">글자 수 제한이 초과되었습니다(%1$d/%2$d).</string>
+    <string name="clear_text_end_icon_content_description">텍스트 삭제</string>
+    <string name="error_a11y_label">오류: 잘못됨</string>
+    <string name="error_icon_content_description">오류</string>
+    <string name="exposed_dropdown_menu_content_description">드롭다운 메뉴 표시</string>
+    <string name="icon_content_description">대화상자 아이콘</string>
+    <string name="item_view_role_description">탭</string>
+    <string name="m3_loading_indicator_content_description">로드 중</string>
+    <string name="material_clock_toggle_content_description">오전 또는 오후를 선택하세요.</string>
+    <string name="material_hour_24h_suffix">%1$s시간</string>
+    <string name="material_hour_selection">시간 선택</string>
+    <string name="material_hour_suffix">%1$s시 정각</string>
+    <string name="material_minute_selection">분 선택</string>
+    <string name="material_minute_suffix">%1$s분</string>
+    <string name="material_slider_range_end">범위 끝</string>
+    <string name="material_slider_range_start">범위 시작</string>
+    <string name="material_slider_value">값</string>
+    <string name="material_timepicker_am">오전</string>
+    <string name="material_timepicker_clock_mode_description">시간 입력을 위해 시계 모드로 전환합니다.</string>
+    <string name="material_timepicker_hour">시간</string>
+    <string name="material_timepicker_minute">분</string>
+    <string name="material_timepicker_pm">오후</string>
+    <string name="material_timepicker_select_time">시간 선택</string>
+    <string name="material_timepicker_text_input_mode_description">시간 입력을 위해 텍스트 입력 모드로 전환합니다.</string>
+    <string name="mtrl_badge_numberless_content_description">새 알림</string>
+    <string name="mtrl_checkbox_state_description_checked">선택됨</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">일부 선택됨</string>
+    <string name="mtrl_checkbox_state_description_unchecked">선택되지 않음</string>
+    <string name="mtrl_chip_close_icon_content_description">%1$s 삭제</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">새 알림 %1$d개 초과</string>
+    <string name="mtrl_picker_a11y_next_month">다음 달로 변경</string>
+    <string name="mtrl_picker_a11y_prev_month">이전 달로 변경</string>
+    <string name="mtrl_picker_announce_current_range_selection">시작일 선택: %1$s, 종료일 선택: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">현재 %1$s 선택됨</string>
+    <string name="mtrl_picker_announce_current_selection_none">없음</string>
+    <string name="mtrl_picker_cancel">취소</string>
+    <string name="mtrl_picker_confirm">확인</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">날짜 선택</string>
+    <string name="mtrl_picker_date_header_unselected">선택한 날짜</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">종료일: %1$s</string>
+    <string name="mtrl_picker_invalid_format">형식이 잘못되었습니다.</string>
+    <string name="mtrl_picker_invalid_format_example">예: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">올바른 형식: %1$s</string>
+    <string name="mtrl_picker_invalid_range">날짜 범위가 잘못되었습니다.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">현재 연도(%1$d)로 이동</string>
+    <string name="mtrl_picker_navigate_to_year_description">%1$d년으로 이동</string>
+    <string name="mtrl_picker_out_of_range">%1$s은 범위를 벗어난 날짜입니다.</string>
+    <string name="mtrl_picker_range_header_only_end_selected">시작일~%1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s~종료일</string>
+    <string name="mtrl_picker_range_header_selected">%1$s~%2$s</string>
+    <string name="mtrl_picker_range_header_title">기간 선택</string>
+    <string name="mtrl_picker_range_header_unselected">시작일~종료일</string>
+    <string name="mtrl_picker_save">저장</string>
+    <string name="mtrl_picker_start_date_description">시작일: %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">날짜</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">종료일</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">시작일</string>
+    <string name="mtrl_picker_text_input_day_abbr">일</string>
+    <string name="mtrl_picker_text_input_month_abbr">월</string>
+    <string name="mtrl_picker_text_input_year_abbr">년</string>
+    <string name="mtrl_picker_today_description">오늘(%1$s)</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">캘린더 입력 모드로 전환</string>
+    <string name="mtrl_picker_toggle_to_day_selection">탭하여 캘린더 뷰로 전환</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">텍스트 입력 모드로 전환</string>
+    <string name="mtrl_picker_toggle_to_year_selection">탭하여 연도 뷰로 전환</string>
+    <string name="mtrl_picker_toggled_to_day_selection">캘린더 보기로 전환됨</string>
+    <string name="mtrl_picker_toggled_to_year_selection">연도별 보기로 전환됨</string>
+    <string name="mtrl_timepicker_cancel">취소</string>
+    <string name="mtrl_timepicker_confirm">확인</string>
+    <string name="password_toggle_content_description">비밀번호 표시</string>
+    <string name="search_menu_title">검색</string>
+    <string name="searchview_clear_text_content_description">텍스트 삭제</string>
+    <string name="searchview_navigation_content_description">뒤로</string>
+    <string name="side_sheet_accessibility_pane_title">사이드 시트</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+</resources>
