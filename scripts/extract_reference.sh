@@ -12,8 +12,8 @@ OUT="$ROOT/reference"
 
 mkdir -p "$OUT"
 cp "$APK" "$OUT/apk.zip"
-rm -rf "$OUT/decoded" "$OUT/sources"
+rm -rf "$OUT/decoded" "$OUT/sources" "$OUT/jadx"
 apktool d -f -s "$OUT/apk.zip" -o "$OUT/decoded"
-jadx -d "$OUT/sources" --show-bad-code -q "$OUT/apk.zip" || rc=$?
-if [[ ${rc:-0} -ne 0 && ! -d "$OUT/sources/sources" ]]; then exit "$rc"; fi
+jadx -d "$OUT/jadx" --show-bad-code -q "$OUT/apk.zip" || rc=$?
+if [[ ${rc:-0} -ne 0 && ! -d "$OUT/jadx/sources" ]]; then exit "$rc"; fi
 echo "reference extraction complete: $OUT"
