@@ -80,6 +80,12 @@ class AppPreferences(context: Context) {
         get() = prefs.getInt(KEY_PLAYBACK_RANGE, 0)
         set(value) { prefs.edit().putInt(KEY_PLAYBACK_RANGE, value).apply() }
 
+    var queueIndex: Int
+        get() = prefs.getInt(KEY_QUEUE_INDEX, 0)
+        set(value) { prefs.edit().putInt(KEY_QUEUE_INDEX, value).apply() }
+
+    fun saveQueueIndex(index: Int) { queueIndex = index }
+
     var hideVideo: Boolean
         get() = prefs.getBoolean(KEY_HIDE_VIDEO, false)
         set(value) { prefs.edit().putBoolean(KEY_HIDE_VIDEO, value).apply() }
@@ -120,5 +126,6 @@ class AppPreferences(context: Context) {
         const val KEY_PLAYBACK_RANGE = "KEY_PLAYBACK_RANGE"
         const val KEY_HIDE_VIDEO = "KEY_HIDE_VIDEO"
         const val KEY_DSD_GAIN = "KEY_DSD_GAIN"
+        const val KEY_QUEUE_INDEX = "KEY_QUEUE_INDEX"
     }
 }
