@@ -1,5 +1,7 @@
 package com.sony.walkman.xperia.wm3
 
+import android.Manifest
+import android.content.pm.PackageManager
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -8,9 +10,10 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import com.sony.walkman.xperia.wm3.core.data.db.AlbumEntity
+import androidx.core.app.ActivityCompat
+import androidx.core.content.ContextCompat
 import com.sony.walkman.xperia.wm3.core.data.db.MediaDatabase
-import com.sony.walkman.xperia.wm3.core.data.db.TrackEntity
+import com.sony.walkman.xperia.wm3.core.data.scanner.MediaScanner
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -26,14 +29,19 @@ class MainActivity : ComponentActivity() {
                 Column(Modifier.fillMaxSize(), verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally) {
                     Text(status)
                     Button(onClick = {
-                        scope.launch {
-                            status = withContext(Dispatchers.IO) {
-                                val albumId = db.albumDao().upsert(AlbumEntity(albumKey = "k1", album = "Test Album"))
-                                db.trackDao().upsert(TrackEntity(data = "/music/a.mp3", title = "Test", albumId = albumId))
-                                "tracks=" + db.trackDao().getAllTracks().size
+                        val perm = if (android.os.Build.VERSION.SDK_INT >= 33) Manifest.permission.READ_MEDIA_AUDIO else Manifest.permission.READ_EXTERNAL_STORAGE
+                        if (ContextCompat.checkSelfPermission(this@MainActivity, perm) != PackageManager.PERMISSION_GRANTED) {
+                            ActivityCompat.requestPermissions(this@MainActivity, arrayOf(perm), 1)
+                            status = "requested permission"
+                        } else {
+                            scope.launch {
+                                status = withContext(Dispatchers.IO) {
+                                    val res = MediaScanner(applicationContext, db).scan()
+                                    "tracks=${res.tracks} albums=${res.albums} artists=${res.artists}"
+                                }
                             }
                         }
-                    }) { Text("insert") }
+                    }) { Text("scan") }
                 }
             }
         }
