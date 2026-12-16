@@ -25,6 +25,7 @@ import com.sony.walkman.xperia.wm3.feature.library.MiniPlayer
 import com.sony.walkman.xperia.wm3.feature.library.TrackRow
 import com.sony.walkman.xperia.wm3.feature.library.WmTopAppBar
 import com.sony.walkman.xperia.wm3.feature.library.formatDuration
+import com.sony.walkman.xperia.wm3.feature.library.trackFormatLabel
 
 @Composable
 fun KeywordSearchScreen(
@@ -110,6 +111,8 @@ fun KeywordSearchScreen(
                             title = track.title ?: track.displayName,
                             subtitle = track.artist.orEmpty(),
                             durationText = formatDuration(track.duration),
+                            formatLabel = trackFormatLabel(track).first,
+                            hiRes = trackFormatLabel(track).second,
                             onClick = {
                                 val idx = results.indexOf(track)
                                 controller.play(results, idx)

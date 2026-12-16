@@ -29,11 +29,13 @@ fun TrackRow(
     durationText: String,
     onClick: () -> Unit,
     onContext: (() -> Unit)? = null,
+    formatLabel: String = "",
+    hiRes: Boolean = false,
 ) {
     Row(
         Modifier
             .fillMaxWidth()
-            .height(64.dp)
+            .height(60.dp)
             .clickable { onClick() }
             .padding(start = 16.dp),
         verticalAlignment = Alignment.CenterVertically,
@@ -55,23 +57,28 @@ fun TrackRow(
                 overflow = TextOverflow.Ellipsis,
             )
         }
-        Text(
-            text = durationText,
-            color = Color.White,
-            fontSize = 14.sp,
-            modifier = Modifier.padding(end = 8.dp),
-        )
+        Column(horizontalAlignment = Alignment.End) {
+            Text(
+                text = formatLabel,
+                color = if (hiRes) Color(0xFFEDD18E) else Color.White,
+                fontSize = 14.sp,
+                maxLines = 1,
+            )
+            Text(
+                text = durationText,
+                color = Color(0xFF99FFFFFF),
+                fontSize = 14.sp,
+                maxLines = 1,
+            )
+        }
         if (onContext != null) {
             WmImage(
- resId = R.drawable.btn_launch_context_normal,
- contentDescription = stringResource(R.string.ID520040),
- modifier = Modifier
-                    .size(48.dp)
-                    .clickable { onContext() }
-                    .padding(12.dp
- )            )
+                resId = R.drawable.btn_launch_context_normal,
+                contentDescription = stringResource(R.string.ID520040),
+                modifier = Modifier.size(48.dp).clickable { onContext() }.padding(12.dp),
+            )
         } else {
-            Spacer(Modifier.width(16.dp))
+            Spacer(Modifier.width(8.dp))
         }
     }
 }

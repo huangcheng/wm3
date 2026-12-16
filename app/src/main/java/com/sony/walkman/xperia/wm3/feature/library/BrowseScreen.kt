@@ -98,10 +98,21 @@ fun TrackList(
 }
 
 @Composable
+fun trackFormatLabel(track: TrackEntity): Pair<String, Boolean> {
+    val fmt = com.sony.walkman.xperia.wm3.core.playback.InputFormatInfo.from(track)
+    val codec = when (fmt.codec) {
+        1, 2, 3 -> "PCM"
+        else -> fmt.codecName
+    }
+    return codec to fmt.isHiRes
+}
+
+@Composable
 fun TrackListContent(items: List<TrackEntity>, repo: ContentsRepository, controller: PlayerController, onTrackClick: (List<TrackEntity>, Int) -> Unit) {
     var contextTrack by remember { mutableStateOf<TrackEntity?>(null) }
     LazyColumn(Modifier.fillMaxSize()) {
         items(items, key = { it.id }) { track ->
+            val (fmtLabel, hiRes) = trackFormatLabel(track)
             TrackRow(
                 title = track.title ?: track.displayName,
                 subtitle = track.artist.orEmpty(),
@@ -112,6 +123,8 @@ fun TrackListContent(items: List<TrackEntity>, repo: ContentsRepository, control
                     onTrackClick(items, idx)
                 },
                 onContext = { contextTrack = track },
+                formatLabel = fmtLabel,
+                hiRes = hiRes,
             )
         }
     }
