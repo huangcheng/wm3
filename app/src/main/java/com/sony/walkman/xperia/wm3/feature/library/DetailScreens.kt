@@ -23,7 +23,7 @@ fun AlbumTracksScreen(albumId: Long, repo: ContentsRepository, controller: Playe
     val tracks by repo.observeAlbumTracks(albumId).collectAsState(initial = emptyList())
     Column(Modifier.fillMaxSize().background(Color.Black)) {
         WmTopAppBar(title = album?.album.orEmpty(), onBack = onBack)
-        Box(Modifier.weight(1f)) { TrackListContent(tracks, controller, onTrackClick) }
+        Box(Modifier.weight(1f)) { TrackListContent(tracks, repo, controller, onTrackClick) }
         MiniPlayer(controller, onOpenPlayer)
     }
 }
@@ -34,7 +34,7 @@ fun ArtistTracksScreen(artistId: Long, repo: ContentsRepository, controller: Pla
     val tracks by repo.observeArtistTracks(artistId).collectAsState(initial = emptyList())
     Column(Modifier.fillMaxSize().background(Color.Black)) {
         WmTopAppBar(title = artist?.artist.orEmpty(), onBack = onBack)
-        Box(Modifier.weight(1f)) { TrackListContent(tracks, controller, onTrackClick) }
+        Box(Modifier.weight(1f)) { TrackListContent(tracks, repo, controller, onTrackClick) }
         MiniPlayer(controller, onOpenPlayer)
     }
 }
@@ -44,7 +44,7 @@ fun GenreTracksScreen(genreId: Long, title: String, repo: ContentsRepository, co
     val tracks by repo.observeGenreTracks(genreId).collectAsState(initial = emptyList())
     Column(Modifier.fillMaxSize().background(Color.Black)) {
         WmTopAppBar(title = title, onBack = onBack)
-        Box(Modifier.weight(1f)) { TrackListContent(tracks, controller, onTrackClick) }
+        Box(Modifier.weight(1f)) { TrackListContent(tracks, repo, controller, onTrackClick) }
         MiniPlayer(controller, onOpenPlayer)
     }
 }
@@ -54,7 +54,7 @@ fun ComposerTracksScreen(composerId: Long, title: String, repo: ContentsReposito
     val tracks by repo.observeComposerTracks(composerId).collectAsState(initial = emptyList())
     Column(Modifier.fillMaxSize().background(Color.Black)) {
         WmTopAppBar(title = title, onBack = onBack)
-        Box(Modifier.weight(1f)) { TrackListContent(tracks, controller, onTrackClick) }
+        Box(Modifier.weight(1f)) { TrackListContent(tracks, repo, controller, onTrackClick) }
         MiniPlayer(controller, onOpenPlayer)
     }
 }
@@ -64,7 +64,7 @@ fun YearTracksScreen(year: Int, repo: ContentsRepository, controller: PlayerCont
     val tracks by repo.observeYearTracks(year).collectAsState(initial = emptyList())
     Column(Modifier.fillMaxSize().background(Color.Black)) {
         WmTopAppBar(title = year.toString(), onBack = onBack)
-        Box(Modifier.weight(1f)) { TrackListContent(tracks, controller, onTrackClick) }
+        Box(Modifier.weight(1f)) { TrackListContent(tracks, repo, controller, onTrackClick) }
         MiniPlayer(controller, onOpenPlayer)
     }
 }
@@ -75,7 +75,7 @@ fun PlaylistTracksScreen(playlistId: Long, repo: ContentsRepository, controller:
     val tracks by repo.observePlaylistTracks(playlistId).collectAsState(initial = emptyList())
     Column(Modifier.fillMaxSize().background(Color.Black)) {
         WmTopAppBar(title = playlist?.name.orEmpty(), onBack = onBack)
-        Box(Modifier.weight(1f)) { TrackListContent(tracks, controller, onTrackClick) }
+        Box(Modifier.weight(1f)) { TrackListContent(tracks, repo, controller, onTrackClick) }
         MiniPlayer(controller, onOpenPlayer)
     }
 }

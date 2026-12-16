@@ -77,6 +77,7 @@ class PlayerController private constructor(context: Context) {
         pendingPlay?.let { (tracks, index) ->
             pendingPlay = null
             play(tracks, index)
+            return
         }
         exo.addListener(object : Player.Listener {
             override fun onIsPlayingChanged(isPlaying: Boolean) {
@@ -323,6 +324,7 @@ class PlayerController private constructor(context: Context) {
     }
 
     private suspend fun restoreState() {
+        if (queue.isNotEmpty()) return
         val saved = db.queueDao().getQueue()
         if (saved.isEmpty()) return
         val tracks = saved.mapNotNull { db.trackDao().getById(it.mediaId) }

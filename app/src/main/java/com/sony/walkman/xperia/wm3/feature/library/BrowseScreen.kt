@@ -94,11 +94,12 @@ fun TrackList(
     onTrackClick: (List<TrackEntity>, Int) -> Unit,
 ) {
     val items by flow.collectAsState(initial = emptyList())
-    TrackListContent(items, controller, onTrackClick)
+    TrackListContent(items, repo, controller, onTrackClick)
 }
 
 @Composable
-fun TrackListContent(items: List<TrackEntity>, controller: PlayerController, onTrackClick: (List<TrackEntity>, Int) -> Unit) {
+fun TrackListContent(items: List<TrackEntity>, repo: ContentsRepository, controller: PlayerController, onTrackClick: (List<TrackEntity>, Int) -> Unit) {
+    var contextTrack by remember { mutableStateOf<TrackEntity?>(null) }
     LazyColumn(Modifier.fillMaxSize()) {
         items(items, key = { it.id }) { track ->
             TrackRow(
@@ -110,8 +111,17 @@ fun TrackListContent(items: List<TrackEntity>, controller: PlayerController, onT
                     controller.play(items, idx)
                     onTrackClick(items, idx)
                 },
+                onContext = { contextTrack = track },
             )
         }
+    }
+    contextTrack?.let { track ->
+        TrackContextDialog(
+            track = track,
+            controller = controller,
+            repo = repo,
+            onDismiss = { contextTrack = null },
+        )
     }
 }
 
