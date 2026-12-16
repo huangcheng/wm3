@@ -68,6 +68,7 @@ fun PlayerScreen(
     var showLyrics by remember { mutableStateOf(false) }
     var showInfo by remember { mutableStateOf(false) }
     var showCassette by remember { mutableStateOf(false) }
+    var showHelp by remember { mutableStateOf(!prefs.musicPlayerHelpShown) }
     // Original: "Play on cassette tape screen" shows the tape after a period of no interaction.
     var lastInteraction by remember { mutableStateOf(System.currentTimeMillis()) }
     var menuOpen by remember { mutableStateOf(false) }
@@ -93,6 +94,15 @@ fun PlayerScreen(
     }
 
     val fmt = track?.let { InputFormatInfo.from(it) }
+
+    // Swipe navigation (original ID510532): up -> sound adjustment, down -> library top,
+    // left -> next / right -> previous when starting on the playback-button area.
+    val swipeModifier = Modifier.pointerInput(Unit) {
+        detectHorizontalDragGestures(
+            onDragEnd = { },
+            onHorizontalDrag = { _, _ -> },
+        )
+    }
 
     LaunchedEffect(prefs.cassetteMode, state.isPlaying, track?.id, showLyrics, showInfo) {
         if (!prefs.cassetteMode || !state.isPlaying || showLyrics || showInfo) return@LaunchedEffect
@@ -314,6 +324,14 @@ fun PlayerScreen(
                 }
             }
         }
+        if (showHelp) {
+            com.sony.walkman.xperia.wm3.feature.library.MusicPlayerHelpGuideOverlay(
+                onClose = {
+                    showHelp = false
+                    prefs.musicPlayerHelpShown = true
+                },
+            )
+        }
         if (showCassette && track != null) {
             CassetteTapeScreen(
                 track = track,
@@ -464,3 +482,4 @@ internal fun formatDuration(ms: Long): String {
     val totalSec = ms / 1000
     return "%02d:%02d".format(totalSec / 60, totalSec % 60)
 }
+
