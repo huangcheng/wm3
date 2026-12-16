@@ -12,6 +12,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.SolidColor
@@ -109,14 +110,15 @@ fun KeywordSearchScreen(
             }
             Spacer(Modifier.width(12.dp))
         }
-        Spacer(Modifier.height(8.dp))
         Box(Modifier.weight(1f)) {
             when {
                 query.isBlank() -> Column(Modifier.fillMaxSize()) {
+                    // no_keyword_information: margin 16dp, text_size_SS, lineHeight 16dp
                     Text(
                         text = stringResource(R.string.ID560501),
                         color = Color(0xFF99FFFFFF),
                         fontSize = 12.sp,
+                        lineHeight = 16.sp,
                         modifier = Modifier.padding(16.dp),
                     )
                     if (history.isNotEmpty()) {
@@ -136,7 +138,7 @@ fun KeywordSearchScreen(
                     }
                 }
                 else -> Column(Modifier.fillMaxSize()) {
-                    TabRow3(tab) { tab = it }
+                    TabRow3(tab, listOf(results.size, filteredAlbums.size, filteredArtists.size)) { tab = it }
                     when (tab) {
                         0 -> {
                             if (results.isEmpty()) NoResults() else LazyColumn(Modifier.fillMaxSize()) {
@@ -197,32 +199,40 @@ private fun NoResults() {
     }
 }
 
+/** keyword_search_result_tab.xml: icon 24dp (8dp v-margin) + 8dp + count text 48dp wide (text_size_S, textColorPrimaryDisableOnly). */
 @Composable
-private fun TabRow3(selected: Int, onSelect: (Int) -> Unit) {
+private fun TabRow3(selected: Int, counts: List<Int>, onSelect: (Int) -> Unit) {
     Column(Modifier.fillMaxWidth()) {
-        Row(Modifier.fillMaxWidth().height(56.dp)) {
+        Row(Modifier.fillMaxWidth().padding(top = 8.dp).height(56.dp)) {
             listOf(
-                R.string.ID520004 to R.drawable.ic_music_library_list_keyword_tracks_icon_normal,
-                R.string.ID500025 to R.drawable.ic_music_library_list_keyword_albums_icon_normal,
-                R.string.ID500023 to R.drawable.ic_music_library_list_keyword_artists_icon_normal,
-            ).forEachIndexed { i, (res, icon) ->
+                R.drawable.ic_music_library_list_keyword_tracks_icon_normal,
+                R.drawable.ic_music_library_list_keyword_albums_icon_normal,
+                R.drawable.ic_music_library_list_keyword_artists_icon_normal,
+            ).forEachIndexed { i, icon ->
                 Box(
                     Modifier.weight(1f).fillMaxHeight().clickable { onSelect(i) },
                     contentAlignment = Alignment.Center,
                 ) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
-                        WmImage(resId = icon, contentDescription = null, modifier = Modifier.size(24.dp))
+                        WmImage(
+                            resId = icon,
+                            contentDescription = null,
+                            modifier = Modifier.padding(vertical = 8.dp).size(24.dp).alpha(if (selected == i) 1f else 0.38f),
+                        )
                         Spacer(Modifier.width(8.dp))
                         Text(
-                            text = stringResource(res),
-                            color = if (selected == i) Color.White else Color(0xFF99FFFFFF),
+                            text = counts.getOrElse(i) { 0 }.toString(),
+                            color = if (selected == i) Color.White else Color(0x61FFFFFF),
                             fontSize = 14.sp,
-                            fontWeight = if (selected == i) FontWeight.Medium else FontWeight.Normal,
+                            textAlign = androidx.compose.ui.text.style.TextAlign.Start,
+                            modifier = Modifier.width(48.dp),
                         )
                     }
                 }
             }
         }
+        // divider (#626262) at the bottom of the 56dp tab bar
+        Box(Modifier.fillMaxWidth().height(3.dp).background(Color.Black))
         Box(Modifier.fillMaxWidth().height(1.dp).background(Color(0xFF626262)))
     }
 }

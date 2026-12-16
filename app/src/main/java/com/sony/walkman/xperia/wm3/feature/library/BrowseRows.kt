@@ -170,9 +170,8 @@ fun ArtworkRow(
     }
 }
 
+/** Original duration format: mm:ss zero-padded (e.g. 00:04, 06:37). */
 fun formatDuration(ms: Long): String {
-    val totalSec = ms / 1000
-    val min = totalSec / 60
-    val sec = totalSec % 60
-    return "%d:%02d".format(min, sec)
+    val totalSec = (ms / 1000).coerceAtLeast(0)
+    return "%02d:%02d".format(totalSec / 60, totalSec % 60)
 }
