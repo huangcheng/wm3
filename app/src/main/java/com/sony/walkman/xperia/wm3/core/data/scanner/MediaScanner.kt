@@ -182,6 +182,8 @@ class MediaScanner(context: Context, private val db: MediaDatabase) {
                         normalizedTitleAbbreviatedKana = "",
                         displayName = displayName,
                         displayNameKey = TextNormalizer.normalizeKey(displayName),
+                        artist = resolvedArtist ?: "",
+                        album = resolvedAlbum ?: "",
                         artistId = artistId,
                         albumId = albumId,
                         isCompilation = 0,

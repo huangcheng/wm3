@@ -1,0 +1,172 @@
+package com.sony.walkman.xperia.wm3.ui
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.*
+import androidx.compose.material3.Text
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.navigation.NavType
+import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.composable
+import androidx.navigation.compose.rememberNavController
+import androidx.navigation.navArgument
+import com.sony.walkman.xperia.wm3.core.data.ContentsRepository
+import com.sony.walkman.xperia.wm3.core.data.db.MediaDatabase
+import com.sony.walkman.xperia.wm3.core.data.prefs.AppPreferences
+import com.sony.walkman.xperia.wm3.core.data.prefs.LibraryAction
+import com.sony.walkman.xperia.wm3.core.playback.PlayerController
+import com.sony.walkman.xperia.wm3.feature.library.*
+import com.sony.walkman.xperia.wm3.feature.player.PlayerScreen
+import com.sony.walkman.xperia.wm3.feature.search.KeywordSearchScreen
+import com.sony.walkman.xperia.wm3.feature.settings.IconSettingScreen
+import com.sony.walkman.xperia.wm3.feature.settings.SettingsScreen
+
+@Composable
+fun AppNav(
+    prefs: AppPreferences,
+    repo: ContentsRepository,
+    controller: PlayerController,
+) {
+    val nav = rememberNavController()
+    NavHost(navController = nav, startDestination = "library") {
+        composable("library") {
+            LibraryTopScreen(
+                prefs = prefs,
+                controller = controller,
+                onOpenAction = { action -> nav.navigate("browse/${action.name}") },
+                onSearch = { nav.navigate("search") },
+                onSettings = { nav.navigate("settings") },
+                onCustomizeIcons = { nav.navigate("icon_settings") },
+                onHelp = { nav.navigate("help") },
+                onOpenPlayer = { nav.navigate("player") },
+            )
+        }
+        composable(
+            "browse/{action}",
+            arguments = listOf(navArgument("action") { type = NavType.StringType }),
+        ) { entry ->
+            val action = LibraryAction.valueOf(entry.arguments?.getString("action") ?: "ALL_TRACK")
+            BrowseScreen(
+                action = action,
+                repo = repo,
+                controller = controller,
+                onBack = { nav.popBackStack() },
+                onOpenPlayer = { nav.navigate("player") },
+                onTrackClick = { _, _ -> },
+                onOpenAlbum = { album -> nav.navigate("album/${album.id}") },
+                onOpenArtist = { artist -> nav.navigate("artist/${artist.id}") },
+                onOpenGenre = { genre -> nav.navigate("genre/${genre.id}/${genre.name.orEmpty()}") },
+                onOpenComposer = { comp -> nav.navigate("composer/${comp.id}/${comp.name.orEmpty()}") },
+                onOpenYear = { year -> nav.navigate("year/$year") },
+                onOpenPlaylist = { playlist -> nav.navigate("playlist/${playlist.id}") },
+            )
+        }
+        composable("album/{id}", arguments = listOf(navArgument("id") { type = NavType.LongType })) { entry ->
+            AlbumTracksScreen(
+                albumId = entry.arguments?.getLong("id") ?: 0L,
+                repo = repo, controller = controller,
+                onBack = { nav.popBackStack() },
+                onOpenPlayer = { nav.navigate("player") },
+                onTrackClick = { _, _ -> },
+            )
+        }
+        composable("artist/{id}", arguments = listOf(navArgument("id") { type = NavType.LongType })) { entry ->
+            ArtistTracksScreen(
+                artistId = entry.arguments?.getLong("id") ?: 0L,
+                repo = repo, controller = controller,
+                onBack = { nav.popBackStack() },
+                onOpenPlayer = { nav.navigate("player") },
+                onTrackClick = { _, _ -> },
+            )
+        }
+        composable(
+            "genre/{id}/{name}",
+            arguments = listOf(navArgument("id") { type = NavType.LongType }, navArgument("name") { type = NavType.StringType }),
+        ) { entry ->
+            GenreTracksScreen(
+                genreId = entry.arguments?.getLong("id") ?: 0L,
+                title = entry.arguments?.getString("name").orEmpty(),
+                repo = repo, controller = controller,
+                onBack = { nav.popBackStack() },
+                onOpenPlayer = { nav.navigate("player") },
+                onTrackClick = { _, _ -> },
+            )
+        }
+        composable(
+            "composer/{id}/{name}",
+            arguments = listOf(navArgument("id") { type = NavType.LongType }, navArgument("name") { type = NavType.StringType }),
+        ) { entry ->
+            ComposerTracksScreen(
+                composerId = entry.arguments?.getLong("id") ?: 0L,
+                title = entry.arguments?.getString("name").orEmpty(),
+                repo = repo, controller = controller,
+                onBack = { nav.popBackStack() },
+                onOpenPlayer = { nav.navigate("player") },
+                onTrackClick = { _, _ -> },
+            )
+        }
+        composable("year/{year}", arguments = listOf(navArgument("year") { type = NavType.IntType })) { entry ->
+            YearTracksScreen(
+                year = entry.arguments?.getInt("year") ?: 0,
+                repo = repo, controller = controller,
+                onBack = { nav.popBackStack() },
+                onOpenPlayer = { nav.navigate("player") },
+                onTrackClick = { _, _ -> },
+            )
+        }
+        composable("playlist/{id}", arguments = listOf(navArgument("id") { type = NavType.LongType })) { entry ->
+            PlaylistTracksScreen(
+                playlistId = entry.arguments?.getLong("id") ?: 0L,
+                repo = repo, controller = controller,
+                onBack = { nav.popBackStack() },
+                onOpenPlayer = { nav.navigate("player") },
+                onTrackClick = { _, _ -> },
+            )
+        }
+        composable("player") {
+            PlayerScreen(
+                controller = controller,
+                prefs = prefs,
+                onBack = { nav.popBackStack() },
+                onOpenSettings = { nav.navigate("settings") },
+            )
+        }
+        composable("settings") {
+            SettingsScreen(
+                prefs = prefs,
+                repo = repo,
+                controller = controller,
+                onBack = { nav.popBackStack() },
+                onCustomizeIcons = { nav.navigate("icon_settings") },
+                onOpenPlayer = { nav.navigate("player") },
+            )
+        }
+        composable("icon_settings") {
+            IconSettingScreen(prefs = prefs, onBack = { nav.popBackStack() })
+        }
+        composable("search") {
+            KeywordSearchScreen(
+                repo = repo,
+                prefs = prefs,
+                controller = controller,
+                onBack = { nav.popBackStack() },
+                onOpenPlayer = { nav.navigate("player") },
+            )
+        }
+        composable("help") {
+            HelpScreen(onBack = { nav.popBackStack() })
+        }
+    }
+}
+
+@Composable
+private fun HelpScreen(onBack: () -> Unit) {
+    Column(Modifier.fillMaxSize().background(Color.Black)) {
+        WmTopAppBar(title = "Operation guide", onBack = onBack)
+        Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+            Text("Operation guide", color = Color(0xFF99FFFFFF))
+        }
+    }
+}

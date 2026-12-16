@@ -26,6 +26,17 @@ class AppPreferences(context: Context) {
         _settingsVersion.value++
     }
 
+    fun resetIconOrder() {
+        prefs.edit().apply {
+            LibraryIcon.entries.forEach { icon ->
+                remove(icon.orderKey)
+                remove(icon.enabledKey)
+            }
+        }.apply()
+        _iconOrder.value = loadIconOrder()
+        _settingsVersion.value++
+    }
+
     fun isIconEnabled(icon: LibraryIcon): Boolean =
         prefs.getBoolean(icon.enabledKey, icon != LibraryIcon.HIGH_RES && icon != LibraryIcon.USB_DAC)
 

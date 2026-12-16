@@ -29,6 +29,8 @@ data class TrackEntity(
     val normalizedTitleAbbreviatedKana: String = "",
     val displayName: String = "",
     val displayNameKey: String = "",
+    val artist: String? = null,
+    val album: String? = null,
     val artistId: Long = 0,
     val albumId: Long = 0,
     val isCompilation: Int = 0,

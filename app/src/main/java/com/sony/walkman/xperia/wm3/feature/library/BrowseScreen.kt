@@ -1,0 +1,325 @@
+package com.sony.walkman.xperia.wm3.feature.library
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.sony.walkman.xperia.wm3.R
+import com.sony.walkman.xperia.wm3.core.data.ContentsRepository
+import com.sony.walkman.xperia.wm3.core.data.db.*
+import com.sony.walkman.xperia.wm3.core.data.prefs.LibraryAction
+import com.sony.walkman.xperia.wm3.core.playback.PlayerController
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.launch
+
+@Composable
+fun BrowseScreen(
+    action: LibraryAction,
+    repo: ContentsRepository,
+    controller: PlayerController,
+    onBack: () -> Unit,
+    onOpenPlayer: () -> Unit,
+    onTrackClick: (List<TrackEntity>, Int) -> Unit,
+    onOpenAlbum: (AlbumEntity) -> Unit,
+    onOpenArtist: (ArtistEntity) -> Unit,
+    onOpenGenre: (GenreEntity) -> Unit,
+    onOpenComposer: (ComposerEntity) -> Unit,
+    onOpenYear: (Int) -> Unit,
+    onOpenPlaylist: (PlaylistEntity) -> Unit,
+) {
+    Column(Modifier.fillMaxSize().background(Color.Black)) {
+        WmTopAppBar(title = stringResource(actionTitleRes(action)), onBack = onBack)
+        Box(Modifier.weight(1f).fillMaxWidth()) {
+            when (action) {
+                LibraryAction.ALL_TRACK -> TrackList(repo.observeTracks(), repo, controller, onTrackClick)
+                LibraryAction.ALBUM -> AlbumList(repo, onOpenAlbum)
+                LibraryAction.ARTIST -> ArtistList(repo, onOpenArtist)
+                LibraryAction.GENRE -> GenreList(repo, onOpenGenre)
+                LibraryAction.COMPOSER -> ComposerList(repo, onOpenComposer)
+                LibraryAction.RELEASE_YEAR -> YearList(repo, onOpenYear)
+                LibraryAction.STORAGE_TOP -> FolderList(repo, controller, onTrackClick)
+                LibraryAction.PLAYLIST -> PlaylistList(repo, onOpenPlaylist)
+                LibraryAction.FAVORITE -> FavoritesContainer(repo, controller, onTrackClick, onOpenAlbum, onOpenPlaylist)
+                LibraryAction.RECENT_TRANSPORT -> TrackList(repo.observeRecentlyAdded(), repo, controller, onTrackClick)
+                LibraryAction.QUALITY -> TrackList(repo.observeHiRes(), repo, controller, onTrackClick)
+                LibraryAction.CUE_SHEET -> CueSheetList(repo)
+                LibraryAction.USB_DAC -> EmptyMessage(stringResource(R.string.ID510047))
+            }
+        }
+        MiniPlayer(controller = controller, onOpenPlayer = onOpenPlayer)
+    }
+}
+
+@Composable
+fun EmptyMessage(text: String) {
+    Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+        Text(text = text, color = Color(0xFF99FFFFFF), fontSize = 16.sp)
+    }
+}
+
+fun actionTitleRes(action: LibraryAction): Int = when (action) {
+    LibraryAction.ALL_TRACK -> R.string.ID520004
+    LibraryAction.ALBUM -> R.string.ID500025
+    LibraryAction.ARTIST -> R.string.ID500023
+    LibraryAction.STORAGE_TOP -> R.string.ID520006
+    LibraryAction.FAVORITE -> R.string.ID520048
+    LibraryAction.PLAYLIST -> R.string.ID520009
+    LibraryAction.RECENT_TRANSPORT -> R.string.ID520005
+    LibraryAction.QUALITY -> R.string.ID500056
+    LibraryAction.GENRE -> R.string.ID500026
+    LibraryAction.USB_DAC -> R.string.ID510047
+    LibraryAction.RELEASE_YEAR -> R.string.ID500027
+    LibraryAction.COMPOSER -> R.string.ID500028
+    LibraryAction.CUE_SHEET -> R.string.ID520007
+}
+
+@Composable
+fun TrackList(
+    flow: Flow<List<TrackEntity>>,
+    repo: ContentsRepository,
+    controller: PlayerController,
+    onTrackClick: (List<TrackEntity>, Int) -> Unit,
+) {
+    val items by flow.collectAsState(initial = emptyList())
+    TrackListContent(items, controller, onTrackClick)
+}
+
+@Composable
+fun TrackListContent(items: List<TrackEntity>, controller: PlayerController, onTrackClick: (List<TrackEntity>, Int) -> Unit) {
+    LazyColumn(Modifier.fillMaxSize()) {
+        items(items, key = { it.id }) { track ->
+            TrackRow(
+                title = track.title ?: track.displayName,
+                subtitle = track.artist.orEmpty(),
+                durationText = formatDuration(track.duration),
+                onClick = {
+                    val idx = items.indexOf(track)
+                    controller.play(items, idx)
+                    onTrackClick(items, idx)
+                },
+            )
+        }
+    }
+}
+
+@Composable
+fun AlbumList(repo: ContentsRepository, onOpenAlbum: (AlbumEntity) -> Unit) {
+    val albums by repo.observeAlbums().collectAsState(initial = emptyList())
+    LazyColumn(Modifier.fillMaxSize()) {
+        items(albums, key = { it.id }) { album ->
+            ArtworkRow(
+                title = album.album.orEmpty(),
+                subtitle = "",
+                bitmap = null,
+                artworkRes = null,
+                onClick = { onOpenAlbum(album) },
+            )
+        }
+    }
+}
+
+@Composable
+fun ArtistList(repo: ContentsRepository, onOpenArtist: (ArtistEntity) -> Unit) {
+    val artists by repo.observeArtists().collectAsState(initial = emptyList())
+    LazyColumn(Modifier.fillMaxSize()) {
+        items(artists, key = { it.id }) { artist ->
+            ArtworkRow(
+                title = artist.artist.orEmpty(),
+                subtitle = "",
+                bitmap = null,
+                artworkRes = null,
+                onClick = { onOpenArtist(artist) },
+            )
+        }
+    }
+}
+
+@Composable
+fun GenreList(repo: ContentsRepository, onOpenGenre: (GenreEntity) -> Unit) {
+    val genres by repo.observeGenres().collectAsState(initial = emptyList())
+    LazyColumn(Modifier.fillMaxSize()) {
+        items(genres, key = { it.id }) { genre ->
+            ArtworkRow(title = genre.name.orEmpty(), subtitle = "", bitmap = null, artworkRes = null, onClick = { onOpenGenre(genre) })
+        }
+    }
+}
+
+@Composable
+fun ComposerList(repo: ContentsRepository, onOpenComposer: (ComposerEntity) -> Unit) {
+    val composers by repo.observeComposers().collectAsState(initial = emptyList())
+    LazyColumn(Modifier.fillMaxSize()) {
+        items(composers, key = { it.id }) { comp ->
+            ArtworkRow(title = comp.name.orEmpty(), subtitle = "", bitmap = null, artworkRes = null, onClick = { onOpenComposer(comp) })
+        }
+    }
+}
+
+@Composable
+fun YearList(repo: ContentsRepository, onOpenYear: (Int) -> Unit) {
+    val years by repo.observeYears().collectAsState(initial = emptyList())
+    LazyColumn(Modifier.fillMaxSize()) {
+        items(years.reversed()) { year ->
+            ArtworkRow(title = year.toString(), subtitle = "", bitmap = null, artworkRes = null, onClick = { onOpenYear(year) })
+        }
+    }
+}
+
+@Composable
+fun FolderList(repo: ContentsRepository, controller: PlayerController, onTrackClick: (List<TrackEntity>, Int) -> Unit) {
+    val folders by repo.observeFolders().collectAsState(initial = emptyList())
+    var expandedFolder by remember { mutableStateOf<String?>(null) }
+    val folderFlow = remember(expandedFolder) { expandedFolder?.let { repo.observeFolderTracks(it) } ?: repo.observeTracks() }
+    val folderTracks by folderFlow.collectAsState(initial = emptyList())
+    LazyColumn(Modifier.fillMaxSize()) {
+        if (expandedFolder == null) {
+            items(folders) { folder ->
+                ArtworkRow(
+                    title = folder.substringAfterLast('/'),
+                    subtitle = folder,
+                    bitmap = null,
+                    artworkRes = null,
+                    onClick = { expandedFolder = folder },
+                )
+            }
+        } else {
+            item {
+                Text(
+                    text = "← " + expandedFolder.orEmpty(),
+                    color = Color(0xFF99FFFFFF),
+                    modifier = Modifier.fillMaxWidth().clickable { expandedFolder = null }.padding(16.dp),
+                )
+            }
+            items(folderTracks, key = { it.id }) { track ->
+                TrackRow(
+                    title = track.title ?: track.displayName,
+                    subtitle = track.artist.orEmpty(),
+                    durationText = formatDuration(track.duration),
+                    onClick = {
+                        val idx = folderTracks.indexOf(track)
+                        controller.play(folderTracks, idx)
+                        onTrackClick(folderTracks, idx)
+                    },
+                )
+            }
+        }
+    }
+}
+
+@Composable
+fun PlaylistList(repo: ContentsRepository, onOpenPlaylist: (PlaylistEntity) -> Unit) {
+    val playlists by repo.observePlaylists().collectAsState(initial = emptyList())
+    var showCreate by remember { mutableStateOf(false) }
+    var newName by remember { mutableStateOf("") }
+    val scope = rememberCoroutineScope()
+    LazyColumn(Modifier.fillMaxSize()) {
+        item {
+            Text(
+                text = "+ " + stringResource(R.string.ID520009),
+                color = Color.White,
+                modifier = Modifier.fillMaxWidth().clickable { showCreate = true }.padding(16.dp),
+            )
+        }
+        items(playlists, key = { it.id }) { playlist ->
+            ArtworkRow(title = playlist.name, subtitle = "", bitmap = null, artworkRes = null, onClick = { onOpenPlaylist(playlist) })
+        }
+    }
+    if (showCreate) {
+        AlertDialog(
+            onDismissRequest = { showCreate = false },
+            title = { Text(stringResource(R.string.ID520009)) },
+            text = { OutlinedTextField(value = newName, onValueChange = { newName = it }) },
+            confirmButton = {
+                TextButton(onClick = {
+                    if (newName.isNotBlank()) {
+                        scope.launch {
+                            repo.createPlaylist(newName.trim())
+                            newName = ""
+                            showCreate = false
+                        }
+                    }
+                }) { Text(stringResource(R.string.ID500000)) }
+            },
+            dismissButton = { TextButton(onClick = { showCreate = false }) { Text(stringResource(R.string.ID500001)) } },
+        )
+    }
+}
+
+@Composable
+fun FavoritesContainer(
+    repo: ContentsRepository,
+    controller: PlayerController,
+    onTrackClick: (List<TrackEntity>, Int) -> Unit,
+    onOpenAlbum: (AlbumEntity) -> Unit,
+    onOpenPlaylist: (PlaylistEntity) -> Unit,
+) {
+    val tracks by repo.observeFavorites().collectAsState(initial = emptyList())
+    val albums by repo.observeFavoriteAlbums().collectAsState(initial = emptyList())
+    val playlists by repo.observeFavoritePlaylists().collectAsState(initial = emptyList())
+    var tab by remember { mutableStateOf(0) }
+    Column(Modifier.fillMaxSize()) {
+        Row(Modifier.fillMaxWidth().height(40.dp)) {
+            listOf(R.string.ID500025, R.string.ID520009, R.string.ID520004).forEachIndexed { i, res ->
+                Box(
+                    Modifier.weight(1f).fillMaxHeight().clickable { tab = i },
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Text(
+                        text = stringResource(res),
+                        color = if (tab == i) Color.White else Color(0xFF99FFFFFF),
+                        fontSize = 14.sp,
+                        fontWeight = if (tab == i) FontWeight.Medium else FontWeight.Normal,
+                    )
+                }
+            }
+        }
+        when (tab) {
+            0 -> LazyColumn(Modifier.fillMaxSize()) {
+                items(albums, key = { it.id }) { album ->
+                    ArtworkRow(title = album.album.orEmpty(), subtitle = "", bitmap = null, artworkRes = null, onClick = { onOpenAlbum(album) })
+                }
+            }
+            1 -> LazyColumn(Modifier.fillMaxSize()) {
+                items(playlists, key = { it.id }) { p ->
+                    ArtworkRow(title = p.name, subtitle = "", bitmap = null, artworkRes = null, onClick = { onOpenPlaylist(p) })
+                }
+            }
+            else -> LazyColumn(Modifier.fillMaxSize()) {
+                items(tracks, key = { it.id }) { track ->
+                    TrackRow(
+                        title = track.title ?: track.displayName,
+                        subtitle = track.artist.orEmpty(),
+                        durationText = formatDuration(track.duration),
+                        onClick = {
+                            val idx = tracks.indexOf(track)
+                            controller.play(tracks, idx)
+                            onTrackClick(tracks, idx)
+                        },
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+fun CueSheetList(repo: ContentsRepository) {
+    val sheets by repo.observeCueSheets().collectAsState(initial = emptyList())
+    LazyColumn(Modifier.fillMaxSize()) {
+        items(sheets, key = { it.id }) { sheet ->
+            ArtworkRow(title = sheet.album.orEmpty(), subtitle = sheet.artist.orEmpty(), bitmap = null, artworkRes = null, onClick = {})
+        }
+    }
+}
