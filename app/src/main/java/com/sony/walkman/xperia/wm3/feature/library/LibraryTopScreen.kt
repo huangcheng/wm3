@@ -51,7 +51,9 @@ fun LibraryTopScreen(
     val pages = remember(visibleIcons) { visibleIcons.chunked(10).ifEmpty { listOf(emptyList()) } }
     val pagerState = rememberPagerState(pageCount = { pages.size })
     var menuExpanded by remember { mutableStateOf(false) }
+    var showHelp by remember { mutableStateOf(!prefs.libraryTopHelpShown) }
 
+    Box(Modifier.fillMaxSize()) {
     Column(
         Modifier
             .fillMaxSize()
@@ -116,7 +118,7 @@ fun LibraryTopScreen(
                     )
                     DropdownMenuItem(
                         text = { Text(stringResource(R.string.ID500060)) },
-                        onClick = { menuExpanded = false; onHelp() },
+                        onClick = { menuExpanded = false; showHelp = true },
                     )
                 }
             }
@@ -188,6 +190,13 @@ fun LibraryTopScreen(
             }
         }
         MiniPlayer(controller = controller, onOpenPlayer = onOpenPlayer)
+    }
+    if (showHelp) {
+        LibraryHelpGuideOverlay(onClose = {
+            showHelp = false
+            prefs.libraryTopHelpShown = true
+        })
+    }
     }
 }
 
