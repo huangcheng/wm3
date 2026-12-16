@@ -328,14 +328,14 @@ fun PlayerScreen(
 
             // Controls 64dp (basic_player_controls sw360dp): play 64dp centered; prev/next 48dp at 26dp from play;
             // shuffle/repeat 48dp at 18dp from prev/next; side buttons marginBottom 8dp; whole block marginBottom 8dp
-            Box(Modifier.fillMaxWidth().height(64.dp).padding(bottom = 8.dp)) {
+            Box(Modifier.fillMaxWidth().height(72.dp)) {
                 WmImage(
                     resId = R.drawable.play_button,
                     contentDescription = stringResource(if (state.isPlaying) R.string.ID510001 else R.string.ID510000),
-                    modifier = Modifier.align(Alignment.Center).size(64.dp).clickable { controller.togglePlayPause() },
+                    modifier = Modifier.align(Alignment.TopCenter).size(64.dp).clickable { controller.togglePlayPause() },
                 )
                 Row(
-                    Modifier.align(Alignment.Center).padding(bottom = 8.dp),
+                    Modifier.align(Alignment.TopCenter).padding(top = 8.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
                     WmImage(
