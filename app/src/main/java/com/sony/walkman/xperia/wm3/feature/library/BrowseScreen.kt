@@ -48,6 +48,7 @@ fun BrowseScreen(
     onOpenYear: (Int) -> Unit,
     onOpenPlaylist: (PlaylistEntity) -> Unit,
     onOpenSearch: () -> Unit,
+    onOpenSettings: () -> Unit = {},
 ) {
     var menuExpanded by remember { mutableStateOf(false) }
     Column(Modifier.fillMaxSize().background(Color.Black)) {
@@ -57,16 +58,12 @@ fun BrowseScreen(
             onPlaybackTransition = onOpenPlayer,
             onOpenMenu = { menuExpanded = true },
             menuExpanded = menuExpanded,
-            menuTitle = stringResource(R.string.ID500019),
+            menuTitle = null,
             onMenuDismiss = { menuExpanded = false },
             menuContent = {
-                WmMenuRow(stringResource(R.string.ID560008)) {
-                    menuExpanded = false
-                    onOpenSearch()
-                }
                 WmMenuRow(stringResource(R.string.ID500019)) {
                     menuExpanded = false
-                    onOpenSearch()
+                    onOpenSettings()
                 }
             },
         )

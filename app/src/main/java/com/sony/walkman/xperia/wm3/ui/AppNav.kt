@@ -78,6 +78,7 @@ fun AppNav(
                 onOpenYear = { year -> nav.navigate("year/$year") },
                 onOpenPlaylist = { playlist -> nav.navigate("playlist/${playlist.id}") },
                 onOpenSearch = { nav.navigate("search") },
+                onOpenSettings = { nav.navigate("settings") },
             )
         }
         composable("album/{id}", arguments = listOf(navArgument("id") { type = NavType.LongType })) { entry ->

@@ -9,8 +9,6 @@ import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.DropdownMenu
-import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.Text
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -100,27 +98,10 @@ fun LibraryTopScreen(
                 )
                 WmImage(
                     resId = R.mipmap.btn_option_normal,
-                    contentDescription = stringResource(R.string.ID500019),
+                    contentDescription = stringResource(R.string.ID500020),
                     modifier = Modifier.size(48.dp).clickable { menuExpanded = true }.padding(12.dp),
                 )
-                DropdownMenu(expanded = menuExpanded, onDismissRequest = { menuExpanded = false }) {
-                    DropdownMenuItem(
-                        text = { Text(stringResource(R.string.ID500019)) },
-                        onClick = { menuExpanded = false; onSettings() },
-                    )
-                    DropdownMenuItem(
-                        text = { Text(stringResource(R.string.ID520034)) },
-                        onClick = { menuExpanded = false; onCustomizeIcons() },
-                    )
-                    DropdownMenuItem(
-                        text = { Text(stringResource(R.string.ID520035)) },
-                        onClick = { menuExpanded = false; prefs.resetIconOrder() },
-                    )
-                    DropdownMenuItem(
-                        text = { Text(stringResource(R.string.ID500060)) },
-                        onClick = { menuExpanded = false; showHelp = true },
-                    )
-                }
+
             }
             Row(
                 Modifier
@@ -196,6 +177,14 @@ fun LibraryTopScreen(
             showHelp = false
             prefs.libraryTopHelpShown = true
         })
+    }
+    if (menuExpanded) {
+        WmDialogPanel(title = null, onDismiss = { menuExpanded = false }) {
+            WmMenuRow(stringResource(R.string.ID500019)) { menuExpanded = false; onSettings() }
+            WmMenuRow(stringResource(R.string.ID520034)) { menuExpanded = false; onCustomizeIcons() }
+            WmMenuRow(stringResource(R.string.ID520035)) { menuExpanded = false; prefs.resetIconOrder() }
+            WmMenuRow(stringResource(R.string.ID500060)) { menuExpanded = false; showHelp = true }
+        }
     }
     }
 }

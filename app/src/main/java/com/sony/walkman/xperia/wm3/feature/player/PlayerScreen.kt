@@ -3,14 +3,20 @@ package com.sony.walkman.xperia.wm3.feature.player
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.gestures.detectHorizontalDragGestures
+import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.gestures.detectVerticalDragGestures
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 
-import androidx.compose.material3.Slider
-import androidx.compose.material3.SliderDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -40,6 +46,7 @@ import com.sony.walkman.xperia.wm3.ui.WmImage
 import com.sony.walkman.xperia.wm3.feature.library.WmDialogPanel
 import com.sony.walkman.xperia.wm3.feature.library.WmMenuRow
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
 
 @Composable
@@ -59,6 +66,8 @@ fun PlayerScreen(
     var showLyrics by remember { mutableStateOf(false) }
     var showInfo by remember { mutableStateOf(false) }
     var showCassette by remember { mutableStateOf(false) }
+    // Original: "Play on cassette tape screen" shows the tape after a period of no interaction.
+    var lastInteraction by remember { mutableStateOf(System.currentTimeMillis()) }
     var menuOpen by remember { mutableStateOf(false) }
     var seeking by remember { mutableStateOf(false) }
     var seekValue by remember { mutableStateOf(0f) }
@@ -82,6 +91,17 @@ fun PlayerScreen(
     }
 
     val fmt = track?.let { InputFormatInfo.from(it) }
+
+    LaunchedEffect(prefs.cassetteMode, state.isPlaying, track?.id, showLyrics, showInfo) {
+        if (!prefs.cassetteMode || !state.isPlaying || showLyrics || showInfo) return@LaunchedEffect
+        while (true) {
+            delay(15_000)
+            if (System.currentTimeMillis() - lastInteraction >= 15_000) {
+                showCassette = true
+                break
+            }
+        }
+    }
 
     Box(
         Modifier
@@ -127,7 +147,7 @@ fun PlayerScreen(
                 )
             }
             if (menuOpen) {
-                WmDialogPanel(title = stringResource(R.string.ID500019), onDismiss = { menuOpen = false }) {
+                WmDialogPanel(title = null, onDismiss = { menuOpen = false }) {
                     WmMenuRow(stringResource(R.string.ID500019)) { menuOpen = false; onOpenSettings() }
                     WmMenuRow(stringResource(R.string.ID520024)) { menuOpen = false }
                     WmMenuRow(stringResource(R.string.ID560008)) { menuOpen = false }
@@ -146,11 +166,6 @@ fun PlayerScreen(
                 contentAlignment = Alignment.Center,
             ) {
                 when {
-                    showCassette -> WmImage(
-                        resId = R.drawable.ic_audio_play_substitute_jacket_no_track_picture,
-                        contentDescription = null,
-                        modifier = Modifier.size(180.dp).clickable { showCassette = false },
-                    )
                     showLyrics -> LyricDisplay(
                         lyrics = lyrics,
                         positionMs = state.positionMs,
@@ -241,24 +256,18 @@ fun PlayerScreen(
                     Spacer(Modifier.weight(1f))
                     Text(formatDuration(state.durationMs), color = Color.White, fontSize = 12.sp)
                 }
-                Slider(
-                    value = if (seeking) seekValue else {
+                WmSeekBar(
+                    progress = if (seeking) seekValue else {
                         if (state.durationMs > 0) (state.positionMs.toFloat() / state.durationMs).coerceIn(0f, 1f) else 0f
                     },
-                    onValueChange = {
+                    onProgressChange = {
                         seeking = true
                         seekValue = it
                     },
-                    onValueChangeFinished = {
+                    onProgressCommit = {
                         if (state.durationMs > 0) controller.seekTo((seekValue * state.durationMs).toLong())
                         seeking = false
                     },
-                    colors = SliderDefaults.colors(
-                        thumbColor = Color.White,
-                        activeTrackColor = Color(0xFFCCCCCC),
-                        inactiveTrackColor = Color(0xFF555555),
-                    ),
-                    modifier = Modifier.padding(horizontal = 8.dp),
                 )
             }
 
@@ -302,6 +311,18 @@ fun PlayerScreen(
                 }
             }
         }
+        if (showCassette && track != null) {
+            CassetteTapeScreen(
+                track = track,
+                hiRes = fmt?.isHiRes == true,
+                isPlaying = state.isPlaying,
+                modifier = Modifier.fillMaxSize(),
+                onTap = {
+                    showCassette = false
+                    lastInteraction = System.currentTimeMillis()
+                },
+            )
+        }
     }
 }
 
@@ -310,6 +331,73 @@ private fun InfoLine(label: String, value: String) {
     Row(Modifier.fillMaxWidth().padding(vertical = 4.dp)) {
         Text(label, color = Color(0xFF99FFFFFF), fontSize = 14.sp, modifier = Modifier.width(90.dp))
         Text(value, color = Color.White, fontSize = 14.sp, modifier = Modifier.weight(1f))
+    }
+}
+
+/**
+ * Original seek bar: system SeekBar with SeekBarStyle (progressTint White0, thumbTint LightGray)
+ * -> 2dp track (white active / #555555 inactive) and a 12dp round thumb, full-width with 16dp sides.
+ */
+@Composable
+private fun WmSeekBar(
+    progress: Float,
+    onProgressChange: (Float) -> Unit,
+    onProgressCommit: () -> Unit,
+) {
+    var widthPx by remember { mutableStateOf(0) }
+    val barHeight = 40.dp
+    Box(
+        Modifier
+            .fillMaxWidth()
+            .padding(horizontal = 16.dp)
+            .height(barHeight)
+            .pointerInput(widthPx) {
+                detectTapGestures { offset ->
+                    if (widthPx > 0) {
+                        onProgressChange((offset.x / widthPx).coerceIn(0f, 1f))
+                        onProgressCommit()
+                    }
+                }
+            }
+            .pointerInput(widthPx) {
+                detectHorizontalDragGestures(
+                    onDragStart = { offset ->
+                        if (widthPx > 0) onProgressChange((offset.x / widthPx).coerceIn(0f, 1f))
+                    },
+                    onHorizontalDrag = { change, _ ->
+                        if (widthPx > 0) onProgressChange((change.position.x / widthPx).coerceIn(0f, 1f))
+                    },
+                    onDragEnd = { onProgressCommit() },
+                    onDragCancel = { onProgressCommit() },
+                )
+            },
+        contentAlignment = Alignment.CenterStart,
+    ) {
+        Canvas(Modifier.fillMaxWidth().height(barHeight).onSizeChanged { widthPx = it.width }) {
+            val cy = size.height / 2f
+            val trackH = 2.dp.toPx()
+            val thumbR = 6.dp.toPx()
+            val left = thumbR
+            val right = size.width - thumbR
+            val usable = right - left
+            val x = left + usable * progress.coerceIn(0f, 1f)
+            // inactive track
+            drawRoundRect(
+                color = Color(0xFF555555),
+                topLeft = Offset(left, cy - trackH / 2f),
+                size = Size(usable, trackH),
+                cornerRadius = CornerRadius(trackH / 2f),
+            )
+            // active track
+            drawRoundRect(
+                color = Color.White,
+                topLeft = Offset(left, cy - trackH / 2f),
+                size = Size((x - left).coerceAtLeast(0f), trackH),
+                cornerRadius = CornerRadius(trackH / 2f),
+            )
+            // thumb
+            drawCircle(color = Color(0xFFD3D3D3), radius = thumbR, center = Offset(x, cy))
+        }
     }
 }
 
