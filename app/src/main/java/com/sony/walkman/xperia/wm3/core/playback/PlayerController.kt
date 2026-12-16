@@ -33,6 +33,7 @@ data class PlayerUiState(
     val queue: List<TrackEntity> = emptyList(),
     val queueIndex: Int = -1,
     val isDacMode: Boolean = false,
+    val playbackRange: com.sony.walkman.xperia.wm3.core.data.PlaybackRange = com.sony.walkman.xperia.wm3.core.data.PlaybackRange.ALL,
 )
 
 class PlayerController private constructor(context: Context) {
@@ -176,6 +177,54 @@ class PlayerController private constructor(context: Context) {
 
     fun replaceQueueAndPlay(track: TrackEntity) {
         play(listOf(track), 0)
+    }
+
+    fun playQueueIndex(index: Int) {
+        val p = player ?: run { ensureService(); return }
+        if (index !in queue.indices) return
+        currentIndex = index
+        p.seekTo(index, 0L)
+        p.playWhenReady = true
+        updateStateFromQueue()
+        persistQueue()
+    }
+
+    fun removeFromQueue(index: Int) {
+        if (index !in queue.indices) return
+        val p = player ?: run { ensureService(); return }
+        queue.removeAt(index)
+        if (queue.isEmpty()) {
+            currentIndex = -1
+            p.clearMediaItems()
+            _state.value = _state.value.copy(track = null, queue = emptyList(), queueIndex = -1, isPlaying = false)
+            persistQueue()
+            return
+        }
+        if (index < currentIndex) currentIndex--
+        if (currentIndex >= queue.size) currentIndex = queue.size - 1
+        val wasPlaying = p.isPlaying
+        p.setMediaItems(queue.map { toMediaItem(it) }, currentIndex.coerceAtLeast(0), 0L)
+        p.prepare()
+        p.playWhenReady = wasPlaying
+        updateStateFromQueue()
+        persistQueue()
+    }
+
+    fun moveQueueItem(from: Int, to: Int) {
+        if (from !in queue.indices || to !in queue.indices || from == to) return
+        val item = queue.removeAt(from)
+        queue.add(to, item)
+        val currentTrack = _state.value.track
+        currentIndex = queue.indexOfFirst { it.id == currentTrack?.id }
+        val p = player ?: run { updateQueueState(); persistQueue(); return }
+        p.setMediaItems(queue.map { toMediaItem(it) }, currentIndex.coerceIn(0, queue.size - 1), 0L)
+        p.prepare()
+        updateQueueState()
+        persistQueue()
+    }
+
+    fun setPlaybackRange(range: com.sony.walkman.xperia.wm3.core.data.PlaybackRange) {
+        _state.value = _state.value.copy(playbackRange = range)
     }
 
     private fun updateQueueState() {

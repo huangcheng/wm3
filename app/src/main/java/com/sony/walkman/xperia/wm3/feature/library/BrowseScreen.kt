@@ -168,6 +168,9 @@ fun TrackListContent(items: List<TrackEntity>, repo: ContentsRepository, control
 fun AlbumList(repo: ContentsRepository, onOpenAlbum: (AlbumEntity) -> Unit) {
     val albums by repo.observeAlbums().collectAsState(initial = emptyList())
     var albumArt by remember { mutableStateOf<Map<Long, android.graphics.Bitmap?>>(emptyMap()) }
+    val favoriteAlbums by repo.observeFavoriteAlbums().collectAsState(initial = emptyList())
+    var contextAlbum by remember { mutableStateOf<AlbumEntity?>(null) }
+    val scope = rememberCoroutineScope()
     LaunchedEffect(albums) {
         val loaded = withContext(Dispatchers.IO) {
             albums.associate { album ->
@@ -185,7 +188,17 @@ fun AlbumList(repo: ContentsRepository, onOpenAlbum: (AlbumEntity) -> Unit) {
                 bitmap = albumArt[album.id],
                 artworkRes = null,
                 onClick = { onOpenAlbum(album) },
+                onContext = { contextAlbum = album },
             )
+        }
+    }
+    contextAlbum?.let { album ->
+        val isFav = favoriteAlbums.any { it.id == album.id }
+        WmDialogPanel(title = album.album.orEmpty(), onDismiss = { contextAlbum = null }) {
+            WmMenuRow(stringResource(if (isFav) R.string.ID520030 else R.string.ID520059)) {
+                scope.launch { repo.toggleFavoriteAlbum(album.id, !isFav) }
+                contextAlbum = null
+            }
         }
     }
 }
@@ -296,6 +309,7 @@ fun PlaylistList(repo: ContentsRepository, onOpenPlaylist: (PlaylistEntity) -> U
     val playlists by repo.observePlaylists().collectAsState(initial = emptyList())
     var showCreate by remember { mutableStateOf(false) }
     var newName by remember { mutableStateOf("") }
+    var contextPlaylist by remember { mutableStateOf<PlaylistEntity?>(null) }
     val scope = rememberCoroutineScope()
     LazyColumn(Modifier.fillMaxSize()) {
         item {
@@ -312,7 +326,24 @@ fun PlaylistList(repo: ContentsRepository, onOpenPlaylist: (PlaylistEntity) -> U
                 bitmap = null,
                 artworkRes = if (playlist.id > 0) R.drawable.ic_music_library_list_virtual_playlist else R.drawable.ic_music_library_list_physical_playlist,
                 onClick = { onOpenPlaylist(playlist) },
+                onContext = { contextPlaylist = playlist },
             )
+        }
+    }
+    contextPlaylist?.let { playlist ->
+        WmDialogPanel(title = playlist.name, onDismiss = { contextPlaylist = null }) {
+            WmMenuRow(stringResource(R.string.ID520054)) {
+                scope.launch { repo.renamePlaylist(playlist.id, playlist.name + " (renamed)") }
+                contextPlaylist = null
+            }
+            WmMenuRow(stringResource(R.string.ID520030)) {
+                scope.launch { repo.removeAllFromPlaylist(playlist.id) }
+                contextPlaylist = null
+            }
+            WmMenuRow(stringResource(R.string.ID520052)) {
+                scope.launch { repo.deletePlaylist(playlist.id) }
+                contextPlaylist = null
+            }
         }
     }
     if (showCreate) {

@@ -55,6 +55,8 @@ fun PlayerScreen(
     prefs: AppPreferences,
     onBack: () -> Unit,
     onOpenSettings: () -> Unit,
+    onOpenQueue: () -> Unit = {},
+    onOpenMetaSearch: () -> Unit = {},
 ) {
     val state by controller.state.collectAsState()
     val track = state.track
@@ -150,7 +152,8 @@ fun PlayerScreen(
                 WmDialogPanel(title = null, onDismiss = { menuOpen = false }) {
                     WmMenuRow(stringResource(R.string.ID500019)) { menuOpen = false; onOpenSettings() }
                     WmMenuRow(stringResource(R.string.ID520024)) { menuOpen = false }
-                    WmMenuRow(stringResource(R.string.ID560008)) { menuOpen = false }
+                    WmMenuRow(stringResource(R.string.ID560008)) { menuOpen = false; onOpenMetaSearch() }
+                    WmMenuRow(stringResource(R.string.ID520010)) { menuOpen = false; onOpenQueue() }
                     WmMenuRow(stringResource(R.string.ID510005)) { menuOpen = false; showCassette = true; showLyrics = false; showInfo = false }
                     WmMenuRow(stringResource(R.string.ID500021)) { menuOpen = false; showInfo = true; showLyrics = false; showCassette = false }
                     WmMenuRow(stringResource(R.string.ID500062)) { menuOpen = false; showLyrics = true; showInfo = false; showCassette = false }

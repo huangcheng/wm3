@@ -64,7 +64,15 @@ fun AppNav(
             arguments = listOf(navArgument("action") { type = NavType.StringType }),
         ) { entry ->
             val action = LibraryAction.valueOf(entry.arguments?.getString("action") ?: "ALL_TRACK")
-            BrowseScreen(
+            if (action == LibraryAction.QUALITY) {
+                com.sony.walkman.xperia.wm3.feature.library.QualityScreen(
+                    repo = repo,
+                    controller = controller,
+                    onBack = { nav.popBackStack() },
+                    onOpenPlayer = { nav.navigate("player") },
+                    onTrackClick = { _, _ -> },
+                )
+            } else BrowseScreen(
                 action = action,
                 repo = repo,
                 controller = controller,
@@ -149,6 +157,8 @@ fun AppNav(
                 prefs = prefs,
                 onBack = { nav.popBackStack() },
                 onOpenSettings = { nav.navigate("settings") },
+                onOpenQueue = { nav.navigate("queue") },
+                onOpenMetaSearch = { nav.navigate("meta_search") },
             )
         }
         composable("settings") {
@@ -176,6 +186,23 @@ fun AppNav(
         }
         composable("help") {
             HelpScreen(onBack = { nav.popBackStack() })
+        }
+        composable("queue") {
+            com.sony.walkman.xperia.wm3.feature.queue.PlayQueueScreen(
+                controller = controller,
+                repo = repo,
+                onBack = { nav.popBackStack() },
+                onOpenPlayer = { nav.navigate("player") },
+            )
+        }
+        composable("meta_search") {
+            com.sony.walkman.xperia.wm3.feature.search.MetaSearchScreen(
+                track = controller.state.value.track,
+                repo = repo,
+                controller = controller,
+                onBack = { nav.popBackStack() },
+                onOpenPlayer = { nav.navigate("player") },
+            )
         }
         composable("effects") {
             com.sony.walkman.xperia.wm3.feature.effects.EffectsScreen(onBack = { nav.popBackStack() })
