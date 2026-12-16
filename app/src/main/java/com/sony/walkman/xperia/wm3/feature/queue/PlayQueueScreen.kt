@@ -21,6 +21,7 @@ import com.sony.walkman.xperia.wm3.core.data.db.TrackEntity
 import com.sony.walkman.xperia.wm3.core.playback.PlayerController
 import com.sony.walkman.xperia.wm3.feature.library.MiniPlayer
 import com.sony.walkman.xperia.wm3.feature.library.WmTopAppBar
+import com.sony.walkman.xperia.wm3.feature.library.WmMenuRow
 import com.sony.walkman.xperia.wm3.ui.WmImage
 import com.sony.walkman.xperia.wm3.feature.library.formatDuration
 import com.sony.walkman.xperia.wm3.feature.library.trackFormatLabel
@@ -39,11 +40,23 @@ fun PlayQueueScreen(
     val queue = state.queue
 
     Column(Modifier.fillMaxSize().background(Color.Black)) {
+        var menuOpen by remember { mutableStateOf(false) }
         WmTopAppBar(
             title = if (editMode) stringResource(R.string.ID520033) else stringResource(R.string.ID520010),
             showPlaybackTransition = true,
             onPlaybackTransition = onOpenPlayer,
-            onOpenMenu = { editMode = !editMode },
+            onOpenMenu = { menuOpen = true },
+            menuExpanded = menuOpen,
+            onMenuDismiss = { menuOpen = false },
+            menuContent = {
+                if (editMode) {
+                    WmMenuRow(stringResource(R.string.ID500019)) { menuOpen = false }
+                } else {
+                    WmMenuRow(stringResource(R.string.ID500019)) { menuOpen = false }
+                    WmMenuRow(stringResource(R.string.ID520033)) { menuOpen = false; editMode = true }
+                    WmMenuRow(stringResource(R.string.ID520024)) { menuOpen = false }
+                }
+            },
         )
         Box(Modifier.fillMaxWidth().height(1.dp).background(Color(0xFF99FFFFFF)))
         // Play unit strip 32dp (#2A2A2A) showing source name

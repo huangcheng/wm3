@@ -31,6 +31,11 @@ fun AppNav(
     controller: PlayerController,
 ) {
     val nav = rememberNavController()
+    Box(
+        Modifier
+            .fillMaxSize()
+            .windowInsetsPadding(WindowInsets.navigationBars),
+    ) {
     NavHost(navController = nav, startDestination = "library") {
         composable("library") {
             var updating by remember { mutableStateOf(false) }
@@ -208,7 +213,9 @@ fun AppNav(
             com.sony.walkman.xperia.wm3.feature.effects.EffectsScreen(onBack = { nav.popBackStack() })
         }
     }
+    }
 }
+
 
 @Composable
 private fun HelpScreen(onBack: () -> Unit) {

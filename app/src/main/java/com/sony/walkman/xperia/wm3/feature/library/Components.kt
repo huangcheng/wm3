@@ -44,8 +44,11 @@ fun WmTopAppBar(
             .fillMaxWidth()
             .background(Color.Black)
             .windowInsetsPadding(WindowInsets.statusBars)
+            .padding(top = 24.dp)
             .height(56.dp),
     ) {
+        // Inner 56dp header at y=24dp (original: content inset 136px + 24dp layer padding)
+        Box(Modifier.fillMaxWidth().height(56.dp)) {
         Text(
             text = title,
             color = Color.White,
@@ -57,7 +60,7 @@ fun WmTopAppBar(
                 .align(Alignment.CenterStart)
                 .padding(start = 16.dp, end = 148.dp),
         )
-        Row(Modifier.align(Alignment.CenterEnd), verticalAlignment = Alignment.CenterVertically) {
+        Row(Modifier.align(Alignment.CenterEnd).padding(vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
             if (showVolume) {
                 // Volume count HUD (original transition_volume_dialog: 48dp button showing count)
                 Box(
@@ -81,7 +84,6 @@ fun WmTopAppBar(
                     resId = R.mipmap.btn_music_library_db_update_normal,
                     contentDescription = stringResource(R.string.ID520036),
                     modifier = Modifier
-                        .padding(vertical = 4.dp)
                         .size(48.dp)
                         .clickable(enabled = !updating) { onUpdateDatabase?.invoke() },
                 )
@@ -101,11 +103,11 @@ fun WmTopAppBar(
                     resId = R.mipmap.btn_option_normal,
                     contentDescription = stringResource(R.string.ID500020),
                     modifier = Modifier
-                        .padding(vertical = 4.dp)
                         .size(48.dp)
                         .clickable { onOpenMenu() },
                 )
             }
+        }
         }
     }
     if (menuExpanded) {

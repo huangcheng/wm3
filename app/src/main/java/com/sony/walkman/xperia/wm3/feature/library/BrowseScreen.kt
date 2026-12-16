@@ -136,6 +136,7 @@ fun TrackList(
 @Composable
 fun TrackListContent(items: List<TrackEntity>, repo: ContentsRepository, controller: PlayerController, onTrackClick: (List<TrackEntity>, Int) -> Unit) {
     var contextTrack by remember { mutableStateOf<TrackEntity?>(null) }
+    Box(Modifier.fillMaxSize()) {
     LazyColumn(Modifier.fillMaxSize()) {
         items(items, key = { it.id }) { track ->
             val (fmtLabel, hiRes) = trackFormatLabel(track)
@@ -153,6 +154,29 @@ fun TrackListContent(items: List<TrackEntity>, repo: ContentsRepository, control
                 hiRes = hiRes,
             )
         }
+    }
+    if (items.isNotEmpty()) {
+        // Shuffle FAB (original start_unit_shuffle_button: 56dp, 16dp margin, bg #474747, 6dp elevation)
+        Box(
+            Modifier
+                .align(Alignment.BottomEnd)
+                .padding(16.dp)
+                .size(56.dp)
+                .clip(androidx.compose.foundation.shape.CircleShape)
+                .background(Color(0xFF474747))
+                .clickable {
+                    controller.setShuffle(true)
+                    controller.play(items.shuffled(), 0)
+                },
+            contentAlignment = Alignment.Center,
+        ) {
+            WmImage(
+                resId = R.drawable.floating_action_button_shuffle,
+                contentDescription = stringResource(R.string.ID510043),
+                modifier = Modifier.size(24.dp),
+            )
+        }
+    }
     }
     contextTrack?.let { track ->
         TrackContextDialog(
@@ -423,12 +447,23 @@ fun FavoritesContainer(
         when (tab) {
             0 -> LazyColumn(Modifier.fillMaxSize()) {
                 items(albums, key = { it.id }) { album ->
-                    ArtworkRow(title = album.album.orEmpty(), subtitle = "", bitmap = null, artworkRes = null, onClick = { onOpenAlbum(album) })
+                    val scope = rememberCoroutineScope()
+                    ArtworkRow(
+                        title = album.album.orEmpty(), subtitle = "", bitmap = null, artworkRes = null,
+                        onClick = { onOpenAlbum(album) },
+                        onContext = { scope.launch { repo.toggleFavoriteAlbum(album.id, false) } },
+                    )
                 }
             }
             1 -> LazyColumn(Modifier.fillMaxSize()) {
                 items(playlists, key = { it.id }) { p ->
-                    ArtworkRow(title = p.name, subtitle = "", bitmap = null, artworkRes = R.drawable.ic_music_library_list_virtual_playlist, onClick = { onOpenPlaylist(p) })
+                    val scope = rememberCoroutineScope()
+                    ArtworkRow(
+                        title = p.name, subtitle = "", bitmap = null,
+                        artworkRes = R.drawable.ic_music_library_list_virtual_playlist,
+                        onClick = { onOpenPlaylist(p) },
+                        onContext = { scope.launch { repo.toggleFavoritePlaylist(p.id, false) } },
+                    )
                 }
             }
             else -> LazyColumn(Modifier.fillMaxSize()) {

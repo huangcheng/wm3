@@ -67,12 +67,16 @@ fun TrackRow(
                 color = if (hiRes) Color(0xFFEDD18E) else Color.White,
                 fontSize = 14.sp,
                 maxLines = 1,
+                textAlign = androidx.compose.ui.text.style.TextAlign.End,
+                modifier = Modifier.width(40.dp),
             )
             Text(
                 text = durationText,
                 color = Color(0xFF99FFFFFF),
                 fontSize = 14.sp,
                 maxLines = 1,
+                textAlign = androidx.compose.ui.text.style.TextAlign.End,
+                modifier = Modifier.width(48.dp),
             )
         }
         if (onContext != null) {

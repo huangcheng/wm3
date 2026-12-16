@@ -25,6 +25,13 @@ import com.sony.walkman.xperia.wm3.ui.WmImage
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
+/**
+ * Mini player matching original mini_player.xml (sw360dp) + mini_player_content_info_view.xml:
+ * total 72dp; progress bar 2dp at top spanning full width; cover 64dp at start with 8dp top margin;
+ * text block from x=72dp to x=340dp (marginStart 8dp, marginEnd 16dp) centered: title 18sp primary
+ * at 12.6dp from top (single line marquee), artist 14sp #B3FFFFFF 4dp below;
+ * play/pause 48dp at end with 8dp end margin and 8dp bottom margin.
+ */
 @Composable
 fun MiniPlayer(
     controller: PlayerController,
@@ -41,17 +48,20 @@ fun MiniPlayer(
             .background(Color.Black)
             .clickable { onOpenPlayer() },
     ) {
-        Box(Modifier.fillMaxWidth().height(2.dp).background(Color(0xFF333333))) {
+        // Progress bar: 2dp, track #999999, progress White0
+        Box(Modifier.fillMaxWidth().height(2.dp).background(Color(0xFF999999))) {
             Box(Modifier.fillMaxWidth(progress).height(2.dp).background(Color.White))
         }
-        Row(
-            Modifier.fillMaxWidth().height(70.dp),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
+        Box(Modifier.fillMaxWidth().weight(1f)) {
             MiniPlayerArt(track)
+            // Text block: constrained between cover (ends at 64dp) + 8dp and play button (48dp + 8dp)
             Column(
-                Modifier.weight(1f).padding(horizontal = 8.dp),
+                Modifier
+                    .fillMaxWidth()
+                    .fillMaxHeight()
+                    .padding(start = 72.dp, end = 72.dp, top = 8.dp),
                 horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.Center,
             ) {
                 if (track == null) {
                     Text(
@@ -77,16 +87,20 @@ fun MiniPlayer(
                         fontWeight = FontWeight.Light,
                         textAlign = TextAlign.Center,
                         maxLines = 1,
-                        modifier = Modifier.fillMaxWidth(),
+                        modifier = Modifier.fillMaxWidth().padding(top = 4.dp),
                     )
                 }
             }
             WmImage(
                 resId = if (state.isPlaying) R.drawable.btn_audio_miniplayer_play_pause_normal_02 else R.drawable.btn_audio_miniplayer_play_pause_normal_01,
                 contentDescription = stringResource(if (state.isPlaying) R.string.ID510001 else R.string.ID510000),
-                modifier = Modifier.padding(end = 8.dp).size(48.dp).clickable {
-                    controller.togglePlayPause()
-                }.padding(8.dp),
+                modifier = Modifier
+                    .align(Alignment.BottomEnd)
+                    .padding(end = 8.dp, bottom = 8.dp)
+                    .size(48.dp)
+                    .clickable {
+                        controller.togglePlayPause()
+                    },
             )
         }
     }
@@ -98,7 +112,7 @@ fun MiniPlayerArt(track: TrackEntity?) {
     LaunchedEffect(track?.id) {
         bitmap = if (track == null) null else withContext(Dispatchers.IO) { CoverArtLoader.load(track) }
     }
-    Box(Modifier.size(64.dp).padding(top = 8.dp).background(Color(0xFF262626))) {
+    Box(Modifier.padding(top = 8.dp).size(64.dp).background(Color(0xFF262626))) {
         val bmp = bitmap
         if (bmp != null) {
             Image(

@@ -3,9 +3,12 @@ package com.sony.walkman.xperia.wm3.feature.player
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.gestures.detectHorizontalDragGestures
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.foundation.gestures.detectTapGestures
-import androidx.compose.foundation.gestures.detectVerticalDragGestures
+import androidx.compose.foundation.gestures.detectHorizontalDragGestures
+import androidx.compose.ui.input.pointer.pointerInput
+import kotlin.math.abs
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
@@ -95,14 +98,6 @@ fun PlayerScreen(
 
     val fmt = track?.let { InputFormatInfo.from(it) }
 
-    // Swipe navigation (original ID510532): up -> sound adjustment, down -> library top,
-    // left -> next / right -> previous when starting on the playback-button area.
-    val swipeModifier = Modifier.pointerInput(Unit) {
-        detectHorizontalDragGestures(
-            onDragEnd = { },
-            onHorizontalDrag = { _, _ -> },
-        )
-    }
 
     LaunchedEffect(prefs.cassetteMode, state.isPlaying, track?.id, showLyrics, showInfo) {
         if (!prefs.cassetteMode || !state.isPlaying || showLyrics || showInfo) return@LaunchedEffect
@@ -115,13 +110,35 @@ fun PlayerScreen(
         }
     }
 
+    val density = androidx.compose.ui.platform.LocalDensity.current
+    val controlsZonePx = with(density) { 160.dp.toPx() }
+    val rootHeightPx = with(density) { 2400.dp.toPx() }
     Box(
         Modifier
             .fillMaxSize()
             .background(Color.Black)
             .pointerInput(Unit) {
-                detectVerticalDragGestures { _, dragAmount ->
-                    if (dragAmount > 20f) onBack()
+                var startX = 0f
+                var startY = 0f
+                awaitEachGesture {
+                    val down = awaitFirstDown(requireUnconsumed = false)
+                    startX = down.position.x
+                    startY = down.position.y
+                    var up = down
+                    do {
+                        val event = awaitPointerEvent()
+                        up = event.changes.first()
+                    } while (up.pressed)
+                    val dx = up.position.x - startX
+                    val dy = up.position.y - startY
+                    val threshold = 120f
+                    if (abs(dx) > abs(dy) && abs(dx) > threshold) {
+                        if (dy < 0) {
+                            if (dx > 0) controller.previous() else controller.next()
+                        }
+                    } else if (abs(dy) > threshold) {
+                        if (dy < 0) onOpenSettings() else onBack()
+                    }
                 }
             },
     ) {
