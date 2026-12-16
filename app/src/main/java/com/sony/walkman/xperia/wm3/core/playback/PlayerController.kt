@@ -149,6 +149,39 @@ class PlayerController private constructor(context: Context) {
         persistQueue()
     }
 
+    fun playNext(track: TrackEntity) {
+        val p = player ?: run { ensureService(); return }
+        val insertAt = (currentIndex + 1).coerceIn(0, queue.size)
+        queue.add(insertAt, track)
+        val items = queue.map { toMediaItem(it) }
+        p.setMediaItems(items, currentIndex.coerceAtLeast(0), p.currentPosition.coerceAtLeast(0))
+        p.prepare()
+        updateQueueState()
+        persistQueue()
+    }
+
+    fun addToQueue(track: TrackEntity) {
+        val p = player ?: run { ensureService(); return }
+        queue.add(track)
+        val items = queue.map { toMediaItem(it) }
+        p.setMediaItems(items, currentIndex.coerceAtLeast(0), p.currentPosition.coerceAtLeast(0))
+        if (p.mediaItemCount == 0) {
+            currentIndex = 0
+            p.prepare()
+            p.playWhenReady = true
+        }
+        updateQueueState()
+        persistQueue()
+    }
+
+    fun replaceQueueAndPlay(track: TrackEntity) {
+        play(listOf(track), 0)
+    }
+
+    private fun updateQueueState() {
+        _state.value = _state.value.copy(queue = queue.toList(), queueIndex = currentIndex)
+    }
+
     fun playAll(shuffle: Boolean = false) {
         scope.launch {
             val tracks = repo.observeTracks().first()

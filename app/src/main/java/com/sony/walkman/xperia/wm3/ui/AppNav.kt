@@ -77,6 +77,7 @@ fun AppNav(
                 onOpenComposer = { comp -> nav.navigate("composer/${comp.id}/${comp.name.orEmpty()}") },
                 onOpenYear = { year -> nav.navigate("year/$year") },
                 onOpenPlaylist = { playlist -> nav.navigate("playlist/${playlist.id}") },
+                onOpenSearch = { nav.navigate("search") },
             )
         }
         composable("album/{id}", arguments = listOf(navArgument("id") { type = NavType.LongType })) { entry ->

@@ -182,13 +182,28 @@ private fun repeatLabel(mode: RepeatMode): String = when (mode) {
 
 @Composable
 private fun SectionHeader(title: String) {
-    Text(
-        text = title,
-        color = Color(0xFF99FFFFFF),
-        fontSize = 16.sp,
-        fontWeight = FontWeight.Normal,
-        modifier = Modifier.fillMaxWidth().padding(start = 16.dp, end = 16.dp, top = 16.dp, bottom = 8.dp),
-    )
+    Box(
+        Modifier
+            .fillMaxWidth()
+            .heightIn(min = 48.dp)
+            .padding(horizontal = 16.dp),
+        contentAlignment = Alignment.BottomStart,
+    ) {
+        Text(
+            text = title,
+            color = Color(0xFF99FFFFFF),
+            fontSize = 14.sp,
+            fontWeight = FontWeight.Medium,
+            modifier = Modifier.padding(bottom = 12.dp),
+        )
+    }
+}
+
+@Composable
+private fun SettingDivider() {
+    Box(Modifier.fillMaxWidth().height(8.dp).padding(top = 7.dp)) {
+        Box(Modifier.fillMaxWidth().height(1.dp).background(Color(0x33FFFFFF)))
+    }
 }
 
 @Composable
@@ -196,12 +211,24 @@ private fun SettingValueRow(title: String, subtitle: String, onClick: () -> Unit
     Column(
         Modifier
             .fillMaxWidth()
+            .heightIn(min = if (subtitle.isBlank()) 48.dp else 64.dp)
             .clickable { onClick() }
-            .padding(horizontal = 16.dp, vertical = 8.dp),
+            .padding(horizontal = 16.dp),
+        verticalArrangement = Arrangement.Center,
     ) {
-        Text(title, color = Color.White, fontSize = 20.sp)
+        Text(
+            title,
+            color = Color.White,
+            fontSize = 16.sp,
+            modifier = Modifier.padding(top = if (subtitle.isBlank()) 0.dp else 12.dp, bottom = if (subtitle.isBlank()) 0.dp else 0.dp),
+        )
         if (subtitle.isNotBlank()) {
-            Text(subtitle, color = Color(0xFF99FFFFFF), fontSize = 14.sp)
+            Text(
+                subtitle,
+                color = Color(0xFF99FFFFFF),
+                fontSize = 14.sp,
+                modifier = Modifier.padding(bottom = 12.dp),
+            )
         }
     }
 }
@@ -211,14 +238,25 @@ private fun SettingSwitchRow(title: String, checked: Boolean, subtitle: String =
     Row(
         Modifier
             .fillMaxWidth()
+            .heightIn(min = if (subtitle.isBlank()) 48.dp else 64.dp)
             .clickable { onToggle() }
-            .padding(horizontal = 16.dp, vertical = 8.dp),
+            .padding(start = 16.dp, end = 16.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Column(Modifier.weight(1f)) {
-            Text(title, color = Color.White, fontSize = 20.sp)
+            Text(
+                title,
+                color = Color.White,
+                fontSize = 16.sp,
+                modifier = Modifier.padding(top = if (subtitle.isBlank()) 0.dp else 12.dp, bottom = if (subtitle.isBlank()) 0.dp else 2.dp),
+            )
             if (subtitle.isNotBlank()) {
-                Text(subtitle, color = Color(0xFF99FFFFFF), fontSize = 14.sp)
+                Text(
+                    subtitle,
+                    color = Color(0xFF99FFFFFF),
+                    fontSize = 14.sp,
+                    modifier = Modifier.padding(bottom = 12.dp),
+                )
             }
         }
         Switch(checked = checked, onCheckedChange = null)

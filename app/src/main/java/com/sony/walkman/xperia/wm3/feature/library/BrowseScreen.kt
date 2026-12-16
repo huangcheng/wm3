@@ -5,13 +5,17 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
@@ -22,8 +26,12 @@ import com.sony.walkman.xperia.wm3.core.data.ContentsRepository
 import com.sony.walkman.xperia.wm3.core.data.db.*
 import com.sony.walkman.xperia.wm3.core.data.prefs.LibraryAction
 import com.sony.walkman.xperia.wm3.core.playback.PlayerController
+import com.sony.walkman.xperia.wm3.core.ui.art.CoverArtLoader
+import com.sony.walkman.xperia.wm3.ui.WmImage
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 
 @Composable
 fun BrowseScreen(
@@ -39,9 +47,32 @@ fun BrowseScreen(
     onOpenComposer: (ComposerEntity) -> Unit,
     onOpenYear: (Int) -> Unit,
     onOpenPlaylist: (PlaylistEntity) -> Unit,
+    onOpenSearch: () -> Unit,
 ) {
+    var menuExpanded by remember { mutableStateOf(false) }
     Column(Modifier.fillMaxSize().background(Color.Black)) {
-        WmTopAppBar(title = stringResource(actionTitleRes(action)), onBack = onBack)
+        WmTopAppBar(
+            title = stringResource(actionTitleRes(action)),
+            onBack = onBack,
+            showUpdateDatabase = false,
+            onOpenMenu = { menuExpanded = true },
+            menuExpanded = menuExpanded,
+            onMenuDismiss = { menuExpanded = false },
+            menuContent = {
+                WmDialogPanel(title = null, onDismiss = { menuExpanded = false }) {
+                    WmMenuRow(stringResource(R.string.ID560008)) {
+                        menuExpanded = false
+                        onOpenSearch()
+                    }
+                    WmMenuRow(stringResource(R.string.ID500019)) {
+                        menuExpanded = false
+                        onOpenSearch()
+                    }
+                }
+            },
+        )
+        // Title separator (1dp, textColorSecondary = #99FFFFFF)
+        Box(Modifier.fillMaxWidth().height(1.dp).background(Color(0x99FFFFFF)))
         Box(Modifier.weight(1f).fillMaxWidth()) {
             when (action) {
                 LibraryAction.ALL_TRACK -> TrackList(repo.observeTracks(), repo, controller, onTrackClick)
@@ -86,6 +117,15 @@ fun actionTitleRes(action: LibraryAction): Int = when (action) {
     LibraryAction.CUE_SHEET -> R.string.ID520007
 }
 
+fun trackFormatLabel(track: TrackEntity): Pair<String, Boolean> {
+    val fmt = com.sony.walkman.xperia.wm3.core.playback.InputFormatInfo.from(track)
+    val codec = when (fmt.codec) {
+        1, 2, 3 -> "PCM"
+        else -> fmt.codecName
+    }
+    return codec to fmt.isHiRes
+}
+
 @Composable
 fun TrackList(
     flow: Flow<List<TrackEntity>>,
@@ -95,16 +135,6 @@ fun TrackList(
 ) {
     val items by flow.collectAsState(initial = emptyList())
     TrackListContent(items, repo, controller, onTrackClick)
-}
-
-@Composable
-fun trackFormatLabel(track: TrackEntity): Pair<String, Boolean> {
-    val fmt = com.sony.walkman.xperia.wm3.core.playback.InputFormatInfo.from(track)
-    val codec = when (fmt.codec) {
-        1, 2, 3 -> "PCM"
-        else -> fmt.codecName
-    }
-    return codec to fmt.isHiRes
 }
 
 @Composable
@@ -141,12 +171,22 @@ fun TrackListContent(items: List<TrackEntity>, repo: ContentsRepository, control
 @Composable
 fun AlbumList(repo: ContentsRepository, onOpenAlbum: (AlbumEntity) -> Unit) {
     val albums by repo.observeAlbums().collectAsState(initial = emptyList())
+    var albumArt by remember { mutableStateOf<Map<Long, android.graphics.Bitmap?>>(emptyMap()) }
+    LaunchedEffect(albums) {
+        val loaded = withContext(Dispatchers.IO) {
+            albums.associate { album ->
+                val track = repo.albumArtTrack(album.id)
+                album.id to (track?.let { CoverArtLoader.load(it) })
+            }
+        }
+        albumArt = loaded
+    }
     LazyColumn(Modifier.fillMaxSize()) {
         items(albums, key = { it.id }) { album ->
             ArtworkRow(
                 title = album.album.orEmpty(),
                 subtitle = "",
-                bitmap = null,
+                bitmap = albumArt[album.id],
                 artworkRes = null,
                 onClick = { onOpenAlbum(album) },
             )
@@ -157,12 +197,22 @@ fun AlbumList(repo: ContentsRepository, onOpenAlbum: (AlbumEntity) -> Unit) {
 @Composable
 fun ArtistList(repo: ContentsRepository, onOpenArtist: (ArtistEntity) -> Unit) {
     val artists by repo.observeArtists().collectAsState(initial = emptyList())
+    var artistArt by remember { mutableStateOf<Map<Long, android.graphics.Bitmap?>>(emptyMap()) }
+    LaunchedEffect(artists) {
+        val loaded = withContext(Dispatchers.IO) {
+            artists.associate { artist ->
+                val track = repo.artistArtTrack(artist.id)
+                artist.id to (track?.let { CoverArtLoader.load(it) })
+            }
+        }
+        artistArt = loaded
+    }
     LazyColumn(Modifier.fillMaxSize()) {
         items(artists, key = { it.id }) { artist ->
             ArtworkRow(
                 title = artist.artist.orEmpty(),
                 subtitle = "",
-                bitmap = null,
+                bitmap = artistArt[artist.id],
                 artworkRes = null,
                 onClick = { onOpenArtist(artist) },
             )
@@ -211,25 +261,29 @@ fun FolderList(repo: ContentsRepository, controller: PlayerController, onTrackCl
             items(folders) { folder ->
                 ArtworkRow(
                     title = folder.substringAfterLast('/'),
-                    subtitle = folder,
+                    subtitle = "",
                     bitmap = null,
-                    artworkRes = null,
+                    artworkRes = R.drawable.ic_music_library_list_folder,
                     onClick = { expandedFolder = folder },
                 )
             }
         } else {
             item {
-                Text(
-                    text = "← " + expandedFolder.orEmpty(),
-                    color = Color(0xFF99FFFFFF),
-                    modifier = Modifier.fillMaxWidth().clickable { expandedFolder = null }.padding(16.dp),
-                )
+                Row(
+                    Modifier.fillMaxWidth().height(56.dp).clickable { expandedFolder = null },
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Text("← " + expandedFolder.orEmpty(), color = Color(0xFF99FFFFFF), modifier = Modifier.padding(16.dp))
+                }
             }
             items(folderTracks, key = { it.id }) { track ->
+                val (fmtLabel, hiRes) = trackFormatLabel(track)
                 TrackRow(
                     title = track.title ?: track.displayName,
                     subtitle = track.artist.orEmpty(),
                     durationText = formatDuration(track.duration),
+                    formatLabel = fmtLabel,
+                    hiRes = hiRes,
                     onClick = {
                         val idx = folderTracks.indexOf(track)
                         controller.play(folderTracks, idx)
@@ -256,27 +310,50 @@ fun PlaylistList(repo: ContentsRepository, onOpenPlaylist: (PlaylistEntity) -> U
             )
         }
         items(playlists, key = { it.id }) { playlist ->
-            ArtworkRow(title = playlist.name, subtitle = "", bitmap = null, artworkRes = null, onClick = { onOpenPlaylist(playlist) })
+            ArtworkRow(
+                title = playlist.name,
+                subtitle = "",
+                bitmap = null,
+                artworkRes = if (playlist.id > 0) R.drawable.ic_music_library_list_virtual_playlist else R.drawable.ic_music_library_list_physical_playlist,
+                onClick = { onOpenPlaylist(playlist) },
+            )
         }
     }
     if (showCreate) {
-        AlertDialog(
-            onDismissRequest = { showCreate = false },
-            title = { Text(stringResource(R.string.ID520009)) },
-            text = { OutlinedTextField(value = newName, onValueChange = { newName = it }) },
-            confirmButton = {
-                TextButton(onClick = {
-                    if (newName.isNotBlank()) {
-                        scope.launch {
-                            repo.createPlaylist(newName.trim())
-                            newName = ""
-                            showCreate = false
-                        }
-                    }
-                }) { Text(stringResource(R.string.ID500000)) }
-            },
-            dismissButton = { TextButton(onClick = { showCreate = false }) { Text(stringResource(R.string.ID500001)) } },
-        )
+        WmDialogPanel(title = stringResource(R.string.ID520050), onDismiss = { showCreate = false }) {
+            Column(Modifier.padding(horizontal = 24.dp)) {
+                OutlinedTextField(
+                    value = newName,
+                    onValueChange = { newName = it },
+                    label = { Text(stringResource(R.string.ID520053)) },
+                    singleLine = true,
+                )
+                Spacer(Modifier.height(16.dp))
+                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) {
+                    Text(
+                        stringResource(R.string.ID500001),
+                        color = Color(0xFF99FFFFFF),
+                        fontSize = 14.sp,
+                        modifier = Modifier.clickable { showCreate = false }.padding(8.dp),
+                    )
+                    Spacer(Modifier.width(8.dp))
+                    Text(
+                        stringResource(R.string.ID500000),
+                        color = Color.White,
+                        fontSize = 14.sp,
+                        modifier = Modifier.clickable {
+                            if (newName.isNotBlank()) {
+                                scope.launch {
+                                    repo.createPlaylist(newName.trim())
+                                    newName = ""
+                                    showCreate = false
+                                }
+                            }
+                        }.padding(8.dp),
+                    )
+                }
+            }
+        }
     }
 }
 
@@ -293,18 +370,26 @@ fun FavoritesContainer(
     val playlists by repo.observeFavoritePlaylists().collectAsState(initial = emptyList())
     var tab by remember { mutableStateOf(0) }
     Column(Modifier.fillMaxSize()) {
-        Row(Modifier.fillMaxWidth().height(40.dp)) {
-            listOf(R.string.ID500025, R.string.ID520009, R.string.ID520004).forEachIndexed { i, res ->
+        Row(Modifier.fillMaxWidth().height(56.dp)) {
+            listOf(
+                R.string.ID500025 to R.drawable.ic_music_favorite_top_albums,
+                R.string.ID520009 to R.drawable.ic_music_favorite_top_playlists,
+                R.string.ID520004 to R.drawable.ic_music_favorite_top_tracks,
+            ).forEachIndexed { i, (res, icon) ->
                 Box(
                     Modifier.weight(1f).fillMaxHeight().clickable { tab = i },
                     contentAlignment = Alignment.Center,
                 ) {
-                    Text(
-                        text = stringResource(res),
-                        color = if (tab == i) Color.White else Color(0xFF99FFFFFF),
-                        fontSize = 14.sp,
-                        fontWeight = if (tab == i) FontWeight.Medium else FontWeight.Normal,
-                    )
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        WmImage(resId = icon, contentDescription = null, modifier = Modifier.size(24.dp))
+                        Spacer(Modifier.width(8.dp))
+                        Text(
+                            text = stringResource(res),
+                            color = if (tab == i) Color.White else Color(0xFF99FFFFFF),
+                            fontSize = 14.sp,
+                            fontWeight = if (tab == i) FontWeight.Medium else FontWeight.Normal,
+                        )
+                    }
                 }
             }
         }
@@ -316,15 +401,18 @@ fun FavoritesContainer(
             }
             1 -> LazyColumn(Modifier.fillMaxSize()) {
                 items(playlists, key = { it.id }) { p ->
-                    ArtworkRow(title = p.name, subtitle = "", bitmap = null, artworkRes = null, onClick = { onOpenPlaylist(p) })
+                    ArtworkRow(title = p.name, subtitle = "", bitmap = null, artworkRes = R.drawable.ic_music_library_list_virtual_playlist, onClick = { onOpenPlaylist(p) })
                 }
             }
             else -> LazyColumn(Modifier.fillMaxSize()) {
                 items(tracks, key = { it.id }) { track ->
+                    val (fmtLabel, hiRes) = trackFormatLabel(track)
                     TrackRow(
                         title = track.title ?: track.displayName,
                         subtitle = track.artist.orEmpty(),
                         durationText = formatDuration(track.duration),
+                        formatLabel = fmtLabel,
+                        hiRes = hiRes,
                         onClick = {
                             val idx = tracks.indexOf(track)
                             controller.play(tracks, idx)

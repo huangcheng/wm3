@@ -4,11 +4,9 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
-import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Checkbox
+import androidx.compose.material3.CheckboxDefaults
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -19,7 +17,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.sony.walkman.xperia.wm3.R
 import com.sony.walkman.xperia.wm3.core.data.prefs.AppPreferences
-import com.sony.walkman.xperia.wm3.core.data.prefs.LibraryIcon
+import com.sony.walkman.xperia.wm3.feature.library.WmDialogPanel
+import com.sony.walkman.xperia.wm3.feature.library.WmMenuRow
 import com.sony.walkman.xperia.wm3.feature.library.WmTopAppBar
 
 @Composable
@@ -34,13 +33,15 @@ fun IconSettingScreen(
 
     Column(Modifier.fillMaxSize().background(Color.Black)) {
         WmTopAppBar(title = stringResource(R.string.ID520034), onBack = onBack)
+        Box(Modifier.fillMaxWidth().height(1.dp).background(Color(0x99FFFFFF)))
         LazyColumn(Modifier.fillMaxSize()) {
-            items(order, key = { it.name }) { icon ->
+            items(order.size) { index ->
+                val icon = order[index]
                 val checked = prefs.isIconEnabled(icon)
                 Row(
                     Modifier
                         .fillMaxWidth()
-                        .height(64.dp)
+                        .height(56.dp)
                         .clickable {
                             if (checked && enabled.size <= 1) {
                                 showLastDialog = true
@@ -48,27 +49,46 @@ fun IconSettingScreen(
                                 prefs.setIconEnabled(icon, !checked)
                             }
                         }
-                        .padding(horizontal = 16.dp),
+                        .padding(start = 16.dp, end = 12.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
                     Text(
                         text = stringResource(icon.titleRes),
                         color = Color.White,
                         fontSize = 16.sp,
-                        modifier = Modifier.weight(1f),
+                        fontWeight = FontWeight.Normal,
+                        modifier = Modifier.weight(1f).padding(end = 56.dp),
                     )
-                    Checkbox(checked = checked, onCheckedChange = null)
+                    Checkbox(
+                        checked = checked,
+                        onCheckedChange = null,
+                        colors = CheckboxDefaults.colors(
+                            checkedColor = Color(0xFFEDD18E),
+                            uncheckedColor = Color(0xFF99FFFFFF),
+                            checkmarkColor = Color.Black,
+                        ),
+                    )
                 }
-                Box(Modifier.fillMaxWidth().height(1.dp).background(Color(0x33FFFFFF)))
             }
         }
     }
     if (showLastDialog) {
-        AlertDialog(
-            onDismissRequest = { showLastDialog = false },
-            confirmButton = { TextButton(onClick = { showLastDialog = false }) { Text(stringResource(R.string.ID500000)) } },
-            title = { Text(stringResource(R.string.ID520034)) },
-            text = { Text(stringResource(R.string.ID520035)) },
-        )
+        WmDialogPanel(title = stringResource(R.string.ID520034), onDismiss = { showLastDialog = false }) {
+            Text(
+                text = stringResource(R.string.ID520034),
+                color = Color.White,
+                fontSize = 16.sp,
+                modifier = Modifier.padding(horizontal = 24.dp, vertical = 8.dp),
+            )
+            Spacer(Modifier.height(8.dp))
+            Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp), horizontalArrangement = Arrangement.End) {
+                Text(
+                    stringResource(R.string.ID500000),
+                    color = Color.White,
+                    fontSize = 14.sp,
+                    modifier = Modifier.clickable { showLastDialog = false }.padding(8.dp),
+                )
+            }
+        }
     }
 }

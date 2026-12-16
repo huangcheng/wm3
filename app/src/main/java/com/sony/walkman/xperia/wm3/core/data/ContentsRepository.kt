@@ -78,6 +78,9 @@ class ContentsRepository(
             list.filter { (java.io.File(it.data).parent ?: "") == folder }
         }
 
+    suspend fun albumArtTrack(albumId: Long): TrackEntity? = trackDao.getFirstByAlbum(albumId)
+    suspend fun artistArtTrack(artistId: Long): TrackEntity? = trackDao.getFirstByArtist(artistId)
+
     fun supportsUsbDac(): Boolean = false
 
     suspend fun setFavorite(trackId: Long, favorite: Boolean) {

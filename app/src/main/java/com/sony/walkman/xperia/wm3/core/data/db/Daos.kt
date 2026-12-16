@@ -68,6 +68,12 @@ interface TrackDao {
     @Query("SELECT * FROM objects WHERE isVideo = 0 ORDER BY title COLLATE NOCASE")
     suspend fun getAllTracks(): List<TrackEntity>
 
+    @Query("SELECT * FROM objects WHERE albumId = :albumId AND isVideo = 0 LIMIT 1")
+    suspend fun getFirstByAlbum(albumId: Long): TrackEntity?
+
+    @Query("SELECT * FROM objects WHERE artistId = :artistId AND isVideo = 0 LIMIT 1")
+    suspend fun getFirstByArtist(artistId: Long): TrackEntity?
+
     @Upsert
     suspend fun upsert(track: TrackEntity)
 
