@@ -74,11 +74,8 @@ class PlayerController private constructor(context: Context) {
 
     fun attach(exo: ExoPlayer) {
         player = exo
-        pendingPlay?.let { (tracks, index) ->
-            pendingPlay = null
-            play(tracks, index)
-            return
-        }
+        val pending = pendingPlay
+        pendingPlay = null
         exo.addListener(object : Player.Listener {
             override fun onIsPlayingChanged(isPlaying: Boolean) {
                 _state.value = _state.value.copy(isPlaying = isPlaying)
@@ -114,6 +111,9 @@ class PlayerController private constructor(context: Context) {
             }
         })
         scope.launch { restoreState() }
+        if (pending != null) {
+            play(pending.first, pending.second)
+        }
     }
 
     fun detach() {
