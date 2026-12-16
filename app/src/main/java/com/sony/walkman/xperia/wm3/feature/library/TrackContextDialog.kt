@@ -202,7 +202,7 @@ fun TrackContextDialog(
         }
         3 -> WmDialogPanel(title = stringResource(R.string.ID500016), onDismiss = onDismiss) {
             Text(
-                text = stringResource(R.string.ID520531),
+                text = stringResource(R.string.ID500503, track.data),
                 color = Color.White,
                 fontSize = 16.sp,
                 modifier = Modifier.padding(horizontal = 24.dp, vertical = 8.dp),

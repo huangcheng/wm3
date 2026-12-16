@@ -259,6 +259,16 @@ private fun SettingSwitchRow(title: String, checked: Boolean, subtitle: String =
                 )
             }
         }
-        Switch(checked = checked, onCheckedChange = null)
+        Switch(
+            checked = checked,
+            onCheckedChange = null,
+            colors = androidx.compose.material3.SwitchDefaults.colors(
+                checkedThumbColor = Color(0xFF666666),
+                checkedTrackColor = Color(0xFF9A9A9A),
+                uncheckedThumbColor = Color(0xFF9A9A9A),
+                uncheckedTrackColor = Color(0xFF555555),
+                uncheckedBorderColor = Color(0xFF555555),
+            ),
+        )
     }
 }

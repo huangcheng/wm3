@@ -33,6 +33,7 @@ fun WmTopAppBar(
     onUpdateDatabase: (() -> Unit)? = null,
     onPlaybackTransition: (() -> Unit)? = null,
     onOpenMenu: (() -> Unit)? = null,
+    showVolume: Boolean = true,
     menuExpanded: Boolean = false,
     menuTitle: String? = null,
     onMenuDismiss: () -> Unit = {},
@@ -57,19 +58,21 @@ fun WmTopAppBar(
                 .padding(start = 16.dp, end = 148.dp),
         )
         Row(Modifier.align(Alignment.CenterEnd), verticalAlignment = Alignment.CenterVertically) {
-            // Volume count HUD (original transition_volume_dialog: 48dp button showing count)
-            Box(
-                Modifier.size(48.dp).clickable(enabled = false) {},
-                contentAlignment = Alignment.Center,
-            ) {
-                if (updating) {
-                    Text("…", color = Color.White, fontSize = 14.sp)
-                } else {
-                    Box(
-                        Modifier.size(24.dp).background(Color(0xFFDDDDDD), CircleShape),
-                        contentAlignment = Alignment.Center,
-                    ) {
-                        Text("0", color = Color(0xFF333333), fontSize = 12.sp, fontWeight = FontWeight.Bold)
+            if (showVolume) {
+                // Volume count HUD (original transition_volume_dialog: 48dp button showing count)
+                Box(
+                    Modifier.size(48.dp).clickable(enabled = false) {},
+                    contentAlignment = Alignment.Center,
+                ) {
+                    if (updating) {
+                        Text("…", color = Color.White, fontSize = 14.sp)
+                    } else {
+                        Box(
+                            Modifier.size(24.dp).background(Color(0xFFDDDDDD), CircleShape),
+                            contentAlignment = Alignment.Center,
+                        ) {
+                            Text("0", color = Color(0xFF333333), fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                        }
                     }
                 }
             }
