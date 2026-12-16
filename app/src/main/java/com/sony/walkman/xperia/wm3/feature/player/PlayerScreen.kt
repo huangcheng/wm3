@@ -115,32 +115,12 @@ fun PlayerScreen(
         }
     }
 
+    // Swipes are owned by the CruciformNav pager (original ViewPager-based cruciform).
+    // Left/right on the playback-button area -> previous/next (original DragDetectorForBasicPlayerControls).
     Box(
         Modifier
             .fillMaxSize()
-            .background(Color.Black)
-            .pointerInput(Unit) {
-                var startX = 0f
-                var startY = 0f
-                awaitEachGesture {
-                    val down = awaitFirstDown(requireUnconsumed = false)
-                    startX = down.position.x
-                    startY = down.position.y
-                    var up = down
-                    do {
-                        val event = awaitPointerEvent()
-                        up = event.changes.first()
-                    } while (up.pressed)
-                    val dx = up.position.x - startX
-                    val dy = up.position.y - startY
-                    val threshold = 120f
-                    if (abs(dx) > abs(dy) && abs(dx) > threshold) {
-                        if (dx > 0) controller.previous() else controller.next()
-                    } else if (abs(dy) > threshold) {
-                        if (dy < 0) onOpenSettings() else onBack()
-                    }
-                }
-            },
+            .background(Color.Black),
     ) {
         // Palette-tinted background
         Box(Modifier.fillMaxSize().background(Color(pickedColor).copy(alpha = 0.25f)))
@@ -329,7 +309,31 @@ fun PlayerScreen(
 
             // Controls 64dp (basic_player_controls sw360dp): play 64dp centered; prev/next 48dp at 26dp from play;
             // shuffle/repeat 48dp at 18dp from prev/next; side buttons marginBottom 8dp; whole block marginBottom 8dp
-            Box(Modifier.fillMaxWidth().height(72.dp)) {
+            Box(
+                Modifier
+                    .fillMaxWidth()
+                    .height(72.dp)
+                    .pointerInput(Unit) {
+                        var startX = 0f
+                        var dragged = false
+                        awaitEachGesture {
+                            val down = awaitFirstDown(requireUnconsumed = false)
+                            startX = down.position.x
+                            dragged = false
+                            var up = down
+                            do {
+                                val event = awaitPointerEvent()
+                                up = event.changes.first()
+                                val dx = up.position.x - startX
+                                if (abs(dx) > 120f) {
+                                    dragged = true
+                                    if (dx > 0) controller.previous() else controller.next()
+                                    break
+                                }
+                            } while (up.pressed)
+                        }
+                    },
+            ) {
                 WmImage(
                     resId = R.drawable.play_button,
                     contentDescription = stringResource(if (state.isPlaying) R.string.ID510001 else R.string.ID510000),

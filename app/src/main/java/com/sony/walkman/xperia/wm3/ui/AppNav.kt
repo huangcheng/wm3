@@ -31,37 +31,37 @@ fun AppNav(
     controller: PlayerController,
 ) {
     val nav = rememberNavController()
+    val scope = rememberCoroutineScope()
     Box(
         Modifier
             .fillMaxSize()
             .windowInsetsPadding(WindowInsets.navigationBars),
     ) {
-    NavHost(navController = nav, startDestination = "library") {
-        composable("library") {
-            var updating by remember { mutableStateOf(false) }
-            val topScope = rememberCoroutineScope()
+    NavHost(navController = nav, startDestination = "home") {
+        composable("home") {
+            var scanning by remember { mutableStateOf(false) }
             val ctx = androidx.compose.ui.platform.LocalContext.current
-            LibraryTopScreen(
+            CruciformNav(
                 prefs = prefs,
+                repo = repo,
                 controller = controller,
-                onOpenAction = { action -> nav.navigate("browse/${action.name}") },
-                onSearch = { nav.navigate("search") },
-                onSettings = { nav.navigate("settings") },
-                onCustomizeIcons = { nav.navigate("icon_settings") },
-                onHelp = { nav.navigate("help") },
-                onOpenPlayer = { nav.navigate("player") },
-                onUpdateDatabase = {
-                    if (!updating) {
-                        updating = true
-                        topScope.launch {
+                onOpenBrowse = { action -> nav.navigate("browse/${action.name}") },
+                onOpenSearch = { nav.navigate("search") },
+                onOpenIconSettings = { nav.navigate("icon_settings") },
+                onOpenSettings = { nav.navigate("settings") },
+                onOpenMetaSearch = { nav.navigate("meta_search") },
+                onScan = {
+                    if (!scanning) {
+                        scanning = true
+                        scope.launch {
                             kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
                                 com.sony.walkman.xperia.wm3.core.data.scanner.MediaScanner(ctx.applicationContext, com.sony.walkman.xperia.wm3.core.data.db.MediaDatabase.get(ctx.applicationContext)).scan()
                             }
-                            updating = false
+                            scanning = false
                         }
                     }
                 },
-                updating = updating,
+                scanning = scanning,
             )
         }
         composable(
@@ -74,7 +74,7 @@ fun AppNav(
                     repo = repo,
                     controller = controller,
                     onBack = { nav.popBackStack() },
-                    onOpenPlayer = { nav.navigate("player") },
+                    onOpenPlayer = { nav.popBackStack("home", inclusive = false) },
                     onTrackClick = { _, _ -> },
                 )
             } else BrowseScreen(
@@ -82,7 +82,7 @@ fun AppNav(
                 repo = repo,
                 controller = controller,
                 onBack = { nav.popBackStack() },
-                onOpenPlayer = { nav.navigate("player") },
+                onOpenPlayer = { nav.popBackStack("home", inclusive = false) },
                 onTrackClick = { _, _ -> },
                 onOpenAlbum = { album -> nav.navigate("album/${album.id}") },
                 onOpenArtist = { artist -> nav.navigate("artist/${artist.id}") },
@@ -100,7 +100,7 @@ fun AppNav(
                 albumId = entry.arguments?.getLong("id") ?: 0L,
                 repo = repo, controller = controller,
                 onBack = { nav.popBackStack() },
-                onOpenPlayer = { nav.navigate("player") },
+                onOpenPlayer = { nav.popBackStack("home", inclusive = false) },
                 onTrackClick = { _, _ -> },
             )
         }
@@ -109,7 +109,7 @@ fun AppNav(
                 artistId = entry.arguments?.getLong("id") ?: 0L,
                 repo = repo, controller = controller,
                 onBack = { nav.popBackStack() },
-                onOpenPlayer = { nav.navigate("player") },
+                onOpenPlayer = { nav.popBackStack("home", inclusive = false) },
                 onTrackClick = { _, _ -> },
             )
         }
@@ -122,7 +122,7 @@ fun AppNav(
                 title = entry.arguments?.getString("name").orEmpty(),
                 repo = repo, controller = controller,
                 onBack = { nav.popBackStack() },
-                onOpenPlayer = { nav.navigate("player") },
+                onOpenPlayer = { nav.popBackStack("home", inclusive = false) },
                 onTrackClick = { _, _ -> },
             )
         }
@@ -135,7 +135,7 @@ fun AppNav(
                 title = entry.arguments?.getString("name").orEmpty(),
                 repo = repo, controller = controller,
                 onBack = { nav.popBackStack() },
-                onOpenPlayer = { nav.navigate("player") },
+                onOpenPlayer = { nav.popBackStack("home", inclusive = false) },
                 onTrackClick = { _, _ -> },
             )
         }
@@ -144,7 +144,7 @@ fun AppNav(
                 year = entry.arguments?.getInt("year") ?: 0,
                 repo = repo, controller = controller,
                 onBack = { nav.popBackStack() },
-                onOpenPlayer = { nav.navigate("player") },
+                onOpenPlayer = { nav.popBackStack("home", inclusive = false) },
                 onTrackClick = { _, _ -> },
             )
         }
@@ -153,18 +153,8 @@ fun AppNav(
                 playlistId = entry.arguments?.getLong("id") ?: 0L,
                 repo = repo, controller = controller,
                 onBack = { nav.popBackStack() },
-                onOpenPlayer = { nav.navigate("player") },
+                onOpenPlayer = { nav.popBackStack("home", inclusive = false) },
                 onTrackClick = { _, _ -> },
-            )
-        }
-        composable("player") {
-            PlayerScreen(
-                controller = controller,
-                prefs = prefs,
-                onBack = { nav.popBackStack() },
-                onOpenSettings = { nav.navigate("settings") },
-                onOpenQueue = { nav.navigate("queue") },
-                onOpenMetaSearch = { nav.navigate("meta_search") },
             )
         }
         composable("settings") {
@@ -174,7 +164,7 @@ fun AppNav(
                 controller = controller,
                 onBack = { nav.popBackStack() },
                 onCustomizeIcons = { nav.navigate("icon_settings") },
-                onOpenPlayer = { nav.navigate("player") },
+                onOpenPlayer = { nav.popBackStack("home", inclusive = false) },
                 onOpenEffects = { nav.navigate("effects") },
             )
         }
@@ -187,7 +177,7 @@ fun AppNav(
                 prefs = prefs,
                 controller = controller,
                 onBack = { nav.popBackStack() },
-                onOpenPlayer = { nav.navigate("player") },
+                onOpenPlayer = { nav.popBackStack("home", inclusive = false) },
             )
         }
         composable("help") {
@@ -198,7 +188,7 @@ fun AppNav(
                 cueSheetId = entry.arguments?.getLong("id") ?: 0L,
                 repo = repo, controller = controller,
                 onBack = { nav.popBackStack() },
-                onOpenPlayer = { nav.navigate("player") },
+                onOpenPlayer = { nav.popBackStack("home", inclusive = false) },
             )
         }
         composable("queue") {
@@ -206,7 +196,7 @@ fun AppNav(
                 controller = controller,
                 repo = repo,
                 onBack = { nav.popBackStack() },
-                onOpenPlayer = { nav.navigate("player") },
+                onOpenPlayer = { nav.popBackStack("home", inclusive = false) },
             )
         }
         composable("meta_search") {
@@ -215,7 +205,7 @@ fun AppNav(
                 repo = repo,
                 controller = controller,
                 onBack = { nav.popBackStack() },
-                onOpenPlayer = { nav.navigate("player") },
+                onOpenPlayer = { nav.popBackStack("home", inclusive = false) },
             )
         }
         composable("effects") {

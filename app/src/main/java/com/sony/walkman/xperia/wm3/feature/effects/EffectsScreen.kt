@@ -15,6 +15,8 @@ import com.sony.walkman.xperia.wm3.feature.library.WmTopAppBar
 
 @Composable
 fun EffectsScreen(onBack: () -> Unit) {
+    // Original Sound adjustment screen is a ViewPager-hosted page: the page itself must not consume
+    // vertical drags, so the cruciform pager can swipe back down to the Playback screen.
     Column(Modifier.fillMaxSize().background(Color.Black)) {
         WmTopAppBar(title = "Sound adjustment", showVolume = false)
         if (!EffectGating.soundEffectsAvailable) {
