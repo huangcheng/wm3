@@ -73,3 +73,15 @@ the "Library" title (103px extra); those strings were deliberately not copied, s
 
 Remaining known differences: the play/pause button bottom anchor (21px), settings two-line row
 line-heights (≤32px), and the modified-APK disclaimer offset on Library top.
+
+
+## Navigation + menus (second pass)
+
+- Header option menus are now anchored dropdowns matching the original `PopupMenu` frame
+  (x 503–1004 vs original 503–1006, 48dp rows, surface #2B2B2B, no scrim).
+- Navigation rebuilt as the original cruciform pager: swipe up/down between Library top, Playback and
+  Sound adjustment; swipe left/right between Play queue, Playback and Favorites. Verified on the
+  emulator in all four directions with 600 ms drags (250 ms flicks are too fast for the emulator pager).
+- Left/right swipe on the playback-button area still triggers previous/next (original
+  DragDetectorForBasicPlayerControls); swipes elsewhere are owned by the pager.
+- `octopbot` packages were disabled on the emulator because they repeatedly stole the foreground.

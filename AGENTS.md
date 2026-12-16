@@ -41,8 +41,14 @@ Sony-only APIs. Everything else must be reproduced faithfully.
   transition, options), text sizes/weights from dimens, row heights, and dark Material dialog
   panels. The original header has **no** back arrow (system back is used); action icons are
   `0` HUD, then update-database or playback transition, then the options menu.
-- Before claiming UI parity, capture the screen and compare against the original's screenshot
-  or the sw360dp XML values; do not rely on "it looks right".
+- Before claiming UI parity, dump both apps' view bounds with UIAutomator on the same emulator and
+  compare element by element (x/y/width/height in px); do not rely on "it looks right". The installed
+  original is a modified build whose QQ-group subtitle + Chinese disclaimer push Library-top content
+  down 103px; ignore that offset and everything from the mod.
+- Navigation is the original cruciform pager (`CruciformNav`): vertical Library top ↔ Playback ↔
+  Sound adjustment, horizontal Play queue ↔ Playback ↔ Favorites. Header option menus are anchored
+  dropdowns (`WmDropdownMenu`, original `PopupMenu`), not centred dialogs; dialogs are only for
+  context menus / confirmations.
 
 ## Working rules
 
