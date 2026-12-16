@@ -37,9 +37,8 @@ fun WmTopAppBar(
     onOpenMenu: (() -> Unit)? = null,
     showVolume: Boolean = true,
     menuExpanded: Boolean = false,
-    menuTitle: String? = null,
     onMenuDismiss: () -> Unit = {},
-    menuContent: @Composable () -> Unit = {},
+    menuItems: List<Pair<Int, () -> Unit>> = emptyList(),
 ) {
     Box(
         Modifier
@@ -120,9 +119,5 @@ fun WmTopAppBar(
         }
         }
     }
-    if (menuExpanded) {
-        WmDialogPanel(title = menuTitle, onDismiss = onMenuDismiss) {
-            menuContent()
-        }
-    }
+    WmDropdownMenu(expanded = menuExpanded, onDismiss = onMenuDismiss, items = menuItems)
 }

@@ -61,14 +61,8 @@ fun BrowseScreen(
             onPlaybackTransition = onOpenPlayer,
             onOpenMenu = { menuExpanded = true },
             menuExpanded = menuExpanded,
-            menuTitle = null,
             onMenuDismiss = { menuExpanded = false },
-            menuContent = {
-                WmMenuRow(stringResource(R.string.ID500019)) {
-                    menuExpanded = false
-                    onOpenSettings()
-                }
-            },
+            menuItems = listOf(R.string.ID500019 to { onOpenSettings() }),
         )
         // Title separator (1dp, textColorSecondary = #99FFFFFF)
         Box(Modifier.fillMaxWidth().height(1.dp).background(Color(0x99FFFFFF)))

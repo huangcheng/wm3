@@ -93,11 +93,11 @@ fun PlaylistTracksScreen(playlistId: Long, repo: ContentsRepository, controller:
             onOpenMenu = { menuOpen = true },
             menuExpanded = menuOpen,
             onMenuDismiss = { menuOpen = false },
-            menuContent = {
-                WmMenuRow(stringResource(R.string.ID520054)) { menuOpen = false; showRename = true }
-                WmMenuRow(stringResource(R.string.ID520030)) { menuOpen = false; editMode = !editMode }
-                WmMenuRow(stringResource(R.string.ID520052)) { menuOpen = false; showDelete = true }
-            },
+            menuItems = listOf(
+                R.string.ID520054 to { showRename = true },
+                R.string.ID520030 to { editMode = !editMode },
+                R.string.ID520052 to { showDelete = true },
+            ),
         )
         Box(Modifier.fillMaxWidth().height(1.dp).background(Color(0xFF99FFFFFF)))
         Box(Modifier.weight(1f)) {

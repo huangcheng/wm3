@@ -190,14 +190,16 @@ fun LibraryTopScreen(
                 prefs.libraryTopHelpShown = true
             })
         }
-        if (menuExpanded) {
-            WmDialogPanel(title = null, onDismiss = { menuExpanded = false }) {
-                WmMenuRow(stringResource(R.string.ID500019)) { menuExpanded = false; onSettings() }
-                WmMenuRow(stringResource(R.string.ID520034)) { menuExpanded = false; onCustomizeIcons() }
-                WmMenuRow(stringResource(R.string.ID520035)) { menuExpanded = false; prefs.resetIconOrder() }
-                WmMenuRow(stringResource(R.string.ID500060)) { menuExpanded = false; showHelp = true }
-            }
-        }
+        WmDropdownMenu(
+            expanded = menuExpanded,
+            onDismiss = { menuExpanded = false },
+            items = listOf(
+                R.string.ID500019 to { onSettings() },
+                R.string.ID520034 to { onCustomizeIcons() },
+                R.string.ID520035 to { prefs.resetIconOrder() },
+                R.string.ID500060 to { showHelp = true },
+            ),
+        )
     }
 }
 

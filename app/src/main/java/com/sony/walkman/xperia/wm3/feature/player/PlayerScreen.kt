@@ -189,19 +189,20 @@ fun PlayerScreen(
                 }
             }
 
-            if (menuOpen) {
-                WmDialogPanel(title = null, onDismiss = { menuOpen = false }) {
-                    WmMenuRow(stringResource(R.string.ID500019)) { menuOpen = false; onOpenSettings() }
-                    WmMenuRow(stringResource(R.string.ID520024)) { menuOpen = false }
-                    WmMenuRow(stringResource(R.string.ID560008)) { menuOpen = false; onOpenMetaSearch() }
-                    WmMenuRow(stringResource(R.string.ID520010)) { menuOpen = false; onOpenQueue() }
-                    WmMenuRow(stringResource(R.string.ID510005)) { menuOpen = false; showCassette = true; showLyrics = false; showInfo = false }
-                    WmMenuRow(stringResource(R.string.ID500021)) { menuOpen = false; showInfo = true; showLyrics = false; showCassette = false }
-                    WmMenuRow(stringResource(R.string.ID500062)) { menuOpen = false; showLyrics = true; showInfo = false; showCassette = false }
-                    WmMenuRow(stringResource(R.string.ID500016)) { menuOpen = false }
-                    WmMenuRow(stringResource(R.string.ID500060)) { menuOpen = false }
-                }
-            }
+            com.sony.walkman.xperia.wm3.feature.library.WmDropdownMenu(
+                expanded = menuOpen,
+                onDismiss = { menuOpen = false },
+                items = listOf(
+                    R.string.ID500019 to { onOpenSettings() },
+                    R.string.ID520024 to { },
+                    R.string.ID560008 to { onOpenMetaSearch() },
+                    R.string.ID510005 to { showCassette = true; showLyrics = false; showInfo = false },
+                    R.string.ID500021 to { showInfo = true; showLyrics = false; showCassette = false },
+                    R.string.ID500062 to { showLyrics = true; showInfo = false; showCassette = false },
+                    R.string.ID500016 to { },
+                    R.string.ID500060 to { },
+                ),
+            )
 
             // Cover art: full width square
             Box(Modifier.fillMaxWidth().weight(1f), contentAlignment = Alignment.Center) {

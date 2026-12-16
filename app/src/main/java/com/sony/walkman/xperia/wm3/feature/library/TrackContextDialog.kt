@@ -1,98 +1,23 @@
 package com.sony.walkman.xperia.wm3.feature.library
 
-import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import androidx.compose.ui.window.Dialog
-import androidx.compose.ui.window.DialogProperties
 import com.sony.walkman.xperia.wm3.R
 import com.sony.walkman.xperia.wm3.core.data.ContentsRepository
 import com.sony.walkman.xperia.wm3.core.data.db.TrackEntity
 import com.sony.walkman.xperia.wm3.core.playback.PlayerController
 import com.sony.walkman.xperia.wm3.ui.WmImage
 import kotlinx.coroutines.launch
-
-/**
- * Menu/dialog container matching the original Material dark dialog:
- * surface #2B2B2B, radius ~4dp, title 20sp bold at 24dp inset, 56dp rows with 16sp white text.
- */
-@Composable
-fun WmDialogPanel(
-    title: String?,
-    onDismiss: () -> Unit,
-    content: @Composable ColumnScope.() -> Unit,
-) {
-    Dialog(
-        onDismissRequest = onDismiss,
-        properties = DialogProperties(usePlatformDefaultWidth = true),
-    ) {
-        Surface(
-            shape = RoundedCornerShape(4.dp),
-            color = Color(0xFF2B2B2B),
-            modifier = Modifier.fillMaxWidth(),
-        ) {
-            Column(Modifier.padding(top = 8.dp, bottom = 8.dp)) {
-                if (title != null) {
-                    Text(
-                        text = title,
-                        color = Color.White,
-                        fontSize = 20.sp,
-                        fontWeight = FontWeight.Medium,
-                        maxLines = 1,
-                        modifier = Modifier.padding(start = 24.dp, end = 24.dp, top = 16.dp, bottom = 8.dp),
-                    )
-                }
-                content()
-            }
-        }
-    }
-}
-
-@Composable
-fun WmMenuRow(text: String, onClick: () -> Unit) {
-    Text(
-        text = text,
-        color = Color.White,
-        fontSize = 16.sp,
-        modifier = Modifier
-            .fillMaxWidth()
-            .height(56.dp)
-            .clickable { onClick() }
-            .padding(horizontal = 24.dp)
-            .wrapContentHeight(),
-    )
-}
-
-@Composable
-fun WmMenuRowWithIcon(text: String, iconRes: Int?, onClick: () -> Unit) {
-    Row(
-        Modifier
-            .fillMaxWidth()
-            .height(56.dp)
-            .clickable { onClick() }
-            .padding(horizontal = 24.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        if (iconRes != null) {
-            WmImage(resId = iconRes, contentDescription = null, modifier = Modifier.size(32.dp))
-            Spacer(Modifier.width(16.dp))
-        }
-        Text(text = text, color = Color.White, fontSize = 16.sp)
-    }
-}
 
 @Composable
 fun TrackContextDialog(
