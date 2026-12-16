@@ -334,10 +334,13 @@ fun PlayerScreen(
                         }
                     },
             ) {
-                WmImage(
-                    resId = R.drawable.play_button,
-                    contentDescription = stringResource(if (state.isPlaying) R.string.ID510001 else R.string.ID510000),
-                    modifier = Modifier.align(Alignment.TopCenter).size(64.dp).clickable { controller.togglePlayPause() },
+                PlayPauseButton(
+                    isPlaying = state.isPlaying,
+                    enabled = track != null,
+                    contentDescriptionRes = if (state.isPlaying) R.string.ID510001 else R.string.ID510000,
+                    size = 64.dp,
+                    modifier = Modifier.align(Alignment.TopCenter),
+                    onClick = { controller.togglePlayPause() },
                 )
                 Row(
                     Modifier.align(Alignment.TopCenter).padding(top = 8.dp),

@@ -91,16 +91,15 @@ fun MiniPlayer(
                     )
                 }
             }
-            WmImage(
-                resId = if (state.isPlaying) R.drawable.btn_audio_miniplayer_play_pause_normal_02 else R.drawable.btn_audio_miniplayer_play_pause_normal_01,
-                contentDescription = stringResource(if (state.isPlaying) R.string.ID510001 else R.string.ID510000),
+            com.sony.walkman.xperia.wm3.feature.player.PlayPauseButton(
+                isPlaying = state.isPlaying,
+                enabled = track != null,
+                contentDescriptionRes = if (state.isPlaying) R.string.ID510001 else R.string.ID510000,
+                size = 48.dp,
                 modifier = Modifier
                     .align(Alignment.BottomEnd)
-                    .padding(end = 8.dp, bottom = 8.dp)
-                    .size(48.dp)
-                    .clickable {
-                        controller.togglePlayPause()
-                    },
+                    .padding(end = 8.dp, bottom = 8.dp),
+                onClick = { controller.togglePlayPause() },
             )
         }
     }
