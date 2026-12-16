@@ -43,8 +43,8 @@ fun PlayQueueScreen(
         var menuOpen by remember { mutableStateOf(false) }
         WmTopAppBar(
             title = if (editMode) stringResource(R.string.ID520033) else stringResource(R.string.ID520010),
-            showPlaybackTransition = true,
-            onPlaybackTransition = onOpenPlayer,
+            showLibraryTransition = true,
+            onLibraryTransition = onBack,
             onOpenMenu = { menuOpen = true },
             menuExpanded = menuOpen,
             onMenuDismiss = { menuOpen = false },
@@ -54,14 +54,19 @@ fun PlayQueueScreen(
                 R.string.ID520024 to { },
             ),
         )
-        Box(Modifier.fillMaxWidth().height(1.dp).background(Color(0xFF99FFFFFF)))
-        // Play unit strip 32dp (#2A2A2A) showing source name
+        // play_unit: 32dp strip (#B2 = #2A2A2A) directly under the 56dp header; icon 24dp at 12dp, name 14sp at 12dp after
         Row(
-            Modifier.fillMaxWidth().height(32.dp).background(Color(0xFF2A2A2A)).padding(horizontal = 12.dp),
+            Modifier.fillMaxWidth().height(32.dp).background(Color(0xFF2A2A2A)).padding(start = 12.dp, end = 16.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
+            WmImage(
+                resId = R.drawable.ic_music_playqueue_playing_filter_all_songs,
+                contentDescription = null,
+                modifier = Modifier.size(24.dp),
+            )
+            Spacer(Modifier.width(12.dp))
             Text(
-                text = stringResource(R.string.ID520010),
+                text = stringResource(R.string.ID520004),
                 color = Color.White,
                 fontSize = 14.sp,
                 maxLines = 1,
@@ -119,16 +124,20 @@ private fun QueueRow(
         Modifier
             .fillMaxWidth()
             .height(64.dp)
-            .clickable { onClick() }
-            .padding(start = if (editMode) 4.dp else 16.dp),
+            .clickable { onClick() },
         verticalAlignment = Alignment.CenterVertically,
     ) {
         if (editMode) {
-            WmImage(
-                resId = R.drawable.btn_listsort_handle_normal,
-                contentDescription = null,
-                modifier = Modifier.padding(start = 8.dp).size(24.dp),
-            )
+            // track_sequence_sort_area: 40dp column, 24dp handle at 12dp start
+            Box(Modifier.width(40.dp).fillMaxHeight(), contentAlignment = Alignment.CenterStart) {
+                WmImage(
+                    resId = R.drawable.btn_listsort_handle_normal,
+                    contentDescription = null,
+                    modifier = Modifier.padding(start = 12.dp).size(24.dp),
+                )
+            }
+        } else {
+            Spacer(Modifier.width(16.dp))
         }
         Text(
             text = number.toString(),
@@ -136,7 +145,7 @@ private fun QueueRow(
             fontSize = 14.sp,
             modifier = Modifier.width(40.dp),
         )
-        Column(Modifier.weight(1f).padding(vertical = 8.dp)) {
+        Column(Modifier.weight(1f).padding(start = 8.dp, end = 8.dp)) {
             Text(
                 text = track.title ?: track.displayName,
                 color = Color.White,
@@ -162,8 +171,8 @@ private fun QueueRow(
             }
         }
         Column(horizontalAlignment = Alignment.End) {
-            Text(text = fmtLabel, color = if (hiRes) Color(0xFFEDD18E) else Color.White, fontSize = 14.sp)
-            Text(text = formatDuration(track.duration), color = Color(0xFF99FFFFFF), fontSize = 14.sp)
+            Text(text = fmtLabel, color = if (hiRes) Color(0xFFEDD18E) else Color.White, fontSize = 14.sp, textAlign = androidx.compose.ui.text.style.TextAlign.End, modifier = Modifier.width(40.dp))
+            Text(text = formatDuration(track.duration), color = Color(0xFF99FFFFFF), fontSize = 14.sp, textAlign = androidx.compose.ui.text.style.TextAlign.End, modifier = Modifier.width(48.dp))
         }
         Box(Modifier.width(56.dp).height(64.dp), contentAlignment = Alignment.Center) {
             WmImage(
