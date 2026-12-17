@@ -5,6 +5,13 @@ plugins {
     alias(libs.plugins.ksp)
 }
 
+import java.util.Properties
+
+val keystoreProps: Properties = Properties().also { props ->
+    val f = rootProject.file("keystore.properties")
+    if (f.exists()) f.inputStream().use { stream -> props.load(stream) }
+}
+
 android {
     namespace = "com.sony.walkman.xperia.wm3"
     compileSdk = 37
@@ -14,8 +21,19 @@ android {
         applicationId = "com.sony.walkman.xperia.wm3"
         minSdk = 30
         targetSdk = 36
-        versionCode = 40000
-        versionName = "4.0.0"
+        versionCode = 10000
+        versionName = "1.0.0"
+    }
+
+    signingConfigs {
+        create("release") {
+            if (keystoreProps.isNotEmpty()) {
+                storeFile = rootProject.file(keystoreProps.getProperty("storeFile"))
+                storePassword = keystoreProps.getProperty("storePassword")
+                keyAlias = keystoreProps.getProperty("keyAlias")
+                keyPassword = keystoreProps.getProperty("keyPassword")
+            }
+        }
     }
 
     buildTypes {
@@ -24,6 +42,7 @@ android {
         }
         release {
             isMinifyEnabled = false
+            if (keystoreProps.isNotEmpty()) signingConfig = signingConfigs.getByName("release")
         }
     }
 

@@ -7,3 +7,9 @@ reference/
 *.iml
 .idea/
 .kotlin/
+
+# Release signing (never commit)
+*.keystore
+*.jks
+keystore.properties
+dist/

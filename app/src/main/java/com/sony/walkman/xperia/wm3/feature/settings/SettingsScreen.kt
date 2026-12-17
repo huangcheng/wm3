@@ -156,7 +156,7 @@ fun SettingsScreen(
         when (which) {
             "About" -> WmDialogPanel(title = stringResource(R.string.ID500065), onDismiss = { confirmDialog = null }) {
                 Text(
-                    text = stringResource(R.string.ID500066, "4.0.0", "2019, 2020, 2021, 2022, 2023, 2024, 2025"),
+                    text = stringResource(R.string.ID500066, "1.0.0", "2019, 2020, 2021, 2022, 2023, 2024, 2025"),
                     color = Color.White,
                     fontSize = 16.sp,
                     modifier = Modifier.padding(horizontal = 24.dp, vertical = 8.dp),
