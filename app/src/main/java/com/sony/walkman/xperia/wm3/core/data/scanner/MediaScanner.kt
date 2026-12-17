@@ -90,8 +90,7 @@ class MediaScanner(context: Context, private val db: MediaDatabase) {
                 val albumKey = resolvedAlbum?.let { "a:" + TextNormalizer.normalizeKey(it) + ":" + TextNormalizer.normalizeKey(albumArtist ?: "") }
                 val albumId = albumKey?.let { key ->
                     albumIds.getOrPut(key) {
-                        val prev = existing[path]
-                        db.albumDao().upsert(
+                        db.albumDao().upsertReturningId(
                             AlbumEntity(
                                 albumKey = key,
                                 album = resolvedAlbum ?: "",
@@ -105,7 +104,7 @@ class MediaScanner(context: Context, private val db: MediaDatabase) {
                 val artistKey = resolvedArtist?.let { "ar:" + TextNormalizer.normalizeKey(it) }
                 val artistId = artistKey?.let { key ->
                     artistIds.getOrPut(key) {
-                        db.artistDao().upsert(
+                        db.artistDao().upsertReturningId(
                             ArtistEntity(
                                 artistKey = key,
                                 artist = resolvedArtist ?: "",
@@ -119,7 +118,7 @@ class MediaScanner(context: Context, private val db: MediaDatabase) {
                 val albumArtistId = if (albumArtist != null) {
                     val key = "ar:" + TextNormalizer.normalizeKey(albumArtist)
                     artistIds.getOrPut(key) {
-                        db.artistDao().upsert(
+                        db.artistDao().upsertReturningId(
                             ArtistEntity(
                                 artistKey = key,
                                 artist = albumArtist,
@@ -133,7 +132,7 @@ class MediaScanner(context: Context, private val db: MediaDatabase) {
                 val composerId = resolvedComposer?.let { comp ->
                     val key = TextNormalizer.normalizeKey(comp)
                     composerIds.getOrPut(key) {
-                        db.composerDao().upsert(
+                        db.composerDao().upsertReturningId(
                             ComposerEntity(
                                 nameKey = key,
                                 name = comp,
@@ -147,7 +146,7 @@ class MediaScanner(context: Context, private val db: MediaDatabase) {
                 val genreId = resolvedGenre?.let { g ->
                     val key = TextNormalizer.normalizeKey(g)
                     genreIds.getOrPut(key) {
-                        db.genreDao().upsert(
+                        db.genreDao().upsertReturningId(
                             GenreEntity(
                                 nameKey = key,
                                 name = g,

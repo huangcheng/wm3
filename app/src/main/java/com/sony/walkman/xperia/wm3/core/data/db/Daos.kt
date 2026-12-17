@@ -107,6 +107,15 @@ interface AlbumDao {
     @Query("SELECT * FROM albums ORDER BY normalizedAlbum COLLATE NOCASE")
     fun observeAlbums(): Flow<List<AlbumEntity>>
 
+    @Query("SELECT artist FROM artists WHERE id = (SELECT albumArtistId FROM objects WHERE albumId = :albumId LIMIT 1)")
+    suspend fun albumArtist(albumId: Long): String?
+
+    @Query("SELECT COUNT(*) FROM objects WHERE albumId = :albumId AND isVideo = 0")
+    suspend fun albumTrackCount(albumId: Long): Int
+
+    @Query("SELECT COUNT(*) FROM objects WHERE artistId = :artistId AND isVideo = 0")
+    suspend fun artistTrackCount(artistId: Long): Int
+
     @Query("SELECT * FROM albums WHERE id = :id")
     suspend fun getById(id: Long): AlbumEntity?
 
@@ -115,6 +124,15 @@ interface AlbumDao {
 
     @Upsert
     suspend fun upsert(album: AlbumEntity): Long
+
+    /** Upsert that always returns the row id (Room @Upsert returns -1 when it updated an existing row). */
+    suspend fun upsertReturningId(album: AlbumEntity): Long {
+        findByKey(album.albumKey)?.let { existing ->
+            upsert(album.copy(id = existing.id))
+            return existing.id
+        }
+        return upsert(album)
+    }
 
     @Query("SELECT * FROM albums WHERE id = :id")
     fun observeById(id: Long): Flow<AlbumEntity?>
@@ -137,6 +155,14 @@ interface ArtistDao {
     @Upsert
     suspend fun upsert(artist: ArtistEntity): Long
 
+    suspend fun upsertReturningId(artist: ArtistEntity): Long {
+        findByKey(artist.artistKey)?.let { existing ->
+            upsert(artist.copy(id = existing.id))
+            return existing.id
+        }
+        return upsert(artist)
+    }
+
     @Query("SELECT * FROM artists WHERE id = :id")
     fun observeById(id: Long): Flow<ArtistEntity?>
 
@@ -154,6 +180,14 @@ interface ComposerDao {
 
     @Upsert
     suspend fun upsert(composer: ComposerEntity): Long
+
+    suspend fun upsertReturningId(composer: ComposerEntity): Long {
+        findByKey(composer.nameKey)?.let { existing ->
+            upsert(composer.copy(id = existing.id))
+            return existing.id
+        }
+        return upsert(composer)
+    }
 }
 
 @Dao
@@ -166,6 +200,14 @@ interface GenreDao {
 
     @Upsert
     suspend fun upsert(genre: GenreEntity): Long
+
+    suspend fun upsertReturningId(genre: GenreEntity): Long {
+        findByKey(genre.nameKey)?.let { existing ->
+            upsert(genre.copy(id = existing.id))
+            return existing.id
+        }
+        return upsert(genre)
+    }
 }
 
 @Dao

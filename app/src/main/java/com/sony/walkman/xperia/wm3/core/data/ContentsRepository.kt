@@ -79,6 +79,9 @@ class ContentsRepository(
         }
 
     suspend fun albumArtTrack(albumId: Long): TrackEntity? = trackDao.getFirstByAlbum(albumId)
+    suspend fun albumArtist(albumId: Long): String? = albumDao.albumArtist(albumId)
+    suspend fun albumTrackCount(albumId: Long): Int = albumDao.albumTrackCount(albumId)
+    suspend fun artistTrackCount(artistId: Long): Int = albumDao.artistTrackCount(artistId)
     suspend fun artistArtTrack(artistId: Long): TrackEntity? = trackDao.getFirstByArtist(artistId)
 
     fun supportsUsbDac(): Boolean = false

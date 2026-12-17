@@ -106,7 +106,7 @@ private fun FavoritesContainerScreen(
     onOpenBrowse: (com.sony.walkman.xperia.wm3.core.data.prefs.LibraryAction) -> Unit,
 ) {
     // Side table (Favorites) with original header: title "★ Favorites" + action area (volume, playback, library)
-    Column(Modifier.fillMaxSize().background(Color.Black).windowInsetsPadding(WindowInsets.statusBars).padding(top = 24.dp)) {
+    Column(Modifier.fillMaxSize().background(Color.Black).windowInsetsPadding(WindowInsets.statusBars)) {
         com.sony.walkman.xperia.wm3.feature.library.WmTopAppBar(
             title = stringResource(R.string.ID520022),
             showPlaybackTransition = true,

@@ -136,3 +136,67 @@ fun WmMenuRowWithIcon(text: String, iconRes: Int?, onClick: () -> Unit) {
         Text(text = text, color = Color.White, fontSize = 16.sp)
     }
 }
+
+
+/**
+ * Original SettingSelectDialogFragment: Material alert dialog with a title and single-choice
+ * list rows (select_dialog_singlechoice_material: 48dp rows, 16dp start padding, radio at start,
+ * 20dp drawable padding, 16sp text), selected row highlighted.
+ */
+@Composable
+fun WmSingleChoiceDialog(
+    title: String,
+    options: List<String>,
+    selectedIndex: Int,
+    onSelect: (Int) -> Unit,
+    onDismiss: () -> Unit,
+) {
+    androidx.compose.ui.window.Dialog(
+        onDismissRequest = onDismiss,
+        properties = androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = false),
+    ) {
+        Surface(
+            shape = RoundedCornerShape(4.dp),
+            color = Color(0xFF2B2B2B),
+            modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp),
+        ) {
+            Column(Modifier.padding(top = 16.dp, bottom = 8.dp)) {
+                Text(
+                    text = title,
+                    color = Color.White,
+                    fontSize = 20.sp,
+                    fontWeight = FontWeight.Medium,
+                    maxLines = 2,
+                    modifier = Modifier.padding(start = 24.dp, end = 24.dp, bottom = 12.dp),
+                )
+                options.forEachIndexed { index, option ->
+                    Row(
+                        Modifier
+                            .fillMaxWidth()
+                            .height(48.dp)
+                            .clickable { onSelect(index); onDismiss() }
+                            .padding(start = 16.dp, end = 24.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        androidx.compose.material3.RadioButton(
+                            selected = index == selectedIndex,
+                            onClick = { onSelect(index); onDismiss() },
+                            modifier = Modifier.size(24.dp),
+                            colors = androidx.compose.material3.RadioButtonDefaults.colors(
+                                selectedColor = Color(0xFFEDD18E),
+                                unselectedColor = Color(0xFF99FFFFFF),
+                            ),
+                        )
+                        Spacer(Modifier.width(20.dp))
+                        Text(
+                            text = option,
+                            color = if (index == selectedIndex) Color.White else Color(0xFFDDDDDD),
+                            fontSize = 16.sp,
+                            maxLines = 1,
+                        )
+                    }
+                }
+            }
+        }
+    }
+}

@@ -189,23 +189,28 @@ fun TrackListContent(items: List<TrackEntity>, repo: ContentsRepository, control
 fun AlbumList(repo: ContentsRepository, onOpenAlbum: (AlbumEntity) -> Unit) {
     val albums by repo.observeAlbums().collectAsState(initial = emptyList())
     var albumArt by remember { mutableStateOf<Map<Long, android.graphics.Bitmap?>>(emptyMap()) }
+    var albumMeta by remember { mutableStateOf<Map<Long, Pair<String, Int>>>(emptyMap()) }
     val favoriteAlbums by repo.observeFavoriteAlbums().collectAsState(initial = emptyList())
     var contextAlbum by remember { mutableStateOf<AlbumEntity?>(null) }
     val scope = rememberCoroutineScope()
     LaunchedEffect(albums) {
         val loaded = withContext(Dispatchers.IO) {
-            albums.associate { album ->
-                val track = repo.albumArtTrack(album.id)
-                album.id to (track?.let { CoverArtLoader.load(it) })
-            }
+            Triple(
+                albums.associate { album -> album.id to (repo.albumArtTrack(album.id)?.let { CoverArtLoader.load(it) }) },
+                albums.associate { album -> album.id to ((repo.albumArtist(album.id) ?: "") to repo.albumTrackCount(album.id)) },
+                Unit,
+            )
         }
-        albumArt = loaded
+        albumArt = loaded.first
+        albumMeta = loaded.second
     }
     LazyColumn(Modifier.fillMaxSize()) {
         items(albums, key = { it.id }) { album ->
+            val meta = albumMeta[album.id]
             ArtworkRow(
                 title = album.album.orEmpty(),
-                subtitle = "",
+                subtitle = meta?.first.orEmpty(),
+                rightText = meta?.second?.toString().orEmpty(),
                 bitmap = albumArt[album.id],
                 artworkRes = null,
                 onClick = { onOpenAlbum(album) },
@@ -245,6 +250,7 @@ fun ArtistList(repo: ContentsRepository, onOpenArtist: (ArtistEntity) -> Unit) {
                 bitmap = artistArt[artist.id],
                 artworkRes = null,
                 onClick = { onOpenArtist(artist) },
+                onContext = { onOpenArtist(artist) },
             )
         }
     }

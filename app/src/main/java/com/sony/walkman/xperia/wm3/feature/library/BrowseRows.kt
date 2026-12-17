@@ -109,6 +109,7 @@ fun ArtworkRow(
     fallbackRes: Int = R.mipmap.ic_music_library_list_substitute_jacket_picture,
     defaultArtworkRes: Int = fallbackRes,
     onContext: (() -> Unit)? = null,
+    rightText: String = "",
 ) {
     Row(
         Modifier
@@ -137,7 +138,7 @@ fun ArtworkRow(
         Column(
             Modifier
                 .weight(1f)
-                .padding(start = 16.dp, end = 8.dp),
+                .padding(start = 16.dp),
         ) {
             Text(
                 text = title,
@@ -145,15 +146,30 @@ fun ArtworkRow(
                 fontSize = 16.sp,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
+                modifier = Modifier.padding(end = 8.dp),
             )
             if (subtitle.isNotEmpty()) {
-                Text(
-                    text = subtitle,
-                    color = Color(0xFF99FFFFFF),
-                    fontSize = 14.sp,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis,
-                )
+                // album_left_bottom_text (to x=807) + album_right_bottom_text (828..933 track count)
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(
+                        text = subtitle,
+                        color = Color(0xFF99FFFFFF),
+                        fontSize = 14.sp,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.weight(1f),
+                    )
+                    if (rightText.isNotEmpty()) {
+                        Spacer(Modifier.width(21.dp))
+                        Text(
+                            text = rightText,
+                            color = Color(0xFF99FFFFFF),
+                            fontSize = 14.sp,
+                            textAlign = androidx.compose.ui.text.style.TextAlign.End,
+                            modifier = Modifier.width(40.dp),
+                        )
+                    }
+                }
             }
         }
         if (onContext != null) {

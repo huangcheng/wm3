@@ -49,25 +49,31 @@ fun IconSettingScreen(
                                 prefs.setIconEnabled(icon, !checked)
                             }
                         }
-                        .padding(start = 16.dp, end = 12.dp),
+                        .padding(start = 16.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
+                    // icon_setting_text: end margin 56dp (to start of the 32dp checkbox at 12dp end margin)
                     Text(
                         text = stringResource(icon.titleRes),
                         color = Color.White,
                         fontSize = 16.sp,
                         fontWeight = FontWeight.Normal,
-                        modifier = Modifier.weight(1f).padding(end = 56.dp),
+                        maxLines = 1,
+                        overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
+                        modifier = Modifier.weight(1f).padding(end = 24.dp),
                     )
+                    Box(Modifier.width(56.dp), contentAlignment = Alignment.CenterEnd) {
                     Checkbox(
                         checked = checked,
                         onCheckedChange = null,
+                        modifier = Modifier.size(32.dp),
                         colors = CheckboxDefaults.colors(
                             checkedColor = Color(0xFFEDD18E),
                             uncheckedColor = Color(0xFF99FFFFFF),
                             checkmarkColor = Color.Black,
                         ),
                     )
+                    }
                 }
             }
         }
